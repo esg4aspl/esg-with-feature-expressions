@@ -2,33 +2,39 @@ package tr.edu.iyte.esgfx.api;
 
 import java.util.ArrayList;
 import java.util.Collections;
-import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Random;
 import java.util.Set;
 
-import org.sat4j.minisat.SolverFactory;
-import org.sat4j.specs.ISolver;
-import org.sat4j.tools.ModelIterator;
-
-import tr.edu.iyte.esgfx.model.featureexpression.FeatureExpression;
-import tr.edu.iyte.esgfx.model.featuremodel.FeatureModel;
-import tr.edu.iyte.esgfx.productconfigurationgeneration.ProductConfigurationValidator;
-import tr.edu.iyte.esgfx.productconfigurationgeneration.SATSolverGenerationFromFeatureModel;
-
 /**
- * Draws a uniform random sample by picking positions in the valid-configuration
- * enumeration and then walking the SAT space to collect them — the method the
- * research pipelines use.
+ * Draws a uniform random sample by picking positions in the enumeration of
+ * the products and then walking that enumeration to collect them — the method
+ * the research pipelines use.
  *
- * <p>Uniform over valid configurations, and reproducible for a given seed. The
+ * <p>Uniform over the products, and reproducible for a given seed. The
  * cost is that it walks the enumeration, so it suits models that can be
  * enumerated at all; past that point a sampler that does not enumerate is
  * needed.
  */
 public final class UniformEnumerationSampler implements ProductConfigurationSampler {
+
+	private final ProductCounter counter;
+
+	/** Counts the products by walking them, which doubles the walking. */
+	public UniformEnumerationSampler() {
+		this(ProductCounter.BY_ENUMERATION);
+	}
+
+	/**
+	 * @param counter says how many products there are. The draw depends on that
+	 *        number alone, so any exact counter gives the same sample; one that
+	 *        does not walk the products saves the first of the two walks.
+	 */
+	public UniformEnumerationSampler(ProductCounter counter) {
+		this.counter = counter;
+	}
 
 	@Override
 	public List<SampledConfiguration> sample(LoadedSplModel model, int sampleSize, long seed) throws Exception {
@@ -37,9 +43,10 @@ public final class UniformEnumerationSampler implements ProductConfigurationSamp
 		}
 
 		synchronized (model) {
-			// The draw is over positions, so the number of valid configurations
-			// has to be known before any position can be chosen.
-			long validCount = SingleProductTestGenerationAPI.countValidConfigurations(model);
+			// The draw is over positions, so the number of products has to be
+			// known before any position can be chosen.
+			// A count past what a long holds is past what can be walked anyway.
+			long validCount = counter.count(model).min(java.math.BigInteger.valueOf(Long.MAX_VALUE)).longValue();
 			if (validCount == 0) {
 				return new ArrayList<SampledConfiguration>();
 			}
@@ -58,60 +65,21 @@ public final class UniformEnumerationSampler implements ProductConfigurationSamp
 		}
 	}
 
-	/** Walks the enumeration once, keeping the configurations at the target positions. */
-	private List<SampledConfiguration> collect(LoadedSplModel model, List<Integer> targets) throws Exception {
-		Map<String, FeatureExpression> featureExpressionMap = model.getFeatureExpressionMap();
-		FeatureModel featureModel = model.getFeatureModel();
+	/** Walks the enumeration once, keeping the products at the target positions. */
+	private List<SampledConfiguration> collect(LoadedSplModel model, final List<Integer> targets) throws Exception {
+		final List<SampledConfiguration> sampled = new ArrayList<SampledConfiguration>(targets.size());
 
-		List<FeatureExpression> featureExpressionList =
-				SingleProductTestGenerationAPI.buildFeatureExpressionList(featureExpressionMap);
-
-		SATSolverGenerationFromFeatureModel satSolverGenerationFromFeatureModel =
-				new SATSolverGenerationFromFeatureModel();
-		ISolver solver = new ModelIterator(SolverFactory.newDefault());
-		satSolverGenerationFromFeatureModel.addSATClauses(solver, featureModel, featureExpressionMap,
-				featureExpressionList);
-
-		ProductConfigurationValidator validator = new ProductConfigurationValidator();
-		List<SampledConfiguration> sampled = new ArrayList<SampledConfiguration>(targets.size());
-
-		try {
-			int productId = 0;
-			int nextTarget = 0;
-
-			while (nextTarget < targets.size() && solver.isSatisfiable()) {
-				SingleProductTestGenerationAPI.stopIfInterrupted();
-				int[] modelArray = solver.model();
-
-				for (int i = 0; i < modelArray.length; i++) {
-					featureExpressionList.get(i).setTruthValue(modelArray[i] > 0);
+		ProductSpace.forEach(model, new ProductSpace.Visitor() {
+			@Override
+			public boolean visit(int productId, Map<String, Boolean> selection) {
+				if (productId == targets.get(sampled.size())) {
+					sampled.add(new SampledConfiguration(productId, selection));
 				}
-
-				// The ModelIterator has already excluded this model from the rest of
-				// the search; blocking it a second time only doubled the clauses the
-				// solver holds, without changing the order it walks in.
-				if (validator.validate(featureModel, featureExpressionMap)) {
-					productId++;
-					if (productId == targets.get(nextTarget)) {
-						sampled.add(new SampledConfiguration(productId, currentSelection(featureExpressionMap)));
-						nextTarget++;
-					}
-				}
+				// Nothing past the last target is needed.
+				return sampled.size() < targets.size();
 			}
+		});
 
-			return sampled;
-		} finally {
-			SingleProductTestGenerationAPI.releaseSolver(solver);
-		}
-	}
-
-	private static Map<String, Boolean> currentSelection(Map<String, FeatureExpression> featureExpressionMap) {
-		Map<String, Boolean> selection = new LinkedHashMap<String, Boolean>();
-		for (Map.Entry<String, FeatureExpression> entry : featureExpressionMap.entrySet()) {
-			if (!entry.getKey().contains("!")) {
-				selection.put(entry.getKey(), entry.getValue().evaluate());
-			}
-		}
-		return selection;
+		return sampled;
 	}
 }

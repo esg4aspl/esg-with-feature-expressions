@@ -8,13 +8,14 @@ import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.concurrent.TimeUnit;
 
-import tr.edu.iyte.esgfx.productconfigurationgeneration.ProductConfigurationValidator;
+import tr.edu.iyte.esgfx.staticanalysis.PhiD;
 
 /**
  * Samples configurations with UniGen, a SAT-based almost-uniform sampler.
@@ -34,8 +35,9 @@ import tr.edu.iyte.esgfx.productconfigurationgeneration.ProductConfigurationVali
  * console output means a new release, or a different sampler entirely, only
  * needs a different bridge command.
  *
- * <p>UniGen samples the CNF; the feature model is still the authority on what
- * is valid, so every sample is validated before it is returned.
+ * <p>UniGen samples the feature model's CNF over its concrete features, so
+ * what it draws are products; each one is still checked against the formula
+ * before it is returned.
  */
 public final class UniGenSampler implements ProductConfigurationSampler {
 
@@ -80,45 +82,70 @@ public final class UniGenSampler implements ProductConfigurationSampler {
 			throw new IllegalArgumentException("sampleSize must be at least 1, got " + sampleSize);
 		}
 
-		FeatureModelCnf cnf = FeatureModelCnf.of(model);
-		List<int[]> assignments = runBridge(cnf.toDimacs(), sampleSize, seed);
+		PhiD formula = model.getProductFormula();
+		List<int[]> assignments = runBridge(dimacsOf(formula), sampleSize, seed);
 
 		synchronized (model) {
-			Map<String, tr.edu.iyte.esgfx.model.featureexpression.FeatureExpression> featureExpressionMap =
-					model.getFeatureExpressionMap();
-			ProductConfigurationValidator validator = new ProductConfigurationValidator();
-
 			List<SampledConfiguration> sampled = new ArrayList<SampledConfiguration>(assignments.size());
 			Set<String> alreadyDrawn = new LinkedHashSet<String>();
 
 			for (int[] assignment : assignments) {
-				Map<String, Boolean> selection = cnf.selectionOf(assignment);
-
-				// UniGen draws with replacement, so the same configuration can come
-				// up more than once. Generating its tests again would produce the
-				// same suite, so a repeat is dropped and the sample comes back
-				// smaller rather than padded out, which would skew the draw.
-				if (!alreadyDrawn.add(selection.toString())) {
-					continue;
-				}
-
-				for (Map.Entry<String, Boolean> entry : selection.entrySet()) {
-					tr.edu.iyte.esgfx.model.featureexpression.FeatureExpression featureExpression =
-							featureExpressionMap.get(entry.getKey());
-					if (featureExpression != null) {
-						featureExpression.setTruthValue(entry.getValue());
+				Map<String, Boolean> concreteSelection = new LinkedHashMap<String, Boolean>();
+				for (int literal : assignment) {
+					int variable = Math.abs(literal);
+					if (variable >= 1 && variable <= formula.getVariableCount() && formula.isConcrete(variable)) {
+						concreteSelection.put(formula.featureOf(variable), literal > 0);
 					}
 				}
-				if (!validator.validate(model.getFeatureModel(), featureExpressionMap)) {
+
+				// UniGen draws with replacement, so the same product can come up
+				// more than once. Generating its tests again would produce the
+				// same suite, so a repeat is dropped and the sample comes back
+				// smaller rather than padded out, which would skew the draw.
+				if (!alreadyDrawn.add(concreteSelection.toString())) {
 					continue;
 				}
 
-				// UniGen does not enumerate, so it cannot know a configuration's
-				// position in the enumeration; the sample's own ordinal stands in.
+				// The formula is still the authority on what is valid: a sample
+				// that is not a product of it is left out.
+				Map<String, Boolean> selection = ProductSpace.complete(model, concreteSelection);
+				if (selection == null) {
+					continue;
+				}
+
+				// UniGen does not enumerate, so it cannot know a product's position
+				// in the enumeration; the sample's own ordinal stands in.
 				sampled.add(new SampledConfiguration(sampled.size() + 1, selection));
 			}
 			return sampled;
 		}
+	}
+
+	/**
+	 * DIMACS CNF of the formula. The {@code c ind} line names the concrete
+	 * features as the sampling set, so the draw is almost uniform over the
+	 * products rather than over the configurations, which would favour a
+	 * product that several assignments to the abstract features lead to.
+	 */
+	static String dimacsOf(PhiD formula) {
+		StringBuilder text = new StringBuilder();
+		text.append("c DIMACS of the feature model, standard semantics\n");
+
+		text.append("c ind");
+		for (int variable : formula.getConcreteVariables()) {
+			text.append(' ').append(variable);
+		}
+		text.append(" 0\n");
+
+		text.append("p cnf ").append(formula.getVariableCount()).append(' ')
+				.append(formula.getClauses().size()).append('\n');
+		for (int[] clause : formula.getClauses()) {
+			for (int literal : clause) {
+				text.append(literal).append(' ');
+			}
+			text.append("0\n");
+		}
+		return text.toString();
 	}
 
 	private List<int[]> runBridge(String dimacs, int sampleSize, long seed) throws Exception {

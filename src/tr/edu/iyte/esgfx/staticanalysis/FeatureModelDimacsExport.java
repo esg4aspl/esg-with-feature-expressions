@@ -243,6 +243,16 @@ public final class FeatureModelDimacsExport {
 	}
 
 	/**
+	 * The formula in memory, for a caller that has no use for the files: the
+	 * same variables and clauses that {@link #write} puts into the DIMACS file.
+	 *
+	 * @param abstractFeatures names of the abstract features; every other variable is concrete
+	 */
+	public PhiD phiD(java.util.Collection<String> abstractFeatures) {
+		return new PhiD(PhiDSource.DIMACS.label(), new ArrayList<String>(ids.keySet()), clauses, abstractFeatures);
+	}
+
+	/**
 	 * Same variable names, and every clause of each formula implied by the other
 	 * (one satisfiability call per clause): the two formulas are equivalent.
 	 */

@@ -15,13 +15,15 @@ import tr.edu.iyte.esgfx.model.featureexpression.FeatureExpression;
 import tr.edu.iyte.esgfx.productconfigurationgeneration.SATSolverGenerationFromFeatureModel;
 
 /**
- * A feature model as CNF, in the form an external SAT-based sampler reads.
+ * The engine's own clauses for a feature model, as CNF.
  *
  * <p>The clauses are not rebuilt here. They are recorded as
- * {@link SATSolverGenerationFromFeatureModel} hands them to a solver, which is
- * the same constraint set {@code countValidConfigurations} and the
- * all-products enumeration run against — so the CNF cannot drift away from what
- * the rest of the API calls a valid configuration.
+ * {@link SATSolverGenerationFromFeatureModel} hands them to a solver, so this
+ * is exactly the encoding the research pipelines enumerated with. It is kept
+ * for comparison with them. It is not the feature model's semantics (it
+ * requires at least one optional feature, and does not tie an optional
+ * alternative group to its parent), and the API no longer runs against it: see
+ * {@link LoadedSplModel#getProductFormula()}.
  *
  * <p>Variable {@code i + 1} is the feature at index {@code i} of the feature
  * expression list, matching how a solver model is read back into truth values.

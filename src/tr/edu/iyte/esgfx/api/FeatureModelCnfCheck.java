@@ -10,16 +10,22 @@ import java.util.TreeMap;
 import org.sat4j.core.VecInt;
 import org.sat4j.minisat.SolverFactory;
 import org.sat4j.specs.ISolver;
-import org.sat4j.tools.ModelIterator;
+
+import tr.edu.iyte.esgfx.staticanalysis.PhiD;
 
 /**
- * Checks that {@link FeatureModelCnf} means the same thing as the feature model.
+ * Checks that the DIMACS text an external sampler is given means the same
+ * thing as the products the API generates for.
  *
- * <p>Comparing the CNF text against a recorded file would only catch a change in
- * formatting. What matters is the set of configurations it admits, so this
- * enumerates the CNF's own models and requires that set to equal the one
- * {@link AllProductsTestGenerationAPI} generates for — configuration by
- * configuration, not merely by count.
+ * <p>Comparing the text against a recorded file would only catch a change in
+ * formatting. What matters is the set of products it admits, so this reads the
+ * text back, enumerates its models over the sampling set it names, and
+ * requires that set to equal the one {@link AllProductsTestGenerationAPI}
+ * generates for — product by product, not merely by count.
+ *
+ * <p>The text is that of the feature model's CNF under the standard semantics
+ * ({@link LoadedSplModel#getProductFormula()}). {@link FeatureModelCnf}, the
+ * record of the engine's own clauses, is not what the API runs against.
  */
 public class FeatureModelCnfCheck {
 
@@ -37,19 +43,26 @@ public class FeatureModelCnfCheck {
 			LoadedSplModel model = SingleProductTestGenerationAPI.load(spl.caseFolder + "configs/model.xml",
 					spl.caseFolder + spl.esgFxFileName);
 
-			FeatureModelCnf cnf = FeatureModelCnf.of(model);
-			Set<String> fromCnf = enumerateCnf(cnf);
+			PhiD formula = model.getProductFormula();
+			Set<String> fromCnf = enumerateDimacs(UniGenSampler.dimacsOf(formula), formula);
 
 			Set<String> fromEngine = new LinkedHashSet<String>();
 			for (SingleProductTestResult result : AllProductsTestGenerationAPI
 					.generateForAllProducts(model, 1)) {
-				fromEngine.add(describe(result.getSelection()));
+				Map<String, Boolean> concrete = new TreeMap<String, Boolean>();
+				for (Map.Entry<String, Boolean> entry : result.getSelection().entrySet()) {
+					Integer variable = formula.variableOf(entry.getKey());
+					if (variable != null && formula.isConcrete(variable)) {
+						concrete.put(entry.getKey(), entry.getValue());
+					}
+				}
+				fromEngine.add(describe(concrete));
 			}
 
 			boolean same = fromCnf.equals(fromEngine);
-			System.out.println(spl.name + ": variables " + cnf.getVariableCount()
-					+ " | CNF configurations " + fromCnf.size()
-					+ " | engine configurations " + fromEngine.size()
+			System.out.println(spl.name + ": variables " + formula.getVariableCount()
+					+ " | CNF products " + fromCnf.size()
+					+ " | generated products " + fromEngine.size()
 					+ " | identical sets: " + same);
 
 			if (same) {
@@ -68,15 +81,26 @@ public class FeatureModelCnfCheck {
 		System.out.println("=== Grand total: " + pass + " PASS, " + fail + " FAIL");
 	}
 
-	/** Every satisfying assignment of the CNF, as a canonical description. */
-	private static Set<String> enumerateCnf(FeatureModelCnf cnf) throws Exception {
-		ISolver solver = new ModelIterator(SolverFactory.newDefault());
-		solver.newVar(cnf.getVariableCount());
+	/** Every assignment to the text's sampling set that some model of it has, as a canonical description. */
+	private static Set<String> enumerateDimacs(String dimacs, PhiD formula) throws Exception {
+		ISolver solver = SolverFactory.newDefault();
+		List<Integer> samplingSet = new ArrayList<Integer>();
 
-		String dimacs = cnf.toDimacs();
 		for (String line : dimacs.split("\n")) {
 			String trimmed = line.trim();
-			if (trimmed.isEmpty() || trimmed.startsWith("c") || trimmed.startsWith("p")) {
+			if (trimmed.startsWith("c ind")) {
+				for (String token : trimmed.substring(5).trim().split("\\s+")) {
+					if (!token.equals("0")) {
+						samplingSet.add(Integer.parseInt(token));
+					}
+				}
+				continue;
+			}
+			if (trimmed.startsWith("p cnf")) {
+				solver.newVar(Integer.parseInt(trimmed.split("\\s+")[2]));
+				continue;
+			}
+			if (trimmed.isEmpty() || trimmed.startsWith("c")) {
 				continue;
 			}
 			VecInt clause = new VecInt();
@@ -89,15 +113,33 @@ public class FeatureModelCnfCheck {
 			solver.addClause(clause);
 		}
 
-		Set<String> configurations = new LinkedHashSet<String>();
+		Set<String> products = new LinkedHashSet<String>();
 		while (solver.isSatisfiable()) {
 			int[] assignment = solver.model();
-			configurations.add(describe(cnf.selectionOf(assignment)));
-			if (SingleProductTestGenerationAPI.blockCurrentModel(solver, assignment)) {
+			Map<String, Boolean> concrete = new TreeMap<String, Boolean>();
+			int[] sampled = new int[samplingSet.size()];
+			for (int i = 0; i < sampled.length; i++) {
+				int variable = samplingSet.get(i);
+				sampled[i] = variable;
+				for (int literal : assignment) {
+					if (literal == variable) {
+						sampled[i] = variable;
+						concrete.put(formula.featureOf(variable), true);
+					} else if (literal == -variable) {
+						sampled[i] = -variable;
+					}
+				}
+				if (!concrete.containsKey(formula.featureOf(variable))) {
+					concrete.put(formula.featureOf(variable), false);
+					sampled[i] = -variable;
+				}
+			}
+			products.add(describe(concrete));
+			if (SingleProductTestGenerationAPI.blockCurrentModel(solver, sampled)) {
 				break;
 			}
 		}
-		return configurations;
+		return products;
 	}
 
 	/** Selected feature names, sorted, so two selections compare by content alone. */
