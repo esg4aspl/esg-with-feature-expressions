@@ -107,6 +107,15 @@ public class FeatureModelParser extends DefaultHandler {
 
 			currentFeature = new Feature(name, isAbstract, isMandatory);
 
+			// The root may itself be an or feature. It has no parent to be
+			// registered under: it becomes the root, as an and feature would.
+			if (featureModel.getRoot() == null) {
+				featureModel.setRoot(currentFeature);
+				featureModel.addFeature(currentFeature);
+				parentFeature = currentFeature;
+				break;
+			}
+
 			currentFeature.setParent(parentFeature);
 			featureModel.addFeature(currentFeature);
 
@@ -152,6 +161,14 @@ public class FeatureModelParser extends DefaultHandler {
 
 			if (name == null || name.trim().isEmpty()) {
 				System.err.println("Warning: " + qName + " element without name attribute, skipping...");
+				break;
+			}
+
+			// The root may itself be an alternative feature; see the or case.
+			if (featureModel.getRoot() == null) {
+				featureModel.setRoot(currentFeature);
+				featureModel.addFeature(currentFeature);
+				parentFeature = currentFeature;
 				break;
 			}
 
