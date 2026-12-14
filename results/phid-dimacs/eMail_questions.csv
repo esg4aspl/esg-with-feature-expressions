@@ -1,0 +1,147 @@
+phid_source,model,kind,element,answer,nanos
+dimacs,eMail,dead-event,compose new email,SAT,129333
+dimacs,eMail,dead-event,enter receiver's email address,SAT,55750
+dimacs,eMail,dead-event,enter email subject,SAT,70000
+dimacs,eMail,dead-event,enter email body,SAT,70000
+dimacs,eMail,dead-event,send email,SAT,50750
+dimacs,eMail,dead-event,open mailbox,SAT,52791
+dimacs,eMail,dead-event,select email,SAT,60833
+dimacs,eMail,dead-event,enter email autoresponse date interval,SAT,124208
+dimacs,eMail,dead-event,enter autoresponse email body,SAT,54333
+dimacs,eMail,dead-event,enter the receiver's email address,SAT,67792
+dimacs,eMail,dead-event,enter alias email addresses of receiver,SAT,54458
+dimacs,eMail,dead-event,create an addressbook for a receiver,SAT,54250
+dimacs,eMail,dead-event,get alias email addresses of receiver,SAT,121167
+dimacs,eMail,dead-event,get receiver's public key,SAT,62833
+dimacs,eMail,dead-event,encrypt mail with receiver's public key,SAT,68458
+dimacs,eMail,dead-event,sign mail,SAT,50208
+dimacs,eMail,dead-event,enter forward receiver's email address,SAT,55334
+dimacs,eMail,dead-edge,enter receiver's email address->enter email subject,SAT,54792
+dimacs,eMail,dead-edge,enter email subject->enter email body,SAT,63833
+dimacs,eMail,dead-edge,open mailbox->select email,SAT,52917
+dimacs,eMail,dead-edge,compose new email->enter receiver's email address,SAT,54750
+dimacs,eMail,dead-edge,enter receiver's email address->send email,SAT,50208
+dimacs,eMail,dead-edge,enter receiver's email address->enter receiver's email address,SAT,50958
+dimacs,eMail,dead-edge,compose new email->enter email subject,SAT,51500
+dimacs,eMail,dead-edge,enter email subject->enter receiver's email address,SAT,50917
+dimacs,eMail,dead-edge,compose new email->enter email body,SAT,59792
+dimacs,eMail,dead-edge,enter email body->enter receiver's email address,SAT,59666
+dimacs,eMail,dead-edge,enter email subject->enter email subject,SAT,51666
+dimacs,eMail,dead-edge,enter email body->enter email body,SAT,49667
+dimacs,eMail,dead-edge,send email->],SAT,59792
+dimacs,eMail,dead-edge,select email->],SAT,49291
+dimacs,eMail,dead-edge,[->compose new email,SAT,51083
+dimacs,eMail,dead-edge,[->open mailbox,SAT,48667
+dimacs,eMail,dead-edge,enter email body->enter email subject,SAT,48750
+dimacs,eMail,dead-edge,enter email autoresponse date interval->enter autoresponse email body,SAT,53417
+dimacs,eMail,dead-edge,enter autoresponse email body->enter email autoresponse date interval,SAT,51000
+dimacs,eMail,dead-edge,[->enter email autoresponse date interval,SAT,47459
+dimacs,eMail,dead-edge,[->enter autoresponse email body,SAT,46625
+dimacs,eMail,dead-edge,enter email autoresponse date interval->],SAT,61666
+dimacs,eMail,dead-edge,enter the receiver's email address->enter alias email addresses of receiver,SAT,66250
+dimacs,eMail,dead-edge,create an addressbook for a receiver->enter the receiver's email address,SAT,49083
+dimacs,eMail,dead-edge,[->create an addressbook for a receiver,SAT,62000
+dimacs,eMail,dead-edge,enter alias email addresses of receiver->],SAT,53500
+dimacs,eMail,dead-edge,get alias email addresses of receiver->send email,SAT,77958
+dimacs,eMail,dead-edge,enter receiver's email address->get alias email addresses of receiver,SAT,62792
+dimacs,eMail,dead-edge,enter receiver's email address->get receiver's public key,SAT,60959
+dimacs,eMail,dead-edge,get receiver's public key->encrypt mail with receiver's public key,SAT,52000
+dimacs,eMail,dead-edge,encrypt mail with receiver's public key->send email,SAT,47625
+dimacs,eMail,dead-edge,enter receiver's email address->sign mail,SAT,49083
+dimacs,eMail,dead-edge,sign mail->send email,SAT,53292
+dimacs,eMail,dead-edge,select email->enter forward receiver's email address,SAT,49583
+dimacs,eMail,dead-edge,enter forward receiver's email address->send email,SAT,46833
+dimacs,eMail,core,compose new email,UNSAT,3083
+dimacs,eMail,reachable,[,SAT,55917
+dimacs,eMail,false-optional,compose new email|[,UNSAT,7917
+dimacs,eMail,core,enter receiver's email address,UNSAT,2875
+dimacs,eMail,reachable,compose new email,SAT,56000
+dimacs,eMail,false-optional,enter receiver's email address|compose new email,UNSAT,7833
+dimacs,eMail,false-optional,enter receiver's email address|enter receiver's email address,UNSAT,7292
+dimacs,eMail,false-optional,enter receiver's email address|enter email subject,UNSAT,6625
+dimacs,eMail,false-optional,enter receiver's email address|enter email body,UNSAT,6375
+dimacs,eMail,core,enter email subject,UNSAT,4125
+dimacs,eMail,reachable,enter receiver's email address,SAT,51459
+dimacs,eMail,false-optional,enter email subject|enter receiver's email address,UNSAT,6583
+dimacs,eMail,false-optional,enter email subject|compose new email,UNSAT,7500
+dimacs,eMail,false-optional,enter email subject|enter email subject,UNSAT,6791
+dimacs,eMail,false-optional,enter email subject|enter email body,UNSAT,6250
+dimacs,eMail,core,enter email body,UNSAT,4458
+dimacs,eMail,reachable,enter email subject,SAT,49042
+dimacs,eMail,false-optional,enter email body|enter email subject,UNSAT,7709
+dimacs,eMail,false-optional,enter email body|compose new email,UNSAT,7125
+dimacs,eMail,false-optional,enter email body|enter email body,UNSAT,6708
+dimacs,eMail,core,send email,UNSAT,2750
+dimacs,eMail,false-optional,send email|enter receiver's email address,UNSAT,6375
+dimacs,eMail,false-optional,send email|get alias email addresses of receiver,UNSAT,8500
+dimacs,eMail,false-optional,send email|encrypt mail with receiver's public key,UNSAT,8500
+dimacs,eMail,false-optional,send email|sign mail,UNSAT,8833
+dimacs,eMail,false-optional,send email|enter forward receiver's email address,UNSAT,9000
+dimacs,eMail,core,open mailbox,UNSAT,2750
+dimacs,eMail,false-optional,open mailbox|[,UNSAT,8417
+dimacs,eMail,core,select email,UNSAT,2625
+dimacs,eMail,reachable,open mailbox,SAT,64292
+dimacs,eMail,false-optional,select email|open mailbox,UNSAT,7791
+dimacs,eMail,core,enter email autoresponse date interval,SAT,55542
+dimacs,eMail,reachable,enter autoresponse email body,SAT,49625
+dimacs,eMail,false-optional,enter email autoresponse date interval|enter autoresponse email body,UNSAT,9792
+dimacs,eMail,false-optional,enter email autoresponse date interval|[,SAT,53208
+dimacs,eMail,core,enter autoresponse email body,SAT,52167
+dimacs,eMail,reachable,enter email autoresponse date interval,SAT,66500
+dimacs,eMail,false-optional,enter autoresponse email body|enter email autoresponse date interval,UNSAT,7791
+dimacs,eMail,false-optional,enter autoresponse email body|[,SAT,49458
+dimacs,eMail,core,enter the receiver's email address,SAT,82625
+dimacs,eMail,reachable,create an addressbook for a receiver,SAT,56541
+dimacs,eMail,false-optional,enter the receiver's email address|create an addressbook for a receiver,UNSAT,8959
+dimacs,eMail,core,enter alias email addresses of receiver,SAT,59041
+dimacs,eMail,reachable,enter the receiver's email address,SAT,52792
+dimacs,eMail,false-optional,enter alias email addresses of receiver|enter the receiver's email address,UNSAT,8375
+dimacs,eMail,core,create an addressbook for a receiver,SAT,51625
+dimacs,eMail,false-optional,create an addressbook for a receiver|[,SAT,49541
+dimacs,eMail,core,get alias email addresses of receiver,SAT,64125
+dimacs,eMail,false-optional,get alias email addresses of receiver|enter receiver's email address,SAT,55500
+dimacs,eMail,core,get receiver's public key,SAT,87208
+dimacs,eMail,false-optional,get receiver's public key|enter receiver's email address,SAT,58583
+dimacs,eMail,core,encrypt mail with receiver's public key,SAT,56708
+dimacs,eMail,reachable,get receiver's public key,SAT,110750
+dimacs,eMail,false-optional,encrypt mail with receiver's public key|get receiver's public key,UNSAT,8709
+dimacs,eMail,core,sign mail,SAT,86208
+dimacs,eMail,false-optional,sign mail|enter receiver's email address,SAT,105000
+dimacs,eMail,core,enter forward receiver's email address,SAT,48583
+dimacs,eMail,reachable,select email,SAT,49916
+dimacs,eMail,false-optional,enter forward receiver's email address|select email,SAT,56917
+dimacs,eMail,hidden-unreachable,compose new email,UNSAT,3042
+dimacs,eMail,hidden-dead-end,compose new email,UNSAT,8583
+dimacs,eMail,hidden-unreachable,enter receiver's email address,UNSAT,2875
+dimacs,eMail,hidden-dead-end,enter receiver's email address,UNSAT,6792
+dimacs,eMail,hidden-unreachable,enter email subject,UNSAT,2833
+dimacs,eMail,hidden-dead-end,enter email subject,UNSAT,6750
+dimacs,eMail,hidden-unreachable,enter email body,UNSAT,2709
+dimacs,eMail,hidden-dead-end,enter email body,UNSAT,6333
+dimacs,eMail,hidden-unreachable,send email,UNSAT,2625
+dimacs,eMail,hidden-dead-end,send email,UNSAT,5250
+dimacs,eMail,hidden-unreachable,open mailbox,UNSAT,2708
+dimacs,eMail,hidden-dead-end,open mailbox,UNSAT,7667
+dimacs,eMail,hidden-unreachable,select email,UNSAT,2625
+dimacs,eMail,hidden-dead-end,select email,UNSAT,6834
+dimacs,eMail,hidden-unreachable,enter email autoresponse date interval,UNSAT,3459
+dimacs,eMail,hidden-dead-end,enter email autoresponse date interval,UNSAT,7833
+dimacs,eMail,hidden-unreachable,enter autoresponse email body,UNSAT,3250
+dimacs,eMail,hidden-dead-end,enter autoresponse email body,UNSAT,7166
+dimacs,eMail,hidden-unreachable,enter the receiver's email address,UNSAT,4125
+dimacs,eMail,hidden-dead-end,enter the receiver's email address,UNSAT,8500
+dimacs,eMail,hidden-unreachable,enter alias email addresses of receiver,UNSAT,3667
+dimacs,eMail,hidden-dead-end,enter alias email addresses of receiver,UNSAT,7667
+dimacs,eMail,hidden-unreachable,create an addressbook for a receiver,UNSAT,3542
+dimacs,eMail,hidden-dead-end,create an addressbook for a receiver,UNSAT,7875
+dimacs,eMail,hidden-unreachable,get alias email addresses of receiver,UNSAT,4042
+dimacs,eMail,hidden-dead-end,get alias email addresses of receiver,UNSAT,8583
+dimacs,eMail,hidden-unreachable,get receiver's public key,UNSAT,3958
+dimacs,eMail,hidden-dead-end,get receiver's public key,UNSAT,7958
+dimacs,eMail,hidden-unreachable,encrypt mail with receiver's public key,UNSAT,4250
+dimacs,eMail,hidden-dead-end,encrypt mail with receiver's public key,UNSAT,7583
+dimacs,eMail,hidden-unreachable,sign mail,UNSAT,3125
+dimacs,eMail,hidden-dead-end,sign mail,UNSAT,8416
+dimacs,eMail,hidden-unreachable,enter forward receiver's email address,UNSAT,4000
+dimacs,eMail,hidden-dead-end,enter forward receiver's email address,UNSAT,8750
+dimacs,eMail,no-complete-sequence,[,UNSAT,2833

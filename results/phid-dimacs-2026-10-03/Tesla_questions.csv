@@ -1,0 +1,687 @@
+phid_source,model,kind,element,answer,nanos
+dimacs,Tesla,dead-event,Vehicles,SAT,294916
+dimacs,Tesla,dead-event,Order with Card,SAT,144708
+dimacs,Tesla,dead-event,Order Now,SAT,564667
+dimacs,Tesla,dead-event,Model 3,SAT,154584
+dimacs,Tesla,dead-event,Cash,SAT,449459
+dimacs,Tesla,dead-event,Lease,SAT,308334
+dimacs,Tesla,dead-event,Finance,SAT,282834
+dimacs,Tesla,dead-event,Include 5-year Savings,SAT,274917
+dimacs,Tesla,dead-event,Include Montly Savings,SAT,273000
+dimacs,Tesla,dead-event,Rear-Wheel Drive,SAT,201250
+dimacs,Tesla,dead-event,Long Range Rear-Wheel Drive,SAT,254041
+dimacs,Tesla,dead-event,Long Range All-Wheel Drive,SAT,278416
+dimacs,Tesla,dead-event,Performance All-Wheel Drive,SAT,247875
+dimacs,Tesla,dead-event,Stealth Grey,SAT,260583
+dimacs,Tesla,dead-event,Pearl White,SAT,254125
+dimacs,Tesla,dead-event,Deep Blue Metallic,SAT,248792
+dimacs,Tesla,dead-event,Solid Black,SAT,268166
+dimacs,Tesla,dead-event,Ultra Red,SAT,246833
+dimacs,Tesla,dead-event,QuickSliver,SAT,241959
+dimacs,Tesla,dead-event,Photon Wheels,SAT,208333
+dimacs,Tesla,dead-event,Nova Wheels,SAT,187334
+dimacs,Tesla,dead-event,Warp Wheels,SAT,173209
+dimacs,Tesla,dead-event,All-Black Interior,SAT,238458
+dimacs,Tesla,dead-event,Black and White Interior,SAT,210334
+dimacs,Tesla,dead-event,Five-Seat,SAT,224417
+dimacs,Tesla,dead-event,Full Self-Driving,SAT,237791
+dimacs,Tesla,dead-event,Home Charger,SAT,211125
+dimacs,Tesla,dead-event,Mobile Charger,SAT,191875
+dimacs,Tesla,dead-event,Center Console Trays,SAT,170417
+dimacs,Tesla,dead-event,All-Weather Interior Liners,SAT,218833
+dimacs,Tesla,dead-event,Roof Rack,SAT,155833
+dimacs,Tesla,dead-event,Sunshade,SAT,152208
+dimacs,Tesla,dead-event,Car Cover,SAT,155709
+dimacs,Tesla,dead-event,Air Compressor+ Tire Repair Kit,SAT,141375
+dimacs,Tesla,dead-event,Drive Anywhere Package,SAT,338792
+dimacs,Tesla,dead-event,Steering Wheel,SAT,208916
+dimacs,Tesla,dead-event,Model S,SAT,153291
+dimacs,Tesla,dead-event,Model X,SAT,153167
+dimacs,Tesla,dead-event,Model Y,SAT,153917
+dimacs,Tesla,dead-event,Gemini Dark Wheels,SAT,183459
+dimacs,Tesla,dead-event,Induction Wheels,SAT,181208
+dimacs,Tesla,dead-event,Überturbine Wheels,SAT,155792
+dimacs,Tesla,dead-event,Cyberstream Wheels,SAT,188250
+dimacs,Tesla,dead-event,Tempest Wheels,SAT,160291
+dimacs,Tesla,dead-event,Arachind Wheels,SAT,152792
+dimacs,Tesla,dead-event,"Cream
+Interior",SAT,196250
+dimacs,Tesla,dead-event,All-Wheel Drive,SAT,172458
+dimacs,Tesla,dead-event,Plaid,SAT,168458
+dimacs,Tesla,dead-event,Six-Seat,SAT,168583
+dimacs,Tesla,dead-event,Seven-Seat,SAT,152333
+dimacs,Tesla,dead-event,Turbine Wheels,SAT,161125
+dimacs,Tesla,dead-event,Yoke Steering,SAT,186792
+dimacs,Tesla,dead-event,Tow Package,SAT,156708
+dimacs,Tesla,dead-event,Name on Card,SAT,159084
+dimacs,Tesla,dead-event,Card Number,SAT,148541
+dimacs,Tesla,dead-event,"Expiration
+Month",SAT,150375
+dimacs,Tesla,dead-event,Expiration Year,SAT,152916
+dimacs,Tesla,dead-event,Security Code,SAT,137333
+dimacs,Tesla,dead-event,ZIP Code,SAT,132166
+dimacs,Tesla,dead-event,First Name,SAT,142458
+dimacs,Tesla,dead-event,Last Name,SAT,129417
+dimacs,Tesla,dead-event,Email Address,SAT,131083
+dimacs,Tesla,dead-event,Confirm Email Address,SAT,136542
+dimacs,Tesla,dead-event,Country Code,SAT,130875
+dimacs,Tesla,dead-event,Mobile Phone Number,SAT,127875
+dimacs,Tesla,dead-event,Enter Shipping Address,SAT,128541
+dimacs,Tesla,dead-event,"Enter apartment,suite,etc",SAT,129250
+dimacs,Tesla,dead-edge,[->Vehicles,SAT,185458
+dimacs,Tesla,dead-edge,Vehicles->Model 3,SAT,139625
+dimacs,Tesla,dead-edge,Model 3->Order Now,SAT,138916
+dimacs,Tesla,dead-edge,Order Now->Lease,SAT,142500
+dimacs,Tesla,dead-edge,Order Now->Cash,SAT,136708
+dimacs,Tesla,dead-edge,Order Now->Finance,SAT,135542
+dimacs,Tesla,dead-edge,Cash->Rear-Wheel Drive,SAT,145292
+dimacs,Tesla,dead-edge,Cash->Long Range Rear-Wheel Drive,SAT,138917
+dimacs,Tesla,dead-edge,Cash->Long Range All-Wheel Drive,SAT,140792
+dimacs,Tesla,dead-edge,Cash->Performance All-Wheel Drive,SAT,145625
+dimacs,Tesla,dead-edge,Lease->Rear-Wheel Drive,SAT,141416
+dimacs,Tesla,dead-edge,Lease->Long Range Rear-Wheel Drive,SAT,137583
+dimacs,Tesla,dead-edge,Lease->Long Range All-Wheel Drive,SAT,134083
+dimacs,Tesla,dead-edge,Lease->Performance All-Wheel Drive,SAT,133958
+dimacs,Tesla,dead-edge,Finance->Rear-Wheel Drive,SAT,137166
+dimacs,Tesla,dead-edge,Finance->Long Range Rear-Wheel Drive,SAT,135959
+dimacs,Tesla,dead-edge,Finance->Long Range All-Wheel Drive,SAT,130125
+dimacs,Tesla,dead-edge,Finance->Performance All-Wheel Drive,SAT,131833
+dimacs,Tesla,dead-edge,Rear-Wheel Drive->Stealth Grey,SAT,143542
+dimacs,Tesla,dead-edge,Rear-Wheel Drive->Pearl White,SAT,135667
+dimacs,Tesla,dead-edge,Rear-Wheel Drive->Deep Blue Metallic,SAT,132958
+dimacs,Tesla,dead-edge,Rear-Wheel Drive->Solid Black,SAT,143542
+dimacs,Tesla,dead-edge,Rear-Wheel Drive->Ultra Red,SAT,139458
+dimacs,Tesla,dead-edge,Rear-Wheel Drive->QuickSliver,SAT,144667
+dimacs,Tesla,dead-edge,Long Range Rear-Wheel Drive->Stealth Grey,SAT,142708
+dimacs,Tesla,dead-edge,Long Range Rear-Wheel Drive->Pearl White,SAT,156667
+dimacs,Tesla,dead-edge,Long Range Rear-Wheel Drive->Deep Blue Metallic,SAT,148917
+dimacs,Tesla,dead-edge,Long Range Rear-Wheel Drive->Solid Black,SAT,159041
+dimacs,Tesla,dead-edge,Long Range Rear-Wheel Drive->Ultra Red,SAT,130000
+dimacs,Tesla,dead-edge,Long Range Rear-Wheel Drive->QuickSliver,SAT,143958
+dimacs,Tesla,dead-edge,Long Range All-Wheel Drive->Stealth Grey,SAT,132500
+dimacs,Tesla,dead-edge,Long Range All-Wheel Drive->Pearl White,SAT,127791
+dimacs,Tesla,dead-edge,Long Range All-Wheel Drive->Deep Blue Metallic,SAT,130500
+dimacs,Tesla,dead-edge,Long Range All-Wheel Drive->Solid Black,SAT,128917
+dimacs,Tesla,dead-edge,Long Range All-Wheel Drive->Ultra Red,SAT,127542
+dimacs,Tesla,dead-edge,Long Range All-Wheel Drive->QuickSliver,SAT,130917
+dimacs,Tesla,dead-edge,Performance All-Wheel Drive->Stealth Grey,SAT,135917
+dimacs,Tesla,dead-edge,Performance All-Wheel Drive->Pearl White,SAT,131958
+dimacs,Tesla,dead-edge,Performance All-Wheel Drive->Deep Blue Metallic,SAT,130917
+dimacs,Tesla,dead-edge,Performance All-Wheel Drive->Solid Black,SAT,129666
+dimacs,Tesla,dead-edge,Performance All-Wheel Drive->Ultra Red,SAT,128709
+dimacs,Tesla,dead-edge,Performance All-Wheel Drive->QuickSliver,SAT,148500
+dimacs,Tesla,dead-edge,Stealth Grey->Photon Wheels,SAT,146458
+dimacs,Tesla,dead-edge,Stealth Grey->Nova Wheels,SAT,139125
+dimacs,Tesla,dead-edge,Stealth Grey->Warp Wheels,SAT,147667
+dimacs,Tesla,dead-edge,Pearl White->Photon Wheels,SAT,138417
+dimacs,Tesla,dead-edge,Pearl White->Nova Wheels,SAT,133042
+dimacs,Tesla,dead-edge,Pearl White->Warp Wheels,SAT,132666
+dimacs,Tesla,dead-edge,Deep Blue Metallic->Photon Wheels,SAT,135208
+dimacs,Tesla,dead-edge,Deep Blue Metallic->Nova Wheels,SAT,131000
+dimacs,Tesla,dead-edge,Deep Blue Metallic->Warp Wheels,SAT,129833
+dimacs,Tesla,dead-edge,Solid Black->Photon Wheels,SAT,145292
+dimacs,Tesla,dead-edge,Solid Black->Nova Wheels,SAT,126792
+dimacs,Tesla,dead-edge,Solid Black->Warp Wheels,SAT,128917
+dimacs,Tesla,dead-edge,Ultra Red->Photon Wheels,SAT,132042
+dimacs,Tesla,dead-edge,Ultra Red->Nova Wheels,SAT,128583
+dimacs,Tesla,dead-edge,Ultra Red->Warp Wheels,SAT,129250
+dimacs,Tesla,dead-edge,QuickSliver->Photon Wheels,SAT,132834
+dimacs,Tesla,dead-edge,QuickSliver->Nova Wheels,SAT,128209
+dimacs,Tesla,dead-edge,QuickSliver->Warp Wheels,SAT,128458
+dimacs,Tesla,dead-edge,Cash->Include 5-year Savings,SAT,150416
+dimacs,Tesla,dead-edge,Lease->Include Montly Savings,SAT,138709
+dimacs,Tesla,dead-edge,Finance->Include Montly Savings,SAT,135375
+dimacs,Tesla,dead-edge,Include 5-year Savings->Rear-Wheel Drive,SAT,138292
+dimacs,Tesla,dead-edge,Include 5-year Savings->Long Range Rear-Wheel Drive,SAT,138833
+dimacs,Tesla,dead-edge,Include 5-year Savings->Long Range All-Wheel Drive,SAT,143750
+dimacs,Tesla,dead-edge,Include 5-year Savings->Performance All-Wheel Drive,SAT,136625
+dimacs,Tesla,dead-edge,Include Montly Savings->Rear-Wheel Drive,SAT,141083
+dimacs,Tesla,dead-edge,Include Montly Savings->Long Range Rear-Wheel Drive,SAT,150167
+dimacs,Tesla,dead-edge,Include Montly Savings->Long Range All-Wheel Drive,SAT,135792
+dimacs,Tesla,dead-edge,Include Montly Savings->Performance All-Wheel Drive,SAT,134375
+dimacs,Tesla,dead-edge,Photon Wheels->All-Black Interior,SAT,146625
+dimacs,Tesla,dead-edge,Nova Wheels->All-Black Interior,SAT,133292
+dimacs,Tesla,dead-edge,Warp Wheels->All-Black Interior,SAT,136875
+dimacs,Tesla,dead-edge,Photon Wheels->Black and White Interior,SAT,138209
+dimacs,Tesla,dead-edge,Nova Wheels->Black and White Interior,SAT,133292
+dimacs,Tesla,dead-edge,Warp Wheels->Black and White Interior,SAT,136875
+dimacs,Tesla,dead-edge,All-Black Interior->Five-Seat,SAT,148417
+dimacs,Tesla,dead-edge,Black and White Interior->Five-Seat,SAT,139917
+dimacs,Tesla,dead-edge,Five-Seat->Steering Wheel,SAT,139083
+dimacs,Tesla,dead-edge,Steering Wheel->Full Self-Driving,SAT,139167
+dimacs,Tesla,dead-edge,Full Self-Driving->Drive Anywhere Package,SAT,171416
+dimacs,Tesla,dead-edge,Drive Anywhere Package->Home Charger,SAT,144333
+dimacs,Tesla,dead-edge,Home Charger->Mobile Charger,SAT,140125
+dimacs,Tesla,dead-edge,Mobile Charger->Center Console Trays,SAT,153083
+dimacs,Tesla,dead-edge,Center Console Trays->All-Weather Interior Liners,SAT,136958
+dimacs,Tesla,dead-edge,All-Weather Interior Liners->Roof Rack,SAT,146375
+dimacs,Tesla,dead-edge,Roof Rack->Sunshade,SAT,143209
+dimacs,Tesla,dead-edge,Sunshade->Car Cover,UNSAT,30667
+dimacs,Tesla,dead-edge-cause,Sunshade->Car Cover,UNSAT,23625
+dimacs,Tesla,dead-edge,Car Cover->Air Compressor+ Tire Repair Kit,SAT,145125
+dimacs,Tesla,dead-edge,Air Compressor+ Tire Repair Kit->Order with Card,SAT,139375
+dimacs,Tesla,dead-edge,Vehicles->Model S,SAT,150000
+dimacs,Tesla,dead-edge,Vehicles->Model Y,SAT,148125
+dimacs,Tesla,dead-edge,Vehicles->Model X,SAT,147166
+dimacs,Tesla,dead-edge,Model Y->Order Now,SAT,146292
+dimacs,Tesla,dead-edge,Model X->Order Now,SAT,143208
+dimacs,Tesla,dead-edge,Model S->Order Now,SAT,140458
+dimacs,Tesla,dead-edge,Stealth Grey->Gemini Dark Wheels,SAT,147250
+dimacs,Tesla,dead-edge,Stealth Grey->Induction Wheels,SAT,138000
+dimacs,Tesla,dead-edge,Stealth Grey->Überturbine Wheels,SAT,138708
+dimacs,Tesla,dead-edge,Stealth Grey->Cyberstream Wheels,SAT,142875
+dimacs,Tesla,dead-edge,Stealth Grey->Tempest Wheels,SAT,137125
+dimacs,Tesla,dead-edge,Stealth Grey->Arachind Wheels,SAT,135916
+dimacs,Tesla,dead-edge,Pearl White->Gemini Dark Wheels,SAT,151958
+dimacs,Tesla,dead-edge,Pearl White->Induction Wheels,SAT,139042
+dimacs,Tesla,dead-edge,Pearl White->Überturbine Wheels,SAT,147667
+dimacs,Tesla,dead-edge,Pearl White->Cyberstream Wheels,SAT,148417
+dimacs,Tesla,dead-edge,Pearl White->Tempest Wheels,SAT,162959
+dimacs,Tesla,dead-edge,Pearl White->Arachind Wheels,SAT,132791
+dimacs,Tesla,dead-edge,Deep Blue Metallic->Gemini Dark Wheels,SAT,141292
+dimacs,Tesla,dead-edge,Deep Blue Metallic->Induction Wheels,SAT,136209
+dimacs,Tesla,dead-edge,Deep Blue Metallic->Überturbine Wheels,SAT,145250
+dimacs,Tesla,dead-edge,Deep Blue Metallic->Cyberstream Wheels,SAT,139417
+dimacs,Tesla,dead-edge,Deep Blue Metallic->Tempest Wheels,SAT,136708
+dimacs,Tesla,dead-edge,Deep Blue Metallic->Arachind Wheels,SAT,165250
+dimacs,Tesla,dead-edge,Solid Black->Gemini Dark Wheels,SAT,149875
+dimacs,Tesla,dead-edge,Solid Black->Induction Wheels,SAT,137791
+dimacs,Tesla,dead-edge,Solid Black->Überturbine Wheels,SAT,134167
+dimacs,Tesla,dead-edge,Solid Black->Cyberstream Wheels,SAT,141125
+dimacs,Tesla,dead-edge,Solid Black->Tempest Wheels,SAT,133959
+dimacs,Tesla,dead-edge,Ultra Red->Tempest Wheels,SAT,148584
+dimacs,Tesla,dead-edge,Ultra Red->Arachind Wheels,SAT,127875
+dimacs,Tesla,dead-edge,Solid Black->Arachind Wheels,SAT,139541
+dimacs,Tesla,dead-edge,Ultra Red->Gemini Dark Wheels,SAT,141667
+dimacs,Tesla,dead-edge,Ultra Red->Induction Wheels,SAT,131458
+dimacs,Tesla,dead-edge,Ultra Red->Überturbine Wheels,SAT,135625
+dimacs,Tesla,dead-edge,Ultra Red->Cyberstream Wheels,SAT,139083
+dimacs,Tesla,dead-edge,QuickSliver->Gemini Dark Wheels,SAT,172167
+dimacs,Tesla,dead-edge,QuickSliver->Induction Wheels,SAT,135875
+dimacs,Tesla,dead-edge,QuickSliver->Überturbine Wheels,SAT,134000
+dimacs,Tesla,dead-edge,QuickSliver->Cyberstream Wheels,SAT,136459
+dimacs,Tesla,dead-edge,QuickSliver->Tempest Wheels,SAT,132500
+dimacs,Tesla,dead-edge,QuickSliver->Arachind Wheels,SAT,133083
+dimacs,Tesla,dead-edge,Cash->All-Wheel Drive,SAT,193042
+dimacs,Tesla,dead-edge,Cash->Plaid,SAT,143167
+dimacs,Tesla,dead-edge,Lease->All-Wheel Drive,SAT,180250
+dimacs,Tesla,dead-edge,Lease->Plaid,SAT,142833
+dimacs,Tesla,dead-edge,Finance->All-Wheel Drive,SAT,141166
+dimacs,Tesla,dead-edge,Finance->Plaid,SAT,138792
+dimacs,Tesla,dead-edge,Include Montly Savings->All-Wheel Drive,SAT,137875
+dimacs,Tesla,dead-edge,Include Montly Savings->Plaid,SAT,134209
+dimacs,Tesla,dead-edge,Include 5-year Savings->All-Wheel Drive,SAT,137083
+dimacs,Tesla,dead-edge,Include 5-year Savings->Plaid,SAT,133042
+dimacs,Tesla,dead-edge,All-Wheel Drive->Stealth Grey,SAT,139583
+dimacs,Tesla,dead-edge,All-Wheel Drive->Pearl White,SAT,135958
+dimacs,Tesla,dead-edge,All-Wheel Drive->Deep Blue Metallic,SAT,146750
+dimacs,Tesla,dead-edge,All-Wheel Drive->Solid Black,SAT,133291
+dimacs,Tesla,dead-edge,All-Wheel Drive->Ultra Red,SAT,130584
+dimacs,Tesla,dead-edge,All-Wheel Drive->QuickSliver,SAT,130042
+dimacs,Tesla,dead-edge,Plaid->Stealth Grey,SAT,143791
+dimacs,Tesla,dead-edge,Plaid->Pearl White,SAT,158917
+dimacs,Tesla,dead-edge,Plaid->Deep Blue Metallic,SAT,135084
+dimacs,Tesla,dead-edge,Plaid->Solid Black,SAT,135042
+dimacs,Tesla,dead-edge,Plaid->Ultra Red,SAT,131792
+dimacs,Tesla,dead-edge,Plaid->QuickSliver,SAT,131667
+dimacs,Tesla,dead-edge,Gemini Dark Wheels->All-Black Interior,SAT,150166
+dimacs,Tesla,dead-edge,Gemini Dark Wheels->Black and White Interior,SAT,145000
+dimacs,Tesla,dead-edge,Induction Wheels->All-Black Interior,SAT,138959
+dimacs,Tesla,dead-edge,Induction Wheels->Black and White Interior,SAT,134709
+dimacs,Tesla,dead-edge,Überturbine Wheels->All-Black Interior,SAT,143000
+dimacs,Tesla,dead-edge,Überturbine Wheels->Black and White Interior,SAT,135542
+dimacs,Tesla,dead-edge,Cyberstream Wheels->All-Black Interior,SAT,149958
+dimacs,Tesla,dead-edge,Cyberstream Wheels->Black and White Interior,SAT,138167
+dimacs,Tesla,dead-edge,"Cyberstream Wheels->Cream
+Interior",SAT,136708
+dimacs,Tesla,dead-edge,Tempest Wheels->All-Black Interior,SAT,145791
+dimacs,Tesla,dead-edge,Tempest Wheels->Black and White Interior,SAT,138709
+dimacs,Tesla,dead-edge,"Tempest Wheels->Cream
+Interior",SAT,140250
+dimacs,Tesla,dead-edge,Arachind Wheels->All-Black Interior,SAT,140333
+dimacs,Tesla,dead-edge,Arachind Wheels->Black and White Interior,SAT,144333
+dimacs,Tesla,dead-edge,"Arachind Wheels->Cream
+Interior",SAT,129834
+dimacs,Tesla,dead-edge,Stealth Grey->Turbine Wheels,SAT,143084
+dimacs,Tesla,dead-edge,Pearl White->Turbine Wheels,SAT,138125
+dimacs,Tesla,dead-edge,Deep Blue Metallic->Turbine Wheels,SAT,134458
+dimacs,Tesla,dead-edge,Solid Black->Turbine Wheels,SAT,137875
+dimacs,Tesla,dead-edge,Ultra Red->Turbine Wheels,SAT,137625
+dimacs,Tesla,dead-edge,QuickSliver->Turbine Wheels,SAT,135708
+dimacs,Tesla,dead-edge,Turbine Wheels->All-Black Interior,SAT,138042
+dimacs,Tesla,dead-edge,Turbine Wheels->Black and White Interior,SAT,134708
+dimacs,Tesla,dead-edge,"Turbine Wheels->Cream
+Interior",SAT,143042
+dimacs,Tesla,dead-edge,All-Black Interior->Six-Seat,SAT,177250
+dimacs,Tesla,dead-edge,All-Black Interior->Seven-Seat,SAT,145375
+dimacs,Tesla,dead-edge,Black and White Interior->Six-Seat,SAT,147333
+dimacs,Tesla,dead-edge,Black and White Interior->Seven-Seat,SAT,142708
+dimacs,Tesla,dead-edge,"Cream
+Interior->Five-Seat",SAT,147292
+dimacs,Tesla,dead-edge,"Cream
+Interior->Seven-Seat",SAT,141791
+dimacs,Tesla,dead-edge,"Cream
+Interior->Six-Seat",SAT,136292
+dimacs,Tesla,dead-edge,Five-Seat->Yoke Steering,SAT,177709
+dimacs,Tesla,dead-edge,Six-Seat->Steering Wheel,SAT,149833
+dimacs,Tesla,dead-edge,Six-Seat->Yoke Steering,SAT,139083
+dimacs,Tesla,dead-edge,Seven-Seat->Steering Wheel,SAT,148584
+dimacs,Tesla,dead-edge,Seven-Seat->Yoke Steering,SAT,142625
+dimacs,Tesla,dead-edge,Yoke Steering->Full Self-Driving,SAT,165834
+dimacs,Tesla,dead-edge,Cyberstream Wheels->Tow Package,SAT,144667
+dimacs,Tesla,dead-edge,Turbine Wheels->Tow Package,SAT,134541
+dimacs,Tesla,dead-edge,Gemini Dark Wheels->Tow Package,SAT,145458
+dimacs,Tesla,dead-edge,Induction Wheels->Tow Package,SAT,138417
+dimacs,Tesla,dead-edge,Überturbine Wheels->Tow Package,SAT,141583
+dimacs,Tesla,dead-edge,Tow Package->All-Black Interior,SAT,144834
+dimacs,Tesla,dead-edge,Tow Package->Black and White Interior,SAT,139500
+dimacs,Tesla,dead-edge,"Tow Package->Cream
+Interior",SAT,137834
+dimacs,Tesla,dead-edge,Steering Wheel->Order with Card,SAT,148500
+dimacs,Tesla,dead-edge,Yoke Steering->Order with Card,SAT,146125
+dimacs,Tesla,dead-edge,Steering Wheel->Air Compressor+ Tire Repair Kit,SAT,153542
+dimacs,Tesla,dead-edge,Yoke Steering->Air Compressor+ Tire Repair Kit,SAT,138667
+dimacs,Tesla,dead-edge,Yoke Steering->Car Cover,SAT,136542
+dimacs,Tesla,dead-edge,Steering Wheel->Car Cover,SAT,138167
+dimacs,Tesla,dead-edge,Steering Wheel->Sunshade,SAT,150916
+dimacs,Tesla,dead-edge,Yoke Steering->Sunshade,SAT,147625
+dimacs,Tesla,dead-edge,Steering Wheel->Roof Rack,SAT,147791
+dimacs,Tesla,dead-edge,Yoke Steering->Roof Rack,SAT,139542
+dimacs,Tesla,dead-edge,Steering Wheel->All-Weather Interior Liners,SAT,148542
+dimacs,Tesla,dead-edge,Yoke Steering->All-Weather Interior Liners,SAT,145125
+dimacs,Tesla,dead-edge,Steering Wheel->Center Console Trays,SAT,144167
+dimacs,Tesla,dead-edge,Steering Wheel->Mobile Charger,SAT,133833
+dimacs,Tesla,dead-edge,Yoke Steering->Mobile Charger,SAT,140750
+dimacs,Tesla,dead-edge,Steering Wheel->Home Charger,SAT,141042
+dimacs,Tesla,dead-edge,Yoke Steering->Home Charger,SAT,139459
+dimacs,Tesla,dead-edge,Steering Wheel->Drive Anywhere Package,SAT,140125
+dimacs,Tesla,dead-edge,Yoke Steering->Drive Anywhere Package,SAT,150042
+dimacs,Tesla,dead-edge,Full Self-Driving->Order with Card,SAT,148625
+dimacs,Tesla,dead-edge,Full Self-Driving->Air Compressor+ Tire Repair Kit,SAT,147833
+dimacs,Tesla,dead-edge,Full Self-Driving->Car Cover,SAT,140042
+dimacs,Tesla,dead-edge,Full Self-Driving->Sunshade,SAT,146250
+dimacs,Tesla,dead-edge,Full Self-Driving->Roof Rack,SAT,140666
+dimacs,Tesla,dead-edge,Full Self-Driving->All-Weather Interior Liners,SAT,154542
+dimacs,Tesla,dead-edge,Full Self-Driving->Center Console Trays,SAT,142958
+dimacs,Tesla,dead-edge,Full Self-Driving->Mobile Charger,SAT,134459
+dimacs,Tesla,dead-edge,Full Self-Driving->Home Charger,SAT,144458
+dimacs,Tesla,dead-edge,Drive Anywhere Package->Order with Card,SAT,146292
+dimacs,Tesla,dead-edge,Drive Anywhere Package->Air Compressor+ Tire Repair Kit,SAT,138917
+dimacs,Tesla,dead-edge,Drive Anywhere Package->Car Cover,SAT,139666
+dimacs,Tesla,dead-edge,Drive Anywhere Package->Sunshade,SAT,143166
+dimacs,Tesla,dead-edge,Drive Anywhere Package->Roof Rack,SAT,136083
+dimacs,Tesla,dead-edge,Drive Anywhere Package->All-Weather Interior Liners,SAT,140250
+dimacs,Tesla,dead-edge,Drive Anywhere Package->Mobile Charger,SAT,147042
+dimacs,Tesla,dead-edge,Home Charger->Order with Card,SAT,138791
+dimacs,Tesla,dead-edge,Home Charger->Air Compressor+ Tire Repair Kit,SAT,138875
+dimacs,Tesla,dead-edge,Home Charger->Car Cover,SAT,138459
+dimacs,Tesla,dead-edge,Home Charger->Sunshade,SAT,147416
+dimacs,Tesla,dead-edge,Home Charger->Roof Rack,SAT,133000
+dimacs,Tesla,dead-edge,Home Charger->All-Weather Interior Liners,SAT,132834
+dimacs,Tesla,dead-edge,Home Charger->Center Console Trays,SAT,140708
+dimacs,Tesla,dead-edge,Mobile Charger->Order with Card,SAT,139875
+dimacs,Tesla,dead-edge,Mobile Charger->Air Compressor+ Tire Repair Kit,SAT,137083
+dimacs,Tesla,dead-edge,Mobile Charger->Car Cover,SAT,135000
+dimacs,Tesla,dead-edge,Mobile Charger->Sunshade,SAT,139166
+dimacs,Tesla,dead-edge,Mobile Charger->Roof Rack,SAT,134875
+dimacs,Tesla,dead-edge,Mobile Charger->All-Weather Interior Liners,SAT,136791
+dimacs,Tesla,dead-edge,Center Console Trays->Order with Card,SAT,141875
+dimacs,Tesla,dead-edge,Center Console Trays->Roof Rack,SAT,144375
+dimacs,Tesla,dead-edge,Center Console Trays->Sunshade,SAT,146791
+dimacs,Tesla,dead-edge,All-Weather Interior Liners->Order with Card,SAT,152625
+dimacs,Tesla,dead-edge,Sunshade->All-Weather Interior Liners,SAT,142833
+dimacs,Tesla,dead-edge,Roof Rack->Order with Card,SAT,139125
+dimacs,Tesla,dead-edge,Sunshade->Order with Card,SAT,139250
+dimacs,Tesla,dead-edge,Car Cover->Order with Card,SAT,162958
+dimacs,Tesla,dead-edge,Sunshade->Roof Rack,SAT,149458
+dimacs,Tesla,dead-edge,All-Weather Interior Liners->Air Compressor+ Tire Repair Kit,SAT,144042
+dimacs,Tesla,dead-edge,Car Cover->All-Weather Interior Liners,SAT,138541
+dimacs,Tesla,dead-edge,Name on Card->Card Number,SAT,152208
+dimacs,Tesla,dead-edge,"Card Number->Expiration
+Month",SAT,141250
+dimacs,Tesla,dead-edge,"Expiration
+Month->Expiration Year",SAT,147708
+dimacs,Tesla,dead-edge,Expiration Year->Security Code,SAT,135792
+dimacs,Tesla,dead-edge,Security Code->ZIP Code,SAT,133458
+dimacs,Tesla,dead-edge,First Name->Last Name,SAT,131375
+dimacs,Tesla,dead-edge,Last Name->Email Address,SAT,128875
+dimacs,Tesla,dead-edge,Email Address->Confirm Email Address,SAT,128083
+dimacs,Tesla,dead-edge,Confirm Email Address->Country Code,SAT,128625
+dimacs,Tesla,dead-edge,Country Code->Mobile Phone Number,SAT,128083
+dimacs,Tesla,dead-edge,Order with Card->First Name,SAT,126500
+dimacs,Tesla,dead-edge,Mobile Phone Number->Enter Shipping Address,SAT,127208
+dimacs,Tesla,dead-edge,"Enter Shipping Address->Enter apartment,suite,etc",SAT,130833
+dimacs,Tesla,dead-edge,"Enter apartment,suite,etc->Name on Card",SAT,127917
+dimacs,Tesla,dead-edge,ZIP Code->],SAT,136792
+dimacs,Tesla,core,Vehicles,UNSAT,10125
+dimacs,Tesla,reachable,[,SAT,357208
+dimacs,Tesla,false-optional,Vehicles|[,UNSAT,18875
+dimacs,Tesla,core,Order with Card,UNSAT,7541
+dimacs,Tesla,reachable,Air Compressor+ Tire Repair Kit,SAT,153000
+dimacs,Tesla,false-optional,Order with Card|Air Compressor+ Tire Repair Kit,UNSAT,41583
+dimacs,Tesla,false-optional,Order with Card|Steering Wheel,UNSAT,19125
+dimacs,Tesla,false-optional,Order with Card|Yoke Steering,UNSAT,32625
+dimacs,Tesla,false-optional,Order with Card|Full Self-Driving,UNSAT,15292
+dimacs,Tesla,false-optional,Order with Card|Drive Anywhere Package,UNSAT,29000
+dimacs,Tesla,false-optional,Order with Card|Home Charger,UNSAT,15167
+dimacs,Tesla,false-optional,Order with Card|Mobile Charger,UNSAT,13958
+dimacs,Tesla,false-optional,Order with Card|Center Console Trays,UNSAT,15875
+dimacs,Tesla,false-optional,Order with Card|All-Weather Interior Liners,UNSAT,14500
+dimacs,Tesla,false-optional,Order with Card|Roof Rack,UNSAT,13917
+dimacs,Tesla,false-optional,Order with Card|Sunshade,UNSAT,29958
+dimacs,Tesla,false-optional,Order with Card|Car Cover,UNSAT,39625
+dimacs,Tesla,core,Order Now,UNSAT,7917
+dimacs,Tesla,reachable,Model 3,SAT,178625
+dimacs,Tesla,false-optional,Order Now|Model 3,UNSAT,61708
+dimacs,Tesla,false-optional,Order Now|Model Y,UNSAT,56959
+dimacs,Tesla,false-optional,Order Now|Model X,UNSAT,56125
+dimacs,Tesla,false-optional,Order Now|Model S,UNSAT,42292
+dimacs,Tesla,core,Model 3,SAT,196125
+dimacs,Tesla,reachable,Vehicles,SAT,215708
+dimacs,Tesla,false-optional,Model 3|Vehicles,SAT,161417
+dimacs,Tesla,core,Cash,SAT,227709
+dimacs,Tesla,reachable,Order Now,SAT,153333
+dimacs,Tesla,false-optional,Cash|Order Now,SAT,142542
+dimacs,Tesla,core,Lease,SAT,239166
+dimacs,Tesla,false-optional,Lease|Order Now,SAT,148042
+dimacs,Tesla,core,Finance,SAT,220541
+dimacs,Tesla,false-optional,Finance|Order Now,SAT,138292
+dimacs,Tesla,core,Include 5-year Savings,SAT,203583
+dimacs,Tesla,reachable,Cash,SAT,146583
+dimacs,Tesla,false-optional,Include 5-year Savings|Cash,SAT,150292
+dimacs,Tesla,core,Include Montly Savings,SAT,216625
+dimacs,Tesla,reachable,Lease,SAT,150458
+dimacs,Tesla,false-optional,Include Montly Savings|Lease,SAT,145959
+dimacs,Tesla,core,Rear-Wheel Drive,SAT,210291
+dimacs,Tesla,false-optional,Rear-Wheel Drive|Cash,SAT,140666
+dimacs,Tesla,core,Long Range Rear-Wheel Drive,SAT,208083
+dimacs,Tesla,false-optional,Long Range Rear-Wheel Drive|Cash,SAT,155750
+dimacs,Tesla,core,Long Range All-Wheel Drive,SAT,205875
+dimacs,Tesla,false-optional,Long Range All-Wheel Drive|Cash,SAT,136916
+dimacs,Tesla,core,Performance All-Wheel Drive,SAT,213625
+dimacs,Tesla,false-optional,Performance All-Wheel Drive|Cash,SAT,136833
+dimacs,Tesla,core,Stealth Grey,SAT,219000
+dimacs,Tesla,reachable,Rear-Wheel Drive,SAT,140791
+dimacs,Tesla,false-optional,Stealth Grey|Rear-Wheel Drive,SAT,138541
+dimacs,Tesla,core,Pearl White,SAT,209458
+dimacs,Tesla,false-optional,Pearl White|Rear-Wheel Drive,SAT,137417
+dimacs,Tesla,core,Deep Blue Metallic,SAT,201375
+dimacs,Tesla,false-optional,Deep Blue Metallic|Rear-Wheel Drive,SAT,138334
+dimacs,Tesla,core,Solid Black,SAT,220708
+dimacs,Tesla,false-optional,Solid Black|Rear-Wheel Drive,SAT,142667
+dimacs,Tesla,core,Ultra Red,SAT,214542
+dimacs,Tesla,false-optional,Ultra Red|Rear-Wheel Drive,SAT,133459
+dimacs,Tesla,core,QuickSliver,SAT,208708
+dimacs,Tesla,false-optional,QuickSliver|Rear-Wheel Drive,SAT,134000
+dimacs,Tesla,core,Photon Wheels,SAT,225083
+dimacs,Tesla,reachable,Stealth Grey,SAT,152292
+dimacs,Tesla,false-optional,Photon Wheels|Stealth Grey,SAT,141417
+dimacs,Tesla,core,Nova Wheels,SAT,221125
+dimacs,Tesla,false-optional,Nova Wheels|Stealth Grey,SAT,140542
+dimacs,Tesla,core,Warp Wheels,SAT,211583
+dimacs,Tesla,false-optional,Warp Wheels|Stealth Grey,SAT,139500
+dimacs,Tesla,core,All-Black Interior,SAT,264833
+dimacs,Tesla,reachable,Photon Wheels,SAT,145125
+dimacs,Tesla,false-optional,All-Black Interior|Photon Wheels,SAT,139958
+dimacs,Tesla,core,Black and White Interior,SAT,229083
+dimacs,Tesla,false-optional,Black and White Interior|Photon Wheels,SAT,143417
+dimacs,Tesla,core,Five-Seat,SAT,183208
+dimacs,Tesla,reachable,All-Black Interior,SAT,156667
+dimacs,Tesla,false-optional,Five-Seat|All-Black Interior,SAT,148417
+dimacs,Tesla,core,Full Self-Driving,SAT,228292
+dimacs,Tesla,reachable,Steering Wheel,SAT,149750
+dimacs,Tesla,false-optional,Full Self-Driving|Steering Wheel,SAT,146250
+dimacs,Tesla,core,Home Charger,SAT,209667
+dimacs,Tesla,reachable,Drive Anywhere Package,SAT,171625
+dimacs,Tesla,false-optional,Home Charger|Drive Anywhere Package,SAT,141792
+dimacs,Tesla,core,Mobile Charger,SAT,220834
+dimacs,Tesla,reachable,Home Charger,SAT,166875
+dimacs,Tesla,false-optional,Mobile Charger|Home Charger,SAT,144292
+dimacs,Tesla,core,Center Console Trays,SAT,226125
+dimacs,Tesla,reachable,Mobile Charger,SAT,158083
+dimacs,Tesla,false-optional,Center Console Trays|Mobile Charger,SAT,144334
+dimacs,Tesla,core,All-Weather Interior Liners,SAT,237042
+dimacs,Tesla,reachable,Center Console Trays,SAT,149084
+dimacs,Tesla,false-optional,All-Weather Interior Liners|Center Console Trays,SAT,146542
+dimacs,Tesla,core,Roof Rack,SAT,231000
+dimacs,Tesla,reachable,All-Weather Interior Liners,SAT,150875
+dimacs,Tesla,false-optional,Roof Rack|All-Weather Interior Liners,SAT,141291
+dimacs,Tesla,core,Sunshade,SAT,219333
+dimacs,Tesla,reachable,Roof Rack,SAT,159250
+dimacs,Tesla,false-optional,Sunshade|Roof Rack,SAT,141583
+dimacs,Tesla,core,Car Cover,SAT,219291
+dimacs,Tesla,reachable,Sunshade,SAT,152625
+dimacs,Tesla,false-optional,Car Cover|Sunshade,SAT,140375
+dimacs,Tesla,core,Air Compressor+ Tire Repair Kit,SAT,226250
+dimacs,Tesla,reachable,Car Cover,SAT,175000
+dimacs,Tesla,false-optional,Air Compressor+ Tire Repair Kit|Car Cover,SAT,150709
+dimacs,Tesla,core,Drive Anywhere Package,SAT,237084
+dimacs,Tesla,reachable,Full Self-Driving,SAT,160834
+dimacs,Tesla,false-optional,Drive Anywhere Package|Full Self-Driving,SAT,150709
+dimacs,Tesla,core,Steering Wheel,SAT,231625
+dimacs,Tesla,reachable,Five-Seat,SAT,152625
+dimacs,Tesla,false-optional,Steering Wheel|Five-Seat,SAT,149042
+dimacs,Tesla,core,Model S,SAT,210166
+dimacs,Tesla,false-optional,Model S|Vehicles,SAT,172084
+dimacs,Tesla,core,Model X,SAT,220000
+dimacs,Tesla,false-optional,Model X|Vehicles,SAT,194375
+dimacs,Tesla,core,Model Y,SAT,205458
+dimacs,Tesla,false-optional,Model Y|Vehicles,SAT,217167
+dimacs,Tesla,core,Gemini Dark Wheels,SAT,215666
+dimacs,Tesla,false-optional,Gemini Dark Wheels|Stealth Grey,SAT,142292
+dimacs,Tesla,core,Induction Wheels,SAT,212083
+dimacs,Tesla,false-optional,Induction Wheels|Stealth Grey,SAT,144000
+dimacs,Tesla,core,Überturbine Wheels,SAT,227459
+dimacs,Tesla,false-optional,Überturbine Wheels|Stealth Grey,SAT,140125
+dimacs,Tesla,core,Cyberstream Wheels,SAT,219125
+dimacs,Tesla,false-optional,Cyberstream Wheels|Stealth Grey,SAT,136875
+dimacs,Tesla,core,Tempest Wheels,SAT,215459
+dimacs,Tesla,false-optional,Tempest Wheels|Stealth Grey,SAT,139833
+dimacs,Tesla,core,Arachind Wheels,SAT,202167
+dimacs,Tesla,false-optional,Arachind Wheels|Stealth Grey,SAT,147125
+dimacs,Tesla,core,"Cream
+Interior",SAT,253250
+dimacs,Tesla,reachable,Cyberstream Wheels,SAT,219667
+dimacs,Tesla,false-optional,"Cream
+Interior|Cyberstream Wheels",SAT,159667
+dimacs,Tesla,core,All-Wheel Drive,SAT,221000
+dimacs,Tesla,false-optional,All-Wheel Drive|Cash,SAT,148750
+dimacs,Tesla,core,Plaid,SAT,217417
+dimacs,Tesla,false-optional,Plaid|Cash,SAT,153250
+dimacs,Tesla,core,Six-Seat,SAT,217667
+dimacs,Tesla,false-optional,Six-Seat|All-Black Interior,SAT,145708
+dimacs,Tesla,core,Seven-Seat,SAT,206625
+dimacs,Tesla,false-optional,Seven-Seat|All-Black Interior,SAT,143833
+dimacs,Tesla,core,Turbine Wheels,SAT,208958
+dimacs,Tesla,false-optional,Turbine Wheels|Stealth Grey,SAT,140750
+dimacs,Tesla,core,Yoke Steering,SAT,194334
+dimacs,Tesla,false-optional,Yoke Steering|Five-Seat,SAT,146916
+dimacs,Tesla,core,Tow Package,SAT,210208
+dimacs,Tesla,false-optional,Tow Package|Cyberstream Wheels,UNSAT,61000
+dimacs,Tesla,false-optional,Tow Package|Turbine Wheels,UNSAT,50375
+dimacs,Tesla,false-optional,Tow Package|Gemini Dark Wheels,SAT,148791
+dimacs,Tesla,core,Name on Card,UNSAT,10667
+dimacs,Tesla,reachable,"Enter apartment,suite,etc",SAT,150916
+dimacs,Tesla,false-optional,"Name on Card|Enter apartment,suite,etc",UNSAT,18083
+dimacs,Tesla,core,Card Number,UNSAT,7625
+dimacs,Tesla,reachable,Name on Card,SAT,132667
+dimacs,Tesla,false-optional,Card Number|Name on Card,UNSAT,18083
+dimacs,Tesla,core,"Expiration
+Month",UNSAT,7584
+dimacs,Tesla,reachable,Card Number,SAT,135541
+dimacs,Tesla,false-optional,"Expiration
+Month|Card Number",UNSAT,18375
+dimacs,Tesla,core,Expiration Year,UNSAT,8125
+dimacs,Tesla,reachable,"Expiration
+Month",SAT,131292
+dimacs,Tesla,false-optional,"Expiration Year|Expiration
+Month",UNSAT,17791
+dimacs,Tesla,core,Security Code,UNSAT,8000
+dimacs,Tesla,reachable,Expiration Year,SAT,127708
+dimacs,Tesla,false-optional,Security Code|Expiration Year,UNSAT,17708
+dimacs,Tesla,core,ZIP Code,UNSAT,7792
+dimacs,Tesla,reachable,Security Code,SAT,127416
+dimacs,Tesla,false-optional,ZIP Code|Security Code,UNSAT,18042
+dimacs,Tesla,core,First Name,UNSAT,7958
+dimacs,Tesla,reachable,Order with Card,SAT,126042
+dimacs,Tesla,false-optional,First Name|Order with Card,UNSAT,17291
+dimacs,Tesla,core,Last Name,UNSAT,7959
+dimacs,Tesla,reachable,First Name,SAT,131292
+dimacs,Tesla,false-optional,Last Name|First Name,UNSAT,17458
+dimacs,Tesla,core,Email Address,UNSAT,8166
+dimacs,Tesla,reachable,Last Name,SAT,127750
+dimacs,Tesla,false-optional,Email Address|Last Name,UNSAT,17084
+dimacs,Tesla,core,Confirm Email Address,UNSAT,8041
+dimacs,Tesla,reachable,Email Address,SAT,127167
+dimacs,Tesla,false-optional,Confirm Email Address|Email Address,UNSAT,17291
+dimacs,Tesla,core,Country Code,UNSAT,8042
+dimacs,Tesla,reachable,Confirm Email Address,SAT,126791
+dimacs,Tesla,false-optional,Country Code|Confirm Email Address,UNSAT,17167
+dimacs,Tesla,core,Mobile Phone Number,UNSAT,8458
+dimacs,Tesla,reachable,Country Code,SAT,126583
+dimacs,Tesla,false-optional,Mobile Phone Number|Country Code,UNSAT,17334
+dimacs,Tesla,core,Enter Shipping Address,UNSAT,7875
+dimacs,Tesla,reachable,Mobile Phone Number,SAT,124667
+dimacs,Tesla,false-optional,Enter Shipping Address|Mobile Phone Number,UNSAT,17625
+dimacs,Tesla,core,"Enter apartment,suite,etc",UNSAT,7875
+dimacs,Tesla,reachable,Enter Shipping Address,SAT,124791
+dimacs,Tesla,false-optional,"Enter apartment,suite,etc|Enter Shipping Address",UNSAT,17250
+dimacs,Tesla,hidden-unreachable,Vehicles,UNSAT,8041
+dimacs,Tesla,hidden-dead-end,Vehicles,UNSAT,756292
+dimacs,Tesla,hidden-unreachable,Order with Card,UNSAT,22625
+dimacs,Tesla,hidden-dead-end,Order with Card,UNSAT,13792
+dimacs,Tesla,hidden-unreachable,Order Now,UNSAT,9958
+dimacs,Tesla,hidden-dead-end,Order Now,UNSAT,141750
+dimacs,Tesla,hidden-unreachable,Model 3,UNSAT,42958
+dimacs,Tesla,hidden-dead-end,Model 3,UNSAT,55250
+dimacs,Tesla,hidden-unreachable,Cash,UNSAT,12708
+dimacs,Tesla,hidden-dead-end,Cash,UNSAT,52292
+dimacs,Tesla,hidden-unreachable,Lease,UNSAT,13375
+dimacs,Tesla,hidden-dead-end,Lease,UNSAT,45458
+dimacs,Tesla,hidden-unreachable,Finance,UNSAT,13792
+dimacs,Tesla,hidden-dead-end,Finance,UNSAT,44125
+dimacs,Tesla,hidden-unreachable,Include 5-year Savings,UNSAT,15083
+dimacs,Tesla,hidden-dead-end,Include 5-year Savings,UNSAT,45000
+dimacs,Tesla,hidden-unreachable,Include Montly Savings,UNSAT,132792
+dimacs,Tesla,hidden-dead-end,Include Montly Savings,UNSAT,61083
+dimacs,Tesla,hidden-unreachable,Rear-Wheel Drive,UNSAT,40917
+dimacs,Tesla,hidden-dead-end,Rear-Wheel Drive,UNSAT,53916
+dimacs,Tesla,hidden-unreachable,Long Range Rear-Wheel Drive,UNSAT,23292
+dimacs,Tesla,hidden-dead-end,Long Range Rear-Wheel Drive,UNSAT,188458
+dimacs,Tesla,hidden-unreachable,Long Range All-Wheel Drive,UNSAT,35042
+dimacs,Tesla,hidden-dead-end,Long Range All-Wheel Drive,UNSAT,126166
+dimacs,Tesla,hidden-unreachable,Performance All-Wheel Drive,UNSAT,26542
+dimacs,Tesla,hidden-dead-end,Performance All-Wheel Drive,UNSAT,25125
+dimacs,Tesla,hidden-unreachable,Stealth Grey,UNSAT,123417
+dimacs,Tesla,hidden-dead-end,Stealth Grey,UNSAT,190208
+dimacs,Tesla,hidden-unreachable,Pearl White,UNSAT,161792
+dimacs,Tesla,hidden-dead-end,Pearl White,UNSAT,38500
+dimacs,Tesla,hidden-unreachable,Deep Blue Metallic,UNSAT,20083
+dimacs,Tesla,hidden-dead-end,Deep Blue Metallic,UNSAT,27250
+dimacs,Tesla,hidden-unreachable,Solid Black,UNSAT,18833
+dimacs,Tesla,hidden-dead-end,Solid Black,UNSAT,25667
+dimacs,Tesla,hidden-unreachable,Ultra Red,UNSAT,18375
+dimacs,Tesla,hidden-dead-end,Ultra Red,UNSAT,24042
+dimacs,Tesla,hidden-unreachable,QuickSliver,UNSAT,18458
+dimacs,Tesla,hidden-dead-end,QuickSliver,UNSAT,24042
+dimacs,Tesla,hidden-unreachable,Photon Wheels,UNSAT,40541
+dimacs,Tesla,hidden-dead-end,Photon Wheels,UNSAT,47834
+dimacs,Tesla,hidden-unreachable,Nova Wheels,UNSAT,34084
+dimacs,Tesla,hidden-dead-end,Nova Wheels,UNSAT,44458
+dimacs,Tesla,hidden-unreachable,Warp Wheels,UNSAT,37959
+dimacs,Tesla,hidden-dead-end,Warp Wheels,UNSAT,48583
+dimacs,Tesla,hidden-unreachable,All-Black Interior,UNSAT,150709
+dimacs,Tesla,hidden-dead-end,All-Black Interior,UNSAT,120167
+dimacs,Tesla,hidden-unreachable,Black and White Interior,UNSAT,122833
+dimacs,Tesla,hidden-dead-end,Black and White Interior,UNSAT,44709
+dimacs,Tesla,hidden-unreachable,Five-Seat,UNSAT,147208
+dimacs,Tesla,hidden-dead-end,Five-Seat,UNSAT,25292
+dimacs,Tesla,hidden-unreachable,Full Self-Driving,UNSAT,185000
+dimacs,Tesla,hidden-dead-end,Full Self-Driving,UNSAT,23625
+dimacs,Tesla,hidden-unreachable,Home Charger,UNSAT,10375
+dimacs,Tesla,hidden-dead-end,Home Charger,UNSAT,14417
+dimacs,Tesla,hidden-unreachable,Mobile Charger,UNSAT,9792
+dimacs,Tesla,hidden-dead-end,Mobile Charger,UNSAT,13709
+dimacs,Tesla,hidden-unreachable,Center Console Trays,UNSAT,142042
+dimacs,Tesla,hidden-dead-end,Center Console Trays,UNSAT,25375
+dimacs,Tesla,hidden-unreachable,All-Weather Interior Liners,UNSAT,12417
+dimacs,Tesla,hidden-dead-end,All-Weather Interior Liners,UNSAT,14709
+dimacs,Tesla,hidden-unreachable,Roof Rack,UNSAT,10625
+dimacs,Tesla,hidden-dead-end,Roof Rack,UNSAT,14041
+dimacs,Tesla,hidden-unreachable,Sunshade,UNSAT,23333
+dimacs,Tesla,hidden-dead-end,Sunshade,UNSAT,25166
+dimacs,Tesla,hidden-unreachable,Car Cover,UNSAT,33208
+dimacs,Tesla,hidden-dead-end,Car Cover,UNSAT,37709
+dimacs,Tesla,hidden-unreachable,Air Compressor+ Tire Repair Kit,UNSAT,27542
+dimacs,Tesla,hidden-dead-end,Air Compressor+ Tire Repair Kit,UNSAT,33250
+dimacs,Tesla,hidden-unreachable,Drive Anywhere Package,UNSAT,22625
+dimacs,Tesla,hidden-dead-end,Drive Anywhere Package,UNSAT,28458
+dimacs,Tesla,hidden-unreachable,Steering Wheel,UNSAT,142875
+dimacs,Tesla,hidden-dead-end,Steering Wheel,UNSAT,31208
+dimacs,Tesla,hidden-unreachable,Model S,UNSAT,36541
+dimacs,Tesla,hidden-dead-end,Model S,UNSAT,51416
+dimacs,Tesla,hidden-unreachable,Model X,UNSAT,30000
+dimacs,Tesla,hidden-dead-end,Model X,UNSAT,52792
+dimacs,Tesla,hidden-unreachable,Model Y,UNSAT,32084
+dimacs,Tesla,hidden-dead-end,Model Y,UNSAT,49083
+dimacs,Tesla,hidden-unreachable,Gemini Dark Wheels,UNSAT,33667
+dimacs,Tesla,hidden-dead-end,Gemini Dark Wheels,UNSAT,46375
+dimacs,Tesla,hidden-unreachable,Induction Wheels,UNSAT,31958
+dimacs,Tesla,hidden-dead-end,Induction Wheels,UNSAT,43166
+dimacs,Tesla,hidden-unreachable,Überturbine Wheels,UNSAT,39125
+dimacs,Tesla,hidden-dead-end,Überturbine Wheels,UNSAT,48542
+dimacs,Tesla,hidden-unreachable,Cyberstream Wheels,UNSAT,32416
+dimacs,Tesla,hidden-dead-end,Cyberstream Wheels,UNSAT,46083
+dimacs,Tesla,hidden-unreachable,Tempest Wheels,UNSAT,33333
+dimacs,Tesla,hidden-dead-end,Tempest Wheels,UNSAT,39292
+dimacs,Tesla,hidden-unreachable,Arachind Wheels,UNSAT,31417
+dimacs,Tesla,hidden-dead-end,Arachind Wheels,UNSAT,37459
+dimacs,Tesla,hidden-unreachable,"Cream
+Interior",UNSAT,118500
+dimacs,Tesla,hidden-dead-end,"Cream
+Interior",UNSAT,55958
+dimacs,Tesla,hidden-unreachable,All-Wheel Drive,UNSAT,26416
+dimacs,Tesla,hidden-dead-end,All-Wheel Drive,UNSAT,42666
+dimacs,Tesla,hidden-unreachable,Plaid,UNSAT,21083
+dimacs,Tesla,hidden-dead-end,Plaid,UNSAT,26667
+dimacs,Tesla,hidden-unreachable,Six-Seat,UNSAT,33542
+dimacs,Tesla,hidden-dead-end,Six-Seat,UNSAT,41750
+dimacs,Tesla,hidden-unreachable,Seven-Seat,UNSAT,30583
+dimacs,Tesla,hidden-dead-end,Seven-Seat,UNSAT,32125
+dimacs,Tesla,hidden-unreachable,Turbine Wheels,UNSAT,32125
+dimacs,Tesla,hidden-dead-end,Turbine Wheels,UNSAT,45666
+dimacs,Tesla,hidden-unreachable,Yoke Steering,UNSAT,133083
+dimacs,Tesla,hidden-dead-end,Yoke Steering,UNSAT,38250
+dimacs,Tesla,hidden-unreachable,Tow Package,UNSAT,140958
+dimacs,Tesla,hidden-dead-end,Tow Package,UNSAT,23542
+dimacs,Tesla,hidden-unreachable,Name on Card,UNSAT,9334
+dimacs,Tesla,hidden-dead-end,Name on Card,UNSAT,14083
+dimacs,Tesla,hidden-unreachable,Card Number,UNSAT,9125
+dimacs,Tesla,hidden-dead-end,Card Number,UNSAT,12625
+dimacs,Tesla,hidden-unreachable,"Expiration
+Month",UNSAT,8834
+dimacs,Tesla,hidden-dead-end,"Expiration
+Month",UNSAT,12459
+dimacs,Tesla,hidden-unreachable,Expiration Year,UNSAT,9125
+dimacs,Tesla,hidden-dead-end,Expiration Year,UNSAT,13000
+dimacs,Tesla,hidden-unreachable,Security Code,UNSAT,8750
+dimacs,Tesla,hidden-dead-end,Security Code,UNSAT,12458
+dimacs,Tesla,hidden-unreachable,ZIP Code,UNSAT,8708
+dimacs,Tesla,hidden-dead-end,ZIP Code,UNSAT,12916
+dimacs,Tesla,hidden-unreachable,First Name,UNSAT,7958
+dimacs,Tesla,hidden-dead-end,First Name,UNSAT,13167
+dimacs,Tesla,hidden-unreachable,Last Name,UNSAT,7708
+dimacs,Tesla,hidden-dead-end,Last Name,UNSAT,12333
+dimacs,Tesla,hidden-unreachable,Email Address,UNSAT,8000
+dimacs,Tesla,hidden-dead-end,Email Address,UNSAT,12167
+dimacs,Tesla,hidden-unreachable,Confirm Email Address,UNSAT,8458
+dimacs,Tesla,hidden-dead-end,Confirm Email Address,UNSAT,14292
+dimacs,Tesla,hidden-unreachable,Country Code,UNSAT,8208
+dimacs,Tesla,hidden-dead-end,Country Code,UNSAT,12583
+dimacs,Tesla,hidden-unreachable,Mobile Phone Number,UNSAT,8208
+dimacs,Tesla,hidden-dead-end,Mobile Phone Number,UNSAT,12541
+dimacs,Tesla,hidden-unreachable,Enter Shipping Address,UNSAT,8334
+dimacs,Tesla,hidden-dead-end,Enter Shipping Address,UNSAT,12541
+dimacs,Tesla,hidden-unreachable,"Enter apartment,suite,etc",UNSAT,8333
+dimacs,Tesla,hidden-dead-end,"Enter apartment,suite,etc",UNSAT,12166
+dimacs,Tesla,no-complete-sequence,[,UNSAT,39958

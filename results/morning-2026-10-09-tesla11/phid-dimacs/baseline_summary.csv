@@ -1,0 +1,2 @@
+phid_source,model,products,product_source,load_ms,enumeration_ms,check_ms,per_product_median_us,per_product_mean_us,not_well_formed,repetitions
+dimacs,Tesla,428544,enumeration,130.6,148770.835,12839.858,29.33,29.96,0,11

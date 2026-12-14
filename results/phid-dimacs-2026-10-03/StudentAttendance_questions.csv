@@ -1,0 +1,406 @@
+phid_source,model,kind,element,answer,nanos
+dimacs,StudentAttendance,dead-event,log in,SAT,126584
+dimacs,StudentAttendance,dead-event,access as a teacher,SAT,101083
+dimacs,StudentAttendance,dead-event,turn editing on,SAT,90875
+dimacs,StudentAttendance,dead-event,open class records,SAT,110083
+dimacs,StudentAttendance,dead-event,delete class,SAT,96292
+dimacs,StudentAttendance,dead-event,confirm deletion,SAT,89292
+dimacs,StudentAttendance,dead-event,select the deletable class,SAT,83875
+dimacs,StudentAttendance,dead-event,add new class,SAT,108459
+dimacs,StudentAttendance,dead-event,enter the name of the class,SAT,191125
+dimacs,StudentAttendance,dead-event,enter the class detail,SAT,100917
+dimacs,StudentAttendance,dead-event,submit the class,SAT,88542
+dimacs,StudentAttendance,dead-event,select the editable class,SAT,93667
+dimacs,StudentAttendance,dead-event,update the name of the class,SAT,118917
+dimacs,StudentAttendance,dead-event,update the class detail,SAT,93209
+dimacs,StudentAttendance,dead-event,assign schedule,SAT,91791
+dimacs,StudentAttendance,dead-event,add new schedule,SAT,109417
+dimacs,StudentAttendance,dead-event,enter the days of the class,SAT,128291
+dimacs,StudentAttendance,dead-event,enter the hours of the class,SAT,103584
+dimacs,StudentAttendance,dead-event,submit the class schedule,SAT,88167
+dimacs,StudentAttendance,dead-event,update the days of the class,SAT,120167
+dimacs,StudentAttendance,dead-event,update the hours of the class,SAT,87292
+dimacs,StudentAttendance,dead-event,select the editable schedule,SAT,87208
+dimacs,StudentAttendance,dead-event,read the access card to the card reader,SAT,88334
+dimacs,StudentAttendance,dead-event,submit attendance,SAT,97667
+dimacs,StudentAttendance,dead-event,confirm your identity,SAT,93792
+dimacs,StudentAttendance,dead-event,open notification settings,SAT,94959
+dimacs,StudentAttendance,dead-event,confirm notification settings,SAT,85791
+dimacs,StudentAttendance,dead-event,receive notifications as Email,SAT,88458
+dimacs,StudentAttendance,dead-event,select the existing schedule,SAT,88625
+dimacs,StudentAttendance,dead-event,select the existing class,SAT,87500
+dimacs,StudentAttendance,dead-event,view schedule,SAT,96834
+dimacs,StudentAttendance,dead-event,view class,SAT,93000
+dimacs,StudentAttendance,dead-event,open student attendance records,SAT,94500
+dimacs,StudentAttendance,dead-event,select a class-list attendance record,SAT,87000
+dimacs,StudentAttendance,dead-event,select an editable student-record,SAT,85292
+dimacs,StudentAttendance,dead-event,edit attendance status,SAT,84833
+dimacs,StudentAttendance,dead-event,submit attendance record update,SAT,113084
+dimacs,StudentAttendance,dead-event,trace attendance activity of the class,SAT,98583
+dimacs,StudentAttendance,dead-event,select the existing record,SAT,91250
+dimacs,StudentAttendance,dead-event,view record,SAT,87167
+dimacs,StudentAttendance,dead-event,monitor current attendance status,SAT,84459
+dimacs,StudentAttendance,dead-event,open my attendance records,SAT,86000
+dimacs,StudentAttendance,dead-event,access as a student,SAT,93750
+dimacs,StudentAttendance,dead-event,show the barcode to the barcodereader,SAT,89792
+dimacs,StudentAttendance,dead-event,enter barcode manually,SAT,85709
+dimacs,StudentAttendance,dead-event,put your finger to the fingerprint scanner,SAT,88541
+dimacs,StudentAttendance,dead-event,receive notifications as SMS,SAT,92083
+dimacs,StudentAttendance,dead-event,show the QR code to the QR code reader,SAT,86458
+dimacs,StudentAttendance,dead-edge,[->log in,SAT,95625
+dimacs,StudentAttendance,dead-edge,access as a teacher->turn editing on,SAT,87666
+dimacs,StudentAttendance,dead-edge,log in->access as a teacher,SAT,93333
+dimacs,StudentAttendance,dead-edge,turn editing on->open class records,SAT,88333
+dimacs,StudentAttendance,dead-edge,delete class->confirm deletion,SAT,87291
+dimacs,StudentAttendance,dead-edge,select the deletable class->delete class,SAT,84125
+dimacs,StudentAttendance,dead-edge,confirm deletion->select the deletable class,SAT,85500
+dimacs,StudentAttendance,dead-edge,turn editing on->select the deletable class,SAT,82834
+dimacs,StudentAttendance,dead-edge,add new class->enter the name of the class,SAT,85917
+dimacs,StudentAttendance,dead-edge,enter the name of the class->enter the class detail,SAT,88125
+dimacs,StudentAttendance,dead-edge,add new class->enter the class detail,SAT,89041
+dimacs,StudentAttendance,dead-edge,enter the class detail->enter the name of the class,SAT,85458
+dimacs,StudentAttendance,dead-edge,enter the class detail->submit the class,SAT,84250
+dimacs,StudentAttendance,dead-edge,enter the name of the class->submit the class,SAT,83250
+dimacs,StudentAttendance,dead-edge,enter the name of the class->enter the name of the class,SAT,83500
+dimacs,StudentAttendance,dead-edge,enter the class detail->enter the class detail,SAT,88000
+dimacs,StudentAttendance,dead-edge,turn editing on->add new class,SAT,84916
+dimacs,StudentAttendance,dead-edge,submit the class->],SAT,84500
+dimacs,StudentAttendance,dead-edge,update the name of the class->update the class detail,SAT,86750
+dimacs,StudentAttendance,dead-edge,update the class detail->update the name of the class,SAT,88375
+dimacs,StudentAttendance,dead-edge,update the name of the class->update the name of the class,SAT,84458
+dimacs,StudentAttendance,dead-edge,update the class detail->update the class detail,SAT,90250
+dimacs,StudentAttendance,dead-edge,select the editable class->update the name of the class,SAT,86250
+dimacs,StudentAttendance,dead-edge,select the editable class->update the class detail,SAT,83417
+dimacs,StudentAttendance,dead-edge,turn editing on->select the editable class,SAT,86834
+dimacs,StudentAttendance,dead-edge,update the name of the class->submit the class,SAT,89041
+dimacs,StudentAttendance,dead-edge,update the class detail->submit the class,SAT,100042
+dimacs,StudentAttendance,dead-edge,confirm deletion->],SAT,93750
+dimacs,StudentAttendance,dead-edge,select the editable class->assign schedule,SAT,88916
+dimacs,StudentAttendance,dead-edge,add new schedule->enter the days of the class,SAT,87250
+dimacs,StudentAttendance,dead-edge,enter the days of the class->enter the hours of the class,SAT,103708
+dimacs,StudentAttendance,dead-edge,add new schedule->enter the hours of the class,SAT,84500
+dimacs,StudentAttendance,dead-edge,enter the hours of the class->enter the days of the class,SAT,102916
+dimacs,StudentAttendance,dead-edge,enter the hours of the class->submit the class schedule,SAT,85416
+dimacs,StudentAttendance,dead-edge,enter the days of the class->submit the class schedule,SAT,82750
+dimacs,StudentAttendance,dead-edge,enter the days of the class->enter the days of the class,SAT,84542
+dimacs,StudentAttendance,dead-edge,enter the hours of the class->enter the hours of the class,SAT,93375
+dimacs,StudentAttendance,dead-edge,submit the class schedule->],SAT,84250
+dimacs,StudentAttendance,dead-edge,turn editing on->add new schedule,SAT,86792
+dimacs,StudentAttendance,dead-edge,update the days of the class->update the days of the class,SAT,85084
+dimacs,StudentAttendance,dead-edge,update the hours of the class->update the hours of the class,SAT,83791
+dimacs,StudentAttendance,dead-edge,update the hours of the class->submit the class schedule,SAT,82000
+dimacs,StudentAttendance,dead-edge,update the days of the class->submit the class schedule,SAT,82792
+dimacs,StudentAttendance,dead-edge,select the editable schedule->update the days of the class,SAT,83541
+dimacs,StudentAttendance,dead-edge,select the editable schedule->update the hours of the class,SAT,86166
+dimacs,StudentAttendance,dead-edge,turn editing on->select the editable schedule,SAT,85625
+dimacs,StudentAttendance,dead-edge,assign schedule->select the editable schedule,SAT,93417
+dimacs,StudentAttendance,dead-edge,assign schedule->add new schedule,SAT,96958
+dimacs,StudentAttendance,dead-edge,read the access card to the card reader->read the access card to the card reader,SAT,88458
+dimacs,StudentAttendance,dead-edge,confirm your identity->],SAT,84625
+dimacs,StudentAttendance,dead-edge,[->submit attendance,SAT,85167
+dimacs,StudentAttendance,dead-edge,submit attendance->read the access card to the card reader,SAT,92125
+dimacs,StudentAttendance,dead-edge,read the access card to the card reader->confirm your identity,SAT,89417
+dimacs,StudentAttendance,dead-edge,log in->open notification settings,SAT,96542
+dimacs,StudentAttendance,dead-edge,confirm notification settings->],SAT,83708
+dimacs,StudentAttendance,dead-edge,open notification settings->receive notifications as Email,SAT,84375
+dimacs,StudentAttendance,dead-edge,receive notifications as Email->confirm notification settings,SAT,83459
+dimacs,StudentAttendance,dead-edge,open class records->select the existing schedule,SAT,85959
+dimacs,StudentAttendance,dead-edge,open class records->select the existing class,SAT,85125
+dimacs,StudentAttendance,dead-edge,select the existing schedule->view schedule,SAT,120959
+dimacs,StudentAttendance,dead-edge,view schedule->],SAT,83417
+dimacs,StudentAttendance,dead-edge,select the existing class->view class,SAT,87375
+dimacs,StudentAttendance,dead-edge,view class->],SAT,83917
+dimacs,StudentAttendance,dead-edge,turn editing on->open student attendance records,SAT,87709
+dimacs,StudentAttendance,dead-edge,open student attendance records->open class records,SAT,83500
+dimacs,StudentAttendance,dead-edge,open student attendance records->select a class-list attendance record,SAT,82875
+dimacs,StudentAttendance,dead-edge,open student attendance records->select an editable student-record,SAT,94125
+dimacs,StudentAttendance,dead-edge,select a class-list attendance record->edit attendance status,SAT,83166
+dimacs,StudentAttendance,dead-edge,select an editable student-record->edit attendance status,SAT,82500
+dimacs,StudentAttendance,dead-edge,edit attendance status->submit attendance record update,SAT,82916
+dimacs,StudentAttendance,dead-edge,submit attendance record update->],SAT,82041
+dimacs,StudentAttendance,dead-edge,select a class-list attendance record->trace attendance activity of the class,SAT,85500
+dimacs,StudentAttendance,dead-edge,trace attendance activity of the class->],SAT,81584
+dimacs,StudentAttendance,dead-edge,view record->],SAT,86834
+dimacs,StudentAttendance,dead-edge,select the existing record->view record,SAT,84750
+dimacs,StudentAttendance,dead-edge,monitor current attendance status->],SAT,89000
+dimacs,StudentAttendance,dead-edge,open my attendance records->select the existing record,SAT,87500
+dimacs,StudentAttendance,dead-edge,open my attendance records->monitor current attendance status,SAT,84084
+dimacs,StudentAttendance,dead-edge,log in->access as a student,SAT,88709
+dimacs,StudentAttendance,dead-edge,access as a student->open my attendance records,SAT,90708
+dimacs,StudentAttendance,dead-edge,access as a student->open class records,SAT,96375
+dimacs,StudentAttendance,dead-edge,show the barcode to the barcodereader->show the barcode to the barcodereader,SAT,88000
+dimacs,StudentAttendance,dead-edge,show the barcode to the barcodereader->enter barcode manually,SAT,82917
+dimacs,StudentAttendance,dead-edge,submit attendance->enter barcode manually,SAT,84333
+dimacs,StudentAttendance,dead-edge,submit attendance->show the barcode to the barcodereader,SAT,85042
+dimacs,StudentAttendance,dead-edge,enter barcode manually->confirm your identity,SAT,95208
+dimacs,StudentAttendance,dead-edge,show the barcode to the barcodereader->confirm your identity,SAT,85333
+dimacs,StudentAttendance,dead-edge,put your finger to the fingerprint scanner->put your finger to the fingerprint scanner,SAT,85750
+dimacs,StudentAttendance,dead-edge,open notification settings->receive notifications as SMS,SAT,85875
+dimacs,StudentAttendance,dead-edge,receive notifications as SMS->confirm notification settings,SAT,84750
+dimacs,StudentAttendance,dead-edge,submit attendance->put your finger to the fingerprint scanner,SAT,87958
+dimacs,StudentAttendance,dead-edge,put your finger to the fingerprint scanner->confirm your identity,SAT,84791
+dimacs,StudentAttendance,dead-edge,show the QR code to the QR code reader->show the QR code to the QR code reader,SAT,82250
+dimacs,StudentAttendance,dead-edge,submit attendance->show the QR code to the QR code reader,SAT,84541
+dimacs,StudentAttendance,dead-edge,show the QR code to the QR code reader->confirm your identity,SAT,84125
+dimacs,StudentAttendance,dead-edge,open my attendance records->open class records,SAT,94625
+dimacs,StudentAttendance,core,log in,UNSAT,6125
+dimacs,StudentAttendance,reachable,[,SAT,97416
+dimacs,StudentAttendance,false-optional,log in|[,UNSAT,21167
+dimacs,StudentAttendance,core,access as a teacher,SAT,93333
+dimacs,StudentAttendance,reachable,log in,SAT,96792
+dimacs,StudentAttendance,false-optional,access as a teacher|log in,SAT,89167
+dimacs,StudentAttendance,core,turn editing on,SAT,96375
+dimacs,StudentAttendance,reachable,access as a teacher,SAT,98375
+dimacs,StudentAttendance,false-optional,turn editing on|access as a teacher,UNSAT,22875
+dimacs,StudentAttendance,core,open class records,UNSAT,3666
+dimacs,StudentAttendance,reachable,turn editing on,SAT,81125
+dimacs,StudentAttendance,false-optional,open class records|turn editing on,UNSAT,20834
+dimacs,StudentAttendance,false-optional,open class records|open student attendance records,UNSAT,15583
+dimacs,StudentAttendance,false-optional,open class records|access as a student,UNSAT,15833
+dimacs,StudentAttendance,false-optional,open class records|open my attendance records,UNSAT,14291
+dimacs,StudentAttendance,core,delete class,SAT,88541
+dimacs,StudentAttendance,reachable,select the deletable class,SAT,94292
+dimacs,StudentAttendance,false-optional,delete class|select the deletable class,UNSAT,25208
+dimacs,StudentAttendance,core,confirm deletion,SAT,85791
+dimacs,StudentAttendance,reachable,delete class,SAT,96959
+dimacs,StudentAttendance,false-optional,confirm deletion|delete class,UNSAT,23666
+dimacs,StudentAttendance,core,select the deletable class,SAT,83541
+dimacs,StudentAttendance,reachable,confirm deletion,SAT,92625
+dimacs,StudentAttendance,false-optional,select the deletable class|confirm deletion,UNSAT,24625
+dimacs,StudentAttendance,false-optional,select the deletable class|turn editing on,SAT,91333
+dimacs,StudentAttendance,core,add new class,SAT,106500
+dimacs,StudentAttendance,false-optional,add new class|turn editing on,SAT,94458
+dimacs,StudentAttendance,core,enter the name of the class,SAT,96959
+dimacs,StudentAttendance,reachable,add new class,SAT,105916
+dimacs,StudentAttendance,false-optional,enter the name of the class|add new class,UNSAT,23750
+dimacs,StudentAttendance,false-optional,enter the name of the class|enter the class detail,UNSAT,19250
+dimacs,StudentAttendance,false-optional,enter the name of the class|enter the name of the class,UNSAT,16708
+dimacs,StudentAttendance,core,enter the class detail,SAT,82375
+dimacs,StudentAttendance,reachable,enter the name of the class,SAT,95458
+dimacs,StudentAttendance,false-optional,enter the class detail|enter the name of the class,UNSAT,23333
+dimacs,StudentAttendance,false-optional,enter the class detail|add new class,UNSAT,17792
+dimacs,StudentAttendance,false-optional,enter the class detail|enter the class detail,UNSAT,20833
+dimacs,StudentAttendance,core,submit the class,SAT,94625
+dimacs,StudentAttendance,reachable,enter the class detail,SAT,91375
+dimacs,StudentAttendance,false-optional,submit the class|enter the class detail,UNSAT,21459
+dimacs,StudentAttendance,false-optional,submit the class|enter the name of the class,UNSAT,16333
+dimacs,StudentAttendance,false-optional,submit the class|update the name of the class,UNSAT,20292
+dimacs,StudentAttendance,false-optional,submit the class|update the class detail,UNSAT,34208
+dimacs,StudentAttendance,core,select the editable class,SAT,90500
+dimacs,StudentAttendance,false-optional,select the editable class|turn editing on,SAT,93625
+dimacs,StudentAttendance,core,update the name of the class,SAT,104417
+dimacs,StudentAttendance,reachable,update the class detail,SAT,94625
+dimacs,StudentAttendance,false-optional,update the name of the class|update the class detail,UNSAT,23334
+dimacs,StudentAttendance,false-optional,update the name of the class|update the name of the class,UNSAT,18458
+dimacs,StudentAttendance,false-optional,update the name of the class|select the editable class,UNSAT,19750
+dimacs,StudentAttendance,core,update the class detail,SAT,84167
+dimacs,StudentAttendance,reachable,update the name of the class,SAT,92833
+dimacs,StudentAttendance,false-optional,update the class detail|update the name of the class,UNSAT,23708
+dimacs,StudentAttendance,false-optional,update the class detail|update the class detail,UNSAT,18416
+dimacs,StudentAttendance,false-optional,update the class detail|select the editable class,UNSAT,17666
+dimacs,StudentAttendance,core,assign schedule,SAT,100708
+dimacs,StudentAttendance,reachable,select the editable class,SAT,94833
+dimacs,StudentAttendance,false-optional,assign schedule|select the editable class,SAT,90125
+dimacs,StudentAttendance,core,add new schedule,SAT,100542
+dimacs,StudentAttendance,false-optional,add new schedule|turn editing on,SAT,95916
+dimacs,StudentAttendance,core,enter the days of the class,SAT,97667
+dimacs,StudentAttendance,reachable,add new schedule,SAT,97500
+dimacs,StudentAttendance,false-optional,enter the days of the class|add new schedule,UNSAT,23667
+dimacs,StudentAttendance,false-optional,enter the days of the class|enter the hours of the class,UNSAT,16917
+dimacs,StudentAttendance,false-optional,enter the days of the class|enter the days of the class,UNSAT,15583
+dimacs,StudentAttendance,core,enter the hours of the class,SAT,85042
+dimacs,StudentAttendance,reachable,enter the days of the class,SAT,94542
+dimacs,StudentAttendance,false-optional,enter the hours of the class|enter the days of the class,UNSAT,20750
+dimacs,StudentAttendance,false-optional,enter the hours of the class|add new schedule,UNSAT,16458
+dimacs,StudentAttendance,false-optional,enter the hours of the class|enter the hours of the class,UNSAT,16458
+dimacs,StudentAttendance,core,submit the class schedule,SAT,85000
+dimacs,StudentAttendance,reachable,enter the hours of the class,SAT,97333
+dimacs,StudentAttendance,false-optional,submit the class schedule|enter the hours of the class,UNSAT,22500
+dimacs,StudentAttendance,false-optional,submit the class schedule|enter the days of the class,UNSAT,16375
+dimacs,StudentAttendance,false-optional,submit the class schedule|update the hours of the class,UNSAT,19042
+dimacs,StudentAttendance,false-optional,submit the class schedule|update the days of the class,UNSAT,18375
+dimacs,StudentAttendance,core,update the days of the class,SAT,85667
+dimacs,StudentAttendance,reachable,update the days of the class,SAT,96708
+dimacs,StudentAttendance,false-optional,update the days of the class|update the days of the class,UNSAT,24041
+dimacs,StudentAttendance,false-optional,update the days of the class|select the editable schedule,UNSAT,18041
+dimacs,StudentAttendance,core,update the hours of the class,SAT,83208
+dimacs,StudentAttendance,reachable,update the hours of the class,SAT,99000
+dimacs,StudentAttendance,false-optional,update the hours of the class|update the hours of the class,UNSAT,26542
+dimacs,StudentAttendance,false-optional,update the hours of the class|select the editable schedule,UNSAT,16042
+dimacs,StudentAttendance,core,select the editable schedule,SAT,83292
+dimacs,StudentAttendance,false-optional,select the editable schedule|turn editing on,SAT,94208
+dimacs,StudentAttendance,core,read the access card to the card reader,SAT,110500
+dimacs,StudentAttendance,reachable,read the access card to the card reader,SAT,90667
+dimacs,StudentAttendance,false-optional,read the access card to the card reader|read the access card to the card reader,UNSAT,26750
+dimacs,StudentAttendance,false-optional,read the access card to the card reader|submit attendance,SAT,82292
+dimacs,StudentAttendance,core,submit attendance,UNSAT,6042
+dimacs,StudentAttendance,false-optional,submit attendance|[,UNSAT,20500
+dimacs,StudentAttendance,core,confirm your identity,UNSAT,3667
+dimacs,StudentAttendance,false-optional,confirm your identity|read the access card to the card reader,UNSAT,21584
+dimacs,StudentAttendance,false-optional,confirm your identity|enter barcode manually,UNSAT,20250
+dimacs,StudentAttendance,false-optional,confirm your identity|show the barcode to the barcodereader,UNSAT,19750
+dimacs,StudentAttendance,false-optional,confirm your identity|put your finger to the fingerprint scanner,UNSAT,19750
+dimacs,StudentAttendance,false-optional,confirm your identity|show the QR code to the QR code reader,UNSAT,19041
+dimacs,StudentAttendance,core,open notification settings,UNSAT,4500
+dimacs,StudentAttendance,false-optional,open notification settings|log in,UNSAT,15708
+dimacs,StudentAttendance,core,confirm notification settings,UNSAT,7500
+dimacs,StudentAttendance,reachable,receive notifications as Email,SAT,80833
+dimacs,StudentAttendance,false-optional,confirm notification settings|receive notifications as Email,UNSAT,25125
+dimacs,StudentAttendance,false-optional,confirm notification settings|receive notifications as SMS,UNSAT,19750
+dimacs,StudentAttendance,core,receive notifications as Email,SAT,86709
+dimacs,StudentAttendance,reachable,open notification settings,SAT,95083
+dimacs,StudentAttendance,false-optional,receive notifications as Email|open notification settings,SAT,91667
+dimacs,StudentAttendance,core,select the existing schedule,SAT,102667
+dimacs,StudentAttendance,reachable,open class records,SAT,96208
+dimacs,StudentAttendance,false-optional,select the existing schedule|open class records,SAT,93416
+dimacs,StudentAttendance,core,select the existing class,SAT,102333
+dimacs,StudentAttendance,false-optional,select the existing class|open class records,SAT,96250
+dimacs,StudentAttendance,core,view schedule,SAT,103166
+dimacs,StudentAttendance,reachable,select the existing schedule,SAT,94666
+dimacs,StudentAttendance,false-optional,view schedule|select the existing schedule,UNSAT,20250
+dimacs,StudentAttendance,core,view class,SAT,90333
+dimacs,StudentAttendance,reachable,select the existing class,SAT,104750
+dimacs,StudentAttendance,false-optional,view class|select the existing class,UNSAT,18625
+dimacs,StudentAttendance,core,open student attendance records,SAT,87709
+dimacs,StudentAttendance,false-optional,open student attendance records|turn editing on,UNSAT,23250
+dimacs,StudentAttendance,core,select a class-list attendance record,SAT,115917
+dimacs,StudentAttendance,reachable,open student attendance records,SAT,93750
+dimacs,StudentAttendance,false-optional,select a class-list attendance record|open student attendance records,SAT,167292
+dimacs,StudentAttendance,core,select an editable student-record,SAT,102458
+dimacs,StudentAttendance,false-optional,select an editable student-record|open student attendance records,SAT,96208
+dimacs,StudentAttendance,core,edit attendance status,SAT,100333
+dimacs,StudentAttendance,reachable,select a class-list attendance record,SAT,93833
+dimacs,StudentAttendance,false-optional,edit attendance status|select a class-list attendance record,UNSAT,23417
+dimacs,StudentAttendance,false-optional,edit attendance status|select an editable student-record,UNSAT,18458
+dimacs,StudentAttendance,core,submit attendance record update,SAT,85541
+dimacs,StudentAttendance,reachable,edit attendance status,SAT,93084
+dimacs,StudentAttendance,false-optional,submit attendance record update|edit attendance status,UNSAT,26750
+dimacs,StudentAttendance,core,trace attendance activity of the class,SAT,92250
+dimacs,StudentAttendance,false-optional,trace attendance activity of the class|select a class-list attendance record,SAT,94792
+dimacs,StudentAttendance,core,select the existing record,SAT,96375
+dimacs,StudentAttendance,reachable,open my attendance records,SAT,120500
+dimacs,StudentAttendance,false-optional,select the existing record|open my attendance records,SAT,115792
+dimacs,StudentAttendance,core,view record,SAT,103875
+dimacs,StudentAttendance,reachable,select the existing record,SAT,94000
+dimacs,StudentAttendance,false-optional,view record|select the existing record,UNSAT,23250
+dimacs,StudentAttendance,core,monitor current attendance status,SAT,89083
+dimacs,StudentAttendance,false-optional,monitor current attendance status|open my attendance records,SAT,94584
+dimacs,StudentAttendance,core,open my attendance records,SAT,99209
+dimacs,StudentAttendance,reachable,access as a student,SAT,93458
+dimacs,StudentAttendance,false-optional,open my attendance records|access as a student,UNSAT,22584
+dimacs,StudentAttendance,core,access as a student,SAT,84167
+dimacs,StudentAttendance,false-optional,access as a student|log in,SAT,88916
+dimacs,StudentAttendance,core,show the barcode to the barcodereader,SAT,101458
+dimacs,StudentAttendance,reachable,show the barcode to the barcodereader,SAT,100000
+dimacs,StudentAttendance,false-optional,show the barcode to the barcodereader|show the barcode to the barcodereader,UNSAT,25709
+dimacs,StudentAttendance,false-optional,show the barcode to the barcodereader|submit attendance,SAT,91667
+dimacs,StudentAttendance,core,enter barcode manually,SAT,102000
+dimacs,StudentAttendance,false-optional,enter barcode manually|show the barcode to the barcodereader,UNSAT,27084
+dimacs,StudentAttendance,false-optional,enter barcode manually|submit attendance,SAT,83584
+dimacs,StudentAttendance,core,put your finger to the fingerprint scanner,SAT,98709
+dimacs,StudentAttendance,reachable,put your finger to the fingerprint scanner,SAT,94916
+dimacs,StudentAttendance,false-optional,put your finger to the fingerprint scanner|put your finger to the fingerprint scanner,UNSAT,25250
+dimacs,StudentAttendance,false-optional,put your finger to the fingerprint scanner|submit attendance,SAT,80291
+dimacs,StudentAttendance,core,receive notifications as SMS,SAT,86208
+dimacs,StudentAttendance,false-optional,receive notifications as SMS|open notification settings,SAT,91208
+dimacs,StudentAttendance,core,show the QR code to the QR code reader,SAT,99291
+dimacs,StudentAttendance,reachable,show the QR code to the QR code reader,SAT,88792
+dimacs,StudentAttendance,false-optional,show the QR code to the QR code reader|show the QR code to the QR code reader,UNSAT,24458
+dimacs,StudentAttendance,false-optional,show the QR code to the QR code reader|submit attendance,SAT,101042
+dimacs,StudentAttendance,hidden-unreachable,log in,UNSAT,4833
+dimacs,StudentAttendance,hidden-dead-end,log in,UNSAT,21500
+dimacs,StudentAttendance,hidden-unreachable,access as a teacher,UNSAT,4709
+dimacs,StudentAttendance,hidden-dead-end,access as a teacher,UNSAT,16459
+dimacs,StudentAttendance,hidden-unreachable,turn editing on,UNSAT,4625
+dimacs,StudentAttendance,hidden-dead-end,turn editing on,UNSAT,16458
+dimacs,StudentAttendance,hidden-unreachable,open class records,UNSAT,4542
+dimacs,StudentAttendance,hidden-dead-end,open class records,UNSAT,16083
+dimacs,StudentAttendance,hidden-unreachable,delete class,UNSAT,5666
+dimacs,StudentAttendance,hidden-dead-end,delete class,UNSAT,18334
+dimacs,StudentAttendance,hidden-unreachable,confirm deletion,UNSAT,6125
+dimacs,StudentAttendance,hidden-dead-end,confirm deletion,UNSAT,30000
+dimacs,StudentAttendance,hidden-unreachable,select the deletable class,UNSAT,6750
+dimacs,StudentAttendance,hidden-dead-end,select the deletable class,UNSAT,19708
+dimacs,StudentAttendance,hidden-unreachable,add new class,UNSAT,6208
+dimacs,StudentAttendance,hidden-dead-end,add new class,UNSAT,18250
+dimacs,StudentAttendance,hidden-unreachable,enter the name of the class,UNSAT,6334
+dimacs,StudentAttendance,hidden-dead-end,enter the name of the class,UNSAT,18000
+dimacs,StudentAttendance,hidden-unreachable,enter the class detail,UNSAT,6250
+dimacs,StudentAttendance,hidden-dead-end,enter the class detail,UNSAT,16875
+dimacs,StudentAttendance,hidden-unreachable,submit the class,UNSAT,5250
+dimacs,StudentAttendance,hidden-dead-end,submit the class,UNSAT,15583
+dimacs,StudentAttendance,hidden-unreachable,select the editable class,UNSAT,7791
+dimacs,StudentAttendance,hidden-dead-end,select the editable class,UNSAT,18833
+dimacs,StudentAttendance,hidden-unreachable,update the name of the class,UNSAT,6625
+dimacs,StudentAttendance,hidden-dead-end,update the name of the class,UNSAT,18250
+dimacs,StudentAttendance,hidden-unreachable,update the class detail,UNSAT,5875
+dimacs,StudentAttendance,hidden-dead-end,update the class detail,UNSAT,16875
+dimacs,StudentAttendance,hidden-unreachable,assign schedule,UNSAT,8875
+dimacs,StudentAttendance,hidden-dead-end,assign schedule,UNSAT,19917
+dimacs,StudentAttendance,hidden-unreachable,add new schedule,UNSAT,5625
+dimacs,StudentAttendance,hidden-dead-end,add new schedule,UNSAT,18958
+dimacs,StudentAttendance,hidden-unreachable,enter the days of the class,UNSAT,4875
+dimacs,StudentAttendance,hidden-dead-end,enter the days of the class,UNSAT,15167
+dimacs,StudentAttendance,hidden-unreachable,enter the hours of the class,UNSAT,4833
+dimacs,StudentAttendance,hidden-dead-end,enter the hours of the class,UNSAT,14709
+dimacs,StudentAttendance,hidden-unreachable,submit the class schedule,UNSAT,4792
+dimacs,StudentAttendance,hidden-dead-end,submit the class schedule,UNSAT,14333
+dimacs,StudentAttendance,hidden-unreachable,update the days of the class,UNSAT,7042
+dimacs,StudentAttendance,hidden-dead-end,update the days of the class,UNSAT,21875
+dimacs,StudentAttendance,hidden-unreachable,update the hours of the class,UNSAT,7375
+dimacs,StudentAttendance,hidden-dead-end,update the hours of the class,UNSAT,16958
+dimacs,StudentAttendance,hidden-unreachable,select the editable schedule,UNSAT,7459
+dimacs,StudentAttendance,hidden-dead-end,select the editable schedule,UNSAT,15750
+dimacs,StudentAttendance,hidden-unreachable,read the access card to the card reader,UNSAT,9084
+dimacs,StudentAttendance,hidden-dead-end,read the access card to the card reader,UNSAT,19542
+dimacs,StudentAttendance,hidden-unreachable,submit attendance,UNSAT,3667
+dimacs,StudentAttendance,hidden-dead-end,submit attendance,UNSAT,18209
+dimacs,StudentAttendance,hidden-unreachable,confirm your identity,UNSAT,4542
+dimacs,StudentAttendance,hidden-dead-end,confirm your identity,UNSAT,15125
+dimacs,StudentAttendance,hidden-unreachable,open notification settings,UNSAT,3542
+dimacs,StudentAttendance,hidden-dead-end,open notification settings,UNSAT,16166
+dimacs,StudentAttendance,hidden-unreachable,confirm notification settings,UNSAT,3875
+dimacs,StudentAttendance,hidden-dead-end,confirm notification settings,UNSAT,16375
+dimacs,StudentAttendance,hidden-unreachable,receive notifications as Email,UNSAT,6875
+dimacs,StudentAttendance,hidden-dead-end,receive notifications as Email,UNSAT,17584
+dimacs,StudentAttendance,hidden-unreachable,select the existing schedule,UNSAT,6167
+dimacs,StudentAttendance,hidden-dead-end,select the existing schedule,UNSAT,14708
+dimacs,StudentAttendance,hidden-unreachable,select the existing class,UNSAT,4416
+dimacs,StudentAttendance,hidden-dead-end,select the existing class,UNSAT,13042
+dimacs,StudentAttendance,hidden-unreachable,view schedule,UNSAT,4416
+dimacs,StudentAttendance,hidden-dead-end,view schedule,UNSAT,13041
+dimacs,StudentAttendance,hidden-unreachable,view class,UNSAT,5583
+dimacs,StudentAttendance,hidden-dead-end,view class,UNSAT,12916
+dimacs,StudentAttendance,hidden-unreachable,open student attendance records,UNSAT,5750
+dimacs,StudentAttendance,hidden-dead-end,open student attendance records,UNSAT,17792
+dimacs,StudentAttendance,hidden-unreachable,select a class-list attendance record,UNSAT,7250
+dimacs,StudentAttendance,hidden-dead-end,select a class-list attendance record,UNSAT,23625
+dimacs,StudentAttendance,hidden-unreachable,select an editable student-record,UNSAT,5041
+dimacs,StudentAttendance,hidden-dead-end,select an editable student-record,UNSAT,16083
+dimacs,StudentAttendance,hidden-unreachable,edit attendance status,UNSAT,4958
+dimacs,StudentAttendance,hidden-dead-end,edit attendance status,UNSAT,17333
+dimacs,StudentAttendance,hidden-unreachable,submit attendance record update,UNSAT,5334
+dimacs,StudentAttendance,hidden-dead-end,submit attendance record update,UNSAT,16750
+dimacs,StudentAttendance,hidden-unreachable,trace attendance activity of the class,UNSAT,5791
+dimacs,StudentAttendance,hidden-dead-end,trace attendance activity of the class,UNSAT,17042
+dimacs,StudentAttendance,hidden-unreachable,select the existing record,UNSAT,6250
+dimacs,StudentAttendance,hidden-dead-end,select the existing record,UNSAT,16125
+dimacs,StudentAttendance,hidden-unreachable,view record,UNSAT,4458
+dimacs,StudentAttendance,hidden-dead-end,view record,UNSAT,16333
+dimacs,StudentAttendance,hidden-unreachable,monitor current attendance status,UNSAT,4708
+dimacs,StudentAttendance,hidden-dead-end,monitor current attendance status,UNSAT,14958
+dimacs,StudentAttendance,hidden-unreachable,open my attendance records,UNSAT,5250
+dimacs,StudentAttendance,hidden-dead-end,open my attendance records,UNSAT,15083
+dimacs,StudentAttendance,hidden-unreachable,access as a student,UNSAT,4958
+dimacs,StudentAttendance,hidden-dead-end,access as a student,UNSAT,14625
+dimacs,StudentAttendance,hidden-unreachable,show the barcode to the barcodereader,UNSAT,7916
+dimacs,StudentAttendance,hidden-dead-end,show the barcode to the barcodereader,UNSAT,19833
+dimacs,StudentAttendance,hidden-unreachable,enter barcode manually,UNSAT,6916
+dimacs,StudentAttendance,hidden-dead-end,enter barcode manually,UNSAT,17041
+dimacs,StudentAttendance,hidden-unreachable,put your finger to the fingerprint scanner,UNSAT,9708
+dimacs,StudentAttendance,hidden-dead-end,put your finger to the fingerprint scanner,UNSAT,24375
+dimacs,StudentAttendance,hidden-unreachable,receive notifications as SMS,UNSAT,6458
+dimacs,StudentAttendance,hidden-dead-end,receive notifications as SMS,UNSAT,18667
+dimacs,StudentAttendance,hidden-unreachable,show the QR code to the QR code reader,UNSAT,7917
+dimacs,StudentAttendance,hidden-dead-end,show the QR code to the QR code reader,UNSAT,19208
+dimacs,StudentAttendance,no-complete-sequence,[,UNSAT,7292

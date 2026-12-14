@@ -1,0 +1,41 @@
+group,measure,median,min,max,count
+affected,products,,,,601
+affected,of which UniGen samples,,,,416
+affected,of which static analysis witnesses,,,,185
+affected,with Accents,,,,0
+affected,well-formed,,,,0
+affected,with a complete event sequence,,,,0
+affected,events,52.0,52.0,52.0,
+affected,edges,55.0,55.0,55.0,
+affected,check_us,110.5,78.0,2040.8,
+affected,unreachable_events,43.0,43.0,43.0,
+affected,events_not_reaching_end,9.0,9.0,9.0,
+affected,not_useful_events,52.0,52.0,52.0,
+affected,not_useful_edges,55.0,55.0,55.0,
+unaffected,products,,,,416
+unaffected,of which UniGen samples,,,,416
+unaffected,of which static analysis witnesses,,,,0
+unaffected,with Accents,,,,416
+unaffected,well-formed,,,,416
+unaffected,with a complete event sequence,,,,416
+unaffected,events,60.0,55.0,61.0,
+unaffected,edges,70.0,60.0,75.0,
+unaffected,check_us,82.2,70.0,1688.1,
+unaffected,unreachable_events,0.0,0.0,0.0,
+unaffected,events_not_reaching_end,0.0,0.0,0.0,
+unaffected,not_useful_events,0.0,0.0,0.0,
+unaffected,not_useful_edges,0.0,0.0,0.0,
+unaffected,L1 completed,,,,416
+unaffected,L1 coverage below 100,,,,8
+unaffected,L1 coverage,100.0,94.12,100.0,
+unaffected,L1 balancing_edges,253.0,110.0,392.0,
+unaffected,L1 test_cases,2.0,1.0,2.0,
+unaffected,L1 test_events,121.0,52.0,122.0,
+unaffected,L1 generation_ms,4.292999999999999,1.595,8.404,
+unaffected,L2 completed,,,,416
+unaffected,L2 coverage below 100,,,,0
+unaffected,L2 coverage,100.0,100.0,100.0,
+unaffected,L2 balancing_edges,253.0,110.0,392.0,
+unaffected,L2 test_cases,6.0,3.0,9.0,
+unaffected,L2 test_events,311.0,166.0,449.0,
+unaffected,L2 generation_ms,0.547,0.302,1.398,

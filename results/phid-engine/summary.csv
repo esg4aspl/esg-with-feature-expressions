@@ -1,0 +1,9 @@
+phid_source,model,vertices,edges,phid_variables,concrete_variables,phid_clauses,solver_variables,solver_clauses,cardinality_constraints,configurations,products,dead_events,dead_edges,false_optional,false_optional_core,hidden_unreachable,hidden_dead_end,no_complete_sequence,contained,core,witnesses_verified,questions,load_ms,build_ms,analysis_ms,repetitions
+engine,SVM,15,21,4,4,2,136,235,22,12,12,0,0,6,0,0,0,0,0,0,0,97,162.6,0.232,5.063,11
+engine,eMail,19,35,6,6,4,190,359,28,23,23,0,0,10,7,0,0,0,0,7,0,146,16.6,0.244,5.545,11
+engine,Elevator,21,80,9,9,11,295,693,64,42,42,0,0,9,7,0,0,0,0,7,0,207,11.3,0.330,9.658,11
+engine,BankAccount,44,62,15,15,15,403,709,30,498,498,0,0,27,9,0,0,0,0,9,0,300,8.1,0.308,14.686,11
+engine,StudentAttendance,50,96,21,20,34,513,1002,102,2664,2664,0,0,26,6,0,0,0,0,6,0,405,6.2,0.355,23.562,11
+engine,syngovia,224,642,57,48,127,2685,5961,388,47970,219,0,0,185,143,0,0,0,0,143,0,2199,18.2,1.617,422.368,11
+engine,Tesla,69,274,54,53,143,1016,2471,182,426672,426672,0,1,17,17,0,0,0,0,17,0,664,10.2,0.622,87.461,11
+engine,HockertyShirts,275,644,236,236,13740,3174,19894,238,,,0,1,43,43,55,217,1,0,43,273,2254,83.6,2.336,975.550,11

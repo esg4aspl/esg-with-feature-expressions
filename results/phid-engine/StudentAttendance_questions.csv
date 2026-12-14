@@ -1,0 +1,406 @@
+phid_source,model,kind,element,answer,nanos
+engine,StudentAttendance,dead-event,log in,SAT,144292
+engine,StudentAttendance,dead-event,access as a teacher,SAT,86875
+engine,StudentAttendance,dead-event,turn editing on,SAT,83875
+engine,StudentAttendance,dead-event,open class records,SAT,86208
+engine,StudentAttendance,dead-event,delete class,SAT,91791
+engine,StudentAttendance,dead-event,confirm deletion,SAT,90250
+engine,StudentAttendance,dead-event,select the deletable class,SAT,89167
+engine,StudentAttendance,dead-event,add new class,SAT,109375
+engine,StudentAttendance,dead-event,enter the name of the class,SAT,192375
+engine,StudentAttendance,dead-event,enter the class detail,SAT,110084
+engine,StudentAttendance,dead-event,submit the class,SAT,81667
+engine,StudentAttendance,dead-event,select the editable class,SAT,92583
+engine,StudentAttendance,dead-event,update the name of the class,SAT,122958
+engine,StudentAttendance,dead-event,update the class detail,SAT,85291
+engine,StudentAttendance,dead-event,assign schedule,SAT,88791
+engine,StudentAttendance,dead-event,add new schedule,SAT,109792
+engine,StudentAttendance,dead-event,enter the days of the class,SAT,121458
+engine,StudentAttendance,dead-event,enter the hours of the class,SAT,117958
+engine,StudentAttendance,dead-event,submit the class schedule,SAT,85709
+engine,StudentAttendance,dead-event,update the days of the class,SAT,147125
+engine,StudentAttendance,dead-event,update the hours of the class,SAT,81125
+engine,StudentAttendance,dead-event,select the editable schedule,SAT,84292
+engine,StudentAttendance,dead-event,read the access card to the card reader,SAT,84250
+engine,StudentAttendance,dead-event,submit attendance,SAT,80584
+engine,StudentAttendance,dead-event,confirm your identity,SAT,81750
+engine,StudentAttendance,dead-event,open notification settings,SAT,79500
+engine,StudentAttendance,dead-event,confirm notification settings,SAT,79625
+engine,StudentAttendance,dead-event,receive notifications as Email,SAT,78833
+engine,StudentAttendance,dead-event,select the existing schedule,SAT,85458
+engine,StudentAttendance,dead-event,select the existing class,SAT,85083
+engine,StudentAttendance,dead-event,view schedule,SAT,86333
+engine,StudentAttendance,dead-event,view class,SAT,81834
+engine,StudentAttendance,dead-event,open student attendance records,SAT,87792
+engine,StudentAttendance,dead-event,select a class-list attendance record,SAT,77959
+engine,StudentAttendance,dead-event,select an editable student-record,SAT,77833
+engine,StudentAttendance,dead-event,edit attendance status,SAT,81167
+engine,StudentAttendance,dead-event,submit attendance record update,SAT,75709
+engine,StudentAttendance,dead-event,trace attendance activity of the class,SAT,76458
+engine,StudentAttendance,dead-event,select the existing record,SAT,82917
+engine,StudentAttendance,dead-event,view record,SAT,72334
+engine,StudentAttendance,dead-event,monitor current attendance status,SAT,80125
+engine,StudentAttendance,dead-event,open my attendance records,SAT,76083
+engine,StudentAttendance,dead-event,access as a student,SAT,73208
+engine,StudentAttendance,dead-event,show the barcode to the barcodereader,SAT,82042
+engine,StudentAttendance,dead-event,enter barcode manually,SAT,74250
+engine,StudentAttendance,dead-event,put your finger to the fingerprint scanner,SAT,80917
+engine,StudentAttendance,dead-event,receive notifications as SMS,SAT,79166
+engine,StudentAttendance,dead-event,show the QR code to the QR code reader,SAT,84541
+engine,StudentAttendance,dead-edge,[->log in,SAT,85875
+engine,StudentAttendance,dead-edge,access as a teacher->turn editing on,SAT,76917
+engine,StudentAttendance,dead-edge,log in->access as a teacher,SAT,95166
+engine,StudentAttendance,dead-edge,turn editing on->open class records,SAT,96041
+engine,StudentAttendance,dead-edge,delete class->confirm deletion,SAT,92916
+engine,StudentAttendance,dead-edge,select the deletable class->delete class,SAT,87958
+engine,StudentAttendance,dead-edge,confirm deletion->select the deletable class,SAT,86792
+engine,StudentAttendance,dead-edge,turn editing on->select the deletable class,SAT,75917
+engine,StudentAttendance,dead-edge,add new class->enter the name of the class,SAT,95084
+engine,StudentAttendance,dead-edge,enter the name of the class->enter the class detail,SAT,80583
+engine,StudentAttendance,dead-edge,add new class->enter the class detail,SAT,87333
+engine,StudentAttendance,dead-edge,enter the class detail->enter the name of the class,SAT,76708
+engine,StudentAttendance,dead-edge,enter the class detail->submit the class,SAT,74500
+engine,StudentAttendance,dead-edge,enter the name of the class->submit the class,SAT,79417
+engine,StudentAttendance,dead-edge,enter the name of the class->enter the name of the class,SAT,74542
+engine,StudentAttendance,dead-edge,enter the class detail->enter the class detail,SAT,79459
+engine,StudentAttendance,dead-edge,turn editing on->add new class,SAT,79708
+engine,StudentAttendance,dead-edge,submit the class->],SAT,76250
+engine,StudentAttendance,dead-edge,update the name of the class->update the class detail,SAT,78333
+engine,StudentAttendance,dead-edge,update the class detail->update the name of the class,SAT,72875
+engine,StudentAttendance,dead-edge,update the name of the class->update the name of the class,SAT,71125
+engine,StudentAttendance,dead-edge,update the class detail->update the class detail,SAT,74959
+engine,StudentAttendance,dead-edge,select the editable class->update the name of the class,SAT,89416
+engine,StudentAttendance,dead-edge,select the editable class->update the class detail,SAT,73833
+engine,StudentAttendance,dead-edge,turn editing on->select the editable class,SAT,78084
+engine,StudentAttendance,dead-edge,update the name of the class->submit the class,SAT,75875
+engine,StudentAttendance,dead-edge,update the class detail->submit the class,SAT,80834
+engine,StudentAttendance,dead-edge,confirm deletion->],SAT,82667
+engine,StudentAttendance,dead-edge,select the editable class->assign schedule,SAT,88250
+engine,StudentAttendance,dead-edge,add new schedule->enter the days of the class,SAT,86084
+engine,StudentAttendance,dead-edge,enter the days of the class->enter the hours of the class,SAT,98708
+engine,StudentAttendance,dead-edge,add new schedule->enter the hours of the class,SAT,85750
+engine,StudentAttendance,dead-edge,enter the hours of the class->enter the days of the class,SAT,77417
+engine,StudentAttendance,dead-edge,enter the hours of the class->submit the class schedule,SAT,77042
+engine,StudentAttendance,dead-edge,enter the days of the class->submit the class schedule,SAT,72875
+engine,StudentAttendance,dead-edge,enter the days of the class->enter the days of the class,SAT,74542
+engine,StudentAttendance,dead-edge,enter the hours of the class->enter the hours of the class,SAT,79541
+engine,StudentAttendance,dead-edge,submit the class schedule->],SAT,89000
+engine,StudentAttendance,dead-edge,turn editing on->add new schedule,SAT,85250
+engine,StudentAttendance,dead-edge,update the days of the class->update the days of the class,SAT,76417
+engine,StudentAttendance,dead-edge,update the hours of the class->update the hours of the class,SAT,73208
+engine,StudentAttendance,dead-edge,update the hours of the class->submit the class schedule,SAT,79791
+engine,StudentAttendance,dead-edge,update the days of the class->submit the class schedule,SAT,81000
+engine,StudentAttendance,dead-edge,select the editable schedule->update the days of the class,SAT,72417
+engine,StudentAttendance,dead-edge,select the editable schedule->update the hours of the class,SAT,79875
+engine,StudentAttendance,dead-edge,turn editing on->select the editable schedule,SAT,77833
+engine,StudentAttendance,dead-edge,assign schedule->select the editable schedule,SAT,80167
+engine,StudentAttendance,dead-edge,assign schedule->add new schedule,SAT,78834
+engine,StudentAttendance,dead-edge,read the access card to the card reader->read the access card to the card reader,SAT,99833
+engine,StudentAttendance,dead-edge,confirm your identity->],SAT,76166
+engine,StudentAttendance,dead-edge,[->submit attendance,SAT,75209
+engine,StudentAttendance,dead-edge,submit attendance->read the access card to the card reader,SAT,77167
+engine,StudentAttendance,dead-edge,read the access card to the card reader->confirm your identity,SAT,72584
+engine,StudentAttendance,dead-edge,log in->open notification settings,SAT,72708
+engine,StudentAttendance,dead-edge,confirm notification settings->],SAT,81833
+engine,StudentAttendance,dead-edge,open notification settings->receive notifications as Email,SAT,85541
+engine,StudentAttendance,dead-edge,receive notifications as Email->confirm notification settings,SAT,74750
+engine,StudentAttendance,dead-edge,open class records->select the existing schedule,SAT,78042
+engine,StudentAttendance,dead-edge,open class records->select the existing class,SAT,79875
+engine,StudentAttendance,dead-edge,select the existing schedule->view schedule,SAT,85833
+engine,StudentAttendance,dead-edge,view schedule->],SAT,98584
+engine,StudentAttendance,dead-edge,select the existing class->view class,SAT,86833
+engine,StudentAttendance,dead-edge,view class->],SAT,86041
+engine,StudentAttendance,dead-edge,turn editing on->open student attendance records,SAT,92250
+engine,StudentAttendance,dead-edge,open student attendance records->open class records,SAT,89458
+engine,StudentAttendance,dead-edge,open student attendance records->select a class-list attendance record,SAT,83375
+engine,StudentAttendance,dead-edge,open student attendance records->select an editable student-record,SAT,78542
+engine,StudentAttendance,dead-edge,select a class-list attendance record->edit attendance status,SAT,77708
+engine,StudentAttendance,dead-edge,select an editable student-record->edit attendance status,SAT,79375
+engine,StudentAttendance,dead-edge,edit attendance status->submit attendance record update,SAT,78125
+engine,StudentAttendance,dead-edge,submit attendance record update->],SAT,75875
+engine,StudentAttendance,dead-edge,select a class-list attendance record->trace attendance activity of the class,SAT,85625
+engine,StudentAttendance,dead-edge,trace attendance activity of the class->],SAT,89125
+engine,StudentAttendance,dead-edge,view record->],SAT,89166
+engine,StudentAttendance,dead-edge,select the existing record->view record,SAT,91125
+engine,StudentAttendance,dead-edge,monitor current attendance status->],SAT,103834
+engine,StudentAttendance,dead-edge,open my attendance records->select the existing record,SAT,87416
+engine,StudentAttendance,dead-edge,open my attendance records->monitor current attendance status,SAT,87250
+engine,StudentAttendance,dead-edge,log in->access as a student,SAT,80042
+engine,StudentAttendance,dead-edge,access as a student->open my attendance records,SAT,74667
+engine,StudentAttendance,dead-edge,access as a student->open class records,SAT,89500
+engine,StudentAttendance,dead-edge,show the barcode to the barcodereader->show the barcode to the barcodereader,SAT,80709
+engine,StudentAttendance,dead-edge,show the barcode to the barcodereader->enter barcode manually,SAT,76292
+engine,StudentAttendance,dead-edge,submit attendance->enter barcode manually,SAT,98458
+engine,StudentAttendance,dead-edge,submit attendance->show the barcode to the barcodereader,SAT,88459
+engine,StudentAttendance,dead-edge,enter barcode manually->confirm your identity,SAT,92792
+engine,StudentAttendance,dead-edge,show the barcode to the barcodereader->confirm your identity,SAT,78625
+engine,StudentAttendance,dead-edge,put your finger to the fingerprint scanner->put your finger to the fingerprint scanner,SAT,76125
+engine,StudentAttendance,dead-edge,open notification settings->receive notifications as SMS,SAT,80666
+engine,StudentAttendance,dead-edge,receive notifications as SMS->confirm notification settings,SAT,88542
+engine,StudentAttendance,dead-edge,submit attendance->put your finger to the fingerprint scanner,SAT,81750
+engine,StudentAttendance,dead-edge,put your finger to the fingerprint scanner->confirm your identity,SAT,76500
+engine,StudentAttendance,dead-edge,show the QR code to the QR code reader->show the QR code to the QR code reader,SAT,76541
+engine,StudentAttendance,dead-edge,submit attendance->show the QR code to the QR code reader,SAT,76667
+engine,StudentAttendance,dead-edge,show the QR code to the QR code reader->confirm your identity,SAT,82292
+engine,StudentAttendance,dead-edge,open my attendance records->open class records,SAT,80584
+engine,StudentAttendance,core,log in,UNSAT,3667
+engine,StudentAttendance,reachable,[,SAT,84083
+engine,StudentAttendance,false-optional,log in|[,UNSAT,17583
+engine,StudentAttendance,core,access as a teacher,SAT,90292
+engine,StudentAttendance,reachable,log in,SAT,88334
+engine,StudentAttendance,false-optional,access as a teacher|log in,SAT,84875
+engine,StudentAttendance,core,turn editing on,SAT,91250
+engine,StudentAttendance,reachable,access as a teacher,SAT,86541
+engine,StudentAttendance,false-optional,turn editing on|access as a teacher,UNSAT,16833
+engine,StudentAttendance,core,open class records,UNSAT,3500
+engine,StudentAttendance,reachable,turn editing on,SAT,81667
+engine,StudentAttendance,false-optional,open class records|turn editing on,UNSAT,15750
+engine,StudentAttendance,false-optional,open class records|open student attendance records,UNSAT,16084
+engine,StudentAttendance,false-optional,open class records|access as a student,UNSAT,15417
+engine,StudentAttendance,false-optional,open class records|open my attendance records,UNSAT,14625
+engine,StudentAttendance,core,delete class,SAT,89667
+engine,StudentAttendance,reachable,select the deletable class,SAT,82458
+engine,StudentAttendance,false-optional,delete class|select the deletable class,UNSAT,16291
+engine,StudentAttendance,core,confirm deletion,SAT,99958
+engine,StudentAttendance,reachable,delete class,SAT,84750
+engine,StudentAttendance,false-optional,confirm deletion|delete class,UNSAT,16417
+engine,StudentAttendance,core,select the deletable class,SAT,81667
+engine,StudentAttendance,reachable,confirm deletion,SAT,78959
+engine,StudentAttendance,false-optional,select the deletable class|confirm deletion,UNSAT,23042
+engine,StudentAttendance,false-optional,select the deletable class|turn editing on,SAT,83834
+engine,StudentAttendance,core,add new class,SAT,97208
+engine,StudentAttendance,false-optional,add new class|turn editing on,SAT,95583
+engine,StudentAttendance,core,enter the name of the class,SAT,81417
+engine,StudentAttendance,reachable,add new class,SAT,84625
+engine,StudentAttendance,false-optional,enter the name of the class|add new class,UNSAT,18958
+engine,StudentAttendance,false-optional,enter the name of the class|enter the class detail,UNSAT,16958
+engine,StudentAttendance,false-optional,enter the name of the class|enter the name of the class,UNSAT,14791
+engine,StudentAttendance,core,enter the class detail,SAT,83000
+engine,StudentAttendance,reachable,enter the name of the class,SAT,79791
+engine,StudentAttendance,false-optional,enter the class detail|enter the name of the class,UNSAT,14750
+engine,StudentAttendance,false-optional,enter the class detail|add new class,UNSAT,18125
+engine,StudentAttendance,false-optional,enter the class detail|enter the class detail,UNSAT,15542
+engine,StudentAttendance,core,submit the class,SAT,88125
+engine,StudentAttendance,reachable,enter the class detail,SAT,85792
+engine,StudentAttendance,false-optional,submit the class|enter the class detail,UNSAT,17833
+engine,StudentAttendance,false-optional,submit the class|enter the name of the class,UNSAT,15583
+engine,StudentAttendance,false-optional,submit the class|update the name of the class,UNSAT,17208
+engine,StudentAttendance,false-optional,submit the class|update the class detail,UNSAT,15625
+engine,StudentAttendance,core,select the editable class,SAT,91500
+engine,StudentAttendance,false-optional,select the editable class|turn editing on,SAT,78417
+engine,StudentAttendance,core,update the name of the class,SAT,79792
+engine,StudentAttendance,reachable,update the class detail,SAT,93708
+engine,StudentAttendance,false-optional,update the name of the class|update the class detail,UNSAT,16459
+engine,StudentAttendance,false-optional,update the name of the class|update the name of the class,UNSAT,15000
+engine,StudentAttendance,false-optional,update the name of the class|select the editable class,UNSAT,20583
+engine,StudentAttendance,core,update the class detail,SAT,82666
+engine,StudentAttendance,reachable,update the name of the class,SAT,80583
+engine,StudentAttendance,false-optional,update the class detail|update the name of the class,UNSAT,15500
+engine,StudentAttendance,false-optional,update the class detail|update the class detail,UNSAT,14792
+engine,StudentAttendance,false-optional,update the class detail|select the editable class,UNSAT,18583
+engine,StudentAttendance,core,assign schedule,SAT,84542
+engine,StudentAttendance,reachable,select the editable class,SAT,95458
+engine,StudentAttendance,false-optional,assign schedule|select the editable class,SAT,86541
+engine,StudentAttendance,core,add new schedule,SAT,96167
+engine,StudentAttendance,false-optional,add new schedule|turn editing on,SAT,96834
+engine,StudentAttendance,core,enter the days of the class,SAT,91875
+engine,StudentAttendance,reachable,add new schedule,SAT,95000
+engine,StudentAttendance,false-optional,enter the days of the class|add new schedule,UNSAT,15584
+engine,StudentAttendance,false-optional,enter the days of the class|enter the hours of the class,UNSAT,14542
+engine,StudentAttendance,false-optional,enter the days of the class|enter the days of the class,UNSAT,13958
+engine,StudentAttendance,core,enter the hours of the class,SAT,83292
+engine,StudentAttendance,reachable,enter the days of the class,SAT,79750
+engine,StudentAttendance,false-optional,enter the hours of the class|enter the days of the class,UNSAT,14583
+engine,StudentAttendance,false-optional,enter the hours of the class|add new schedule,UNSAT,14167
+engine,StudentAttendance,false-optional,enter the hours of the class|enter the hours of the class,UNSAT,14000
+engine,StudentAttendance,core,submit the class schedule,SAT,81833
+engine,StudentAttendance,reachable,enter the hours of the class,SAT,76750
+engine,StudentAttendance,false-optional,submit the class schedule|enter the hours of the class,UNSAT,14167
+engine,StudentAttendance,false-optional,submit the class schedule|enter the days of the class,UNSAT,13209
+engine,StudentAttendance,false-optional,submit the class schedule|update the hours of the class,UNSAT,15250
+engine,StudentAttendance,false-optional,submit the class schedule|update the days of the class,UNSAT,14167
+engine,StudentAttendance,core,update the days of the class,SAT,86083
+engine,StudentAttendance,reachable,update the days of the class,SAT,79125
+engine,StudentAttendance,false-optional,update the days of the class|update the days of the class,UNSAT,15334
+engine,StudentAttendance,false-optional,update the days of the class|select the editable schedule,UNSAT,15000
+engine,StudentAttendance,core,update the hours of the class,SAT,81625
+engine,StudentAttendance,reachable,update the hours of the class,SAT,76250
+engine,StudentAttendance,false-optional,update the hours of the class|update the hours of the class,UNSAT,14666
+engine,StudentAttendance,false-optional,update the hours of the class|select the editable schedule,UNSAT,14167
+engine,StudentAttendance,core,select the editable schedule,SAT,76542
+engine,StudentAttendance,false-optional,select the editable schedule|turn editing on,SAT,91958
+engine,StudentAttendance,core,read the access card to the card reader,SAT,93291
+engine,StudentAttendance,reachable,read the access card to the card reader,SAT,85417
+engine,StudentAttendance,false-optional,read the access card to the card reader|read the access card to the card reader,UNSAT,22709
+engine,StudentAttendance,false-optional,read the access card to the card reader|submit attendance,SAT,78500
+engine,StudentAttendance,core,submit attendance,UNSAT,3500
+engine,StudentAttendance,false-optional,submit attendance|[,UNSAT,17125
+engine,StudentAttendance,core,confirm your identity,UNSAT,3666
+engine,StudentAttendance,false-optional,confirm your identity|read the access card to the card reader,UNSAT,20541
+engine,StudentAttendance,false-optional,confirm your identity|enter barcode manually,UNSAT,32833
+engine,StudentAttendance,false-optional,confirm your identity|show the barcode to the barcodereader,UNSAT,20000
+engine,StudentAttendance,false-optional,confirm your identity|put your finger to the fingerprint scanner,UNSAT,26125
+engine,StudentAttendance,false-optional,confirm your identity|show the QR code to the QR code reader,UNSAT,20417
+engine,StudentAttendance,core,open notification settings,UNSAT,3542
+engine,StudentAttendance,false-optional,open notification settings|log in,UNSAT,22333
+engine,StudentAttendance,core,confirm notification settings,UNSAT,3625
+engine,StudentAttendance,reachable,receive notifications as Email,SAT,95459
+engine,StudentAttendance,false-optional,confirm notification settings|receive notifications as Email,UNSAT,19792
+engine,StudentAttendance,false-optional,confirm notification settings|receive notifications as SMS,UNSAT,25958
+engine,StudentAttendance,core,receive notifications as Email,SAT,87875
+engine,StudentAttendance,reachable,open notification settings,SAT,89584
+engine,StudentAttendance,false-optional,receive notifications as Email|open notification settings,SAT,92708
+engine,StudentAttendance,core,select the existing schedule,SAT,88583
+engine,StudentAttendance,reachable,open class records,SAT,90125
+engine,StudentAttendance,false-optional,select the existing schedule|open class records,SAT,83458
+engine,StudentAttendance,core,select the existing class,SAT,88459
+engine,StudentAttendance,false-optional,select the existing class|open class records,SAT,88583
+engine,StudentAttendance,core,view schedule,SAT,98833
+engine,StudentAttendance,reachable,select the existing schedule,SAT,97416
+engine,StudentAttendance,false-optional,view schedule|select the existing schedule,UNSAT,14209
+engine,StudentAttendance,core,view class,SAT,93500
+engine,StudentAttendance,reachable,select the existing class,SAT,94541
+engine,StudentAttendance,false-optional,view class|select the existing class,UNSAT,20292
+engine,StudentAttendance,core,open student attendance records,SAT,93000
+engine,StudentAttendance,false-optional,open student attendance records|turn editing on,UNSAT,21875
+engine,StudentAttendance,core,select a class-list attendance record,SAT,117458
+engine,StudentAttendance,reachable,open student attendance records,SAT,82166
+engine,StudentAttendance,false-optional,select a class-list attendance record|open student attendance records,SAT,173500
+engine,StudentAttendance,core,select an editable student-record,SAT,86125
+engine,StudentAttendance,false-optional,select an editable student-record|open student attendance records,SAT,90000
+engine,StudentAttendance,core,edit attendance status,SAT,88667
+engine,StudentAttendance,reachable,select a class-list attendance record,SAT,91417
+engine,StudentAttendance,false-optional,edit attendance status|select a class-list attendance record,UNSAT,19125
+engine,StudentAttendance,false-optional,edit attendance status|select an editable student-record,UNSAT,23458
+engine,StudentAttendance,core,submit attendance record update,SAT,96458
+engine,StudentAttendance,reachable,edit attendance status,SAT,83750
+engine,StudentAttendance,false-optional,submit attendance record update|edit attendance status,UNSAT,16000
+engine,StudentAttendance,core,trace attendance activity of the class,SAT,81541
+engine,StudentAttendance,false-optional,trace attendance activity of the class|select a class-list attendance record,SAT,87125
+engine,StudentAttendance,core,select the existing record,SAT,102250
+engine,StudentAttendance,reachable,open my attendance records,SAT,123958
+engine,StudentAttendance,false-optional,select the existing record|open my attendance records,SAT,123250
+engine,StudentAttendance,core,view record,SAT,96458
+engine,StudentAttendance,reachable,select the existing record,SAT,88208
+engine,StudentAttendance,false-optional,view record|select the existing record,UNSAT,25208
+engine,StudentAttendance,core,monitor current attendance status,SAT,98875
+engine,StudentAttendance,false-optional,monitor current attendance status|open my attendance records,SAT,106250
+engine,StudentAttendance,core,open my attendance records,SAT,88292
+engine,StudentAttendance,reachable,access as a student,SAT,85875
+engine,StudentAttendance,false-optional,open my attendance records|access as a student,UNSAT,18125
+engine,StudentAttendance,core,access as a student,SAT,88875
+engine,StudentAttendance,false-optional,access as a student|log in,SAT,94583
+engine,StudentAttendance,core,show the barcode to the barcodereader,SAT,88916
+engine,StudentAttendance,reachable,show the barcode to the barcodereader,SAT,85292
+engine,StudentAttendance,false-optional,show the barcode to the barcodereader|show the barcode to the barcodereader,UNSAT,24708
+engine,StudentAttendance,false-optional,show the barcode to the barcodereader|submit attendance,SAT,87541
+engine,StudentAttendance,core,enter barcode manually,SAT,90041
+engine,StudentAttendance,false-optional,enter barcode manually|show the barcode to the barcodereader,UNSAT,24333
+engine,StudentAttendance,false-optional,enter barcode manually|submit attendance,SAT,82125
+engine,StudentAttendance,core,put your finger to the fingerprint scanner,SAT,88541
+engine,StudentAttendance,reachable,put your finger to the fingerprint scanner,SAT,86042
+engine,StudentAttendance,false-optional,put your finger to the fingerprint scanner|put your finger to the fingerprint scanner,UNSAT,21167
+engine,StudentAttendance,false-optional,put your finger to the fingerprint scanner|submit attendance,SAT,76750
+engine,StudentAttendance,core,receive notifications as SMS,SAT,78792
+engine,StudentAttendance,false-optional,receive notifications as SMS|open notification settings,SAT,89750
+engine,StudentAttendance,core,show the QR code to the QR code reader,SAT,84833
+engine,StudentAttendance,reachable,show the QR code to the QR code reader,SAT,86000
+engine,StudentAttendance,false-optional,show the QR code to the QR code reader|show the QR code to the QR code reader,UNSAT,21250
+engine,StudentAttendance,false-optional,show the QR code to the QR code reader|submit attendance,SAT,76542
+engine,StudentAttendance,hidden-unreachable,log in,UNSAT,3500
+engine,StudentAttendance,hidden-dead-end,log in,UNSAT,18791
+engine,StudentAttendance,hidden-unreachable,access as a teacher,UNSAT,5208
+engine,StudentAttendance,hidden-dead-end,access as a teacher,UNSAT,16666
+engine,StudentAttendance,hidden-unreachable,turn editing on,UNSAT,4917
+engine,StudentAttendance,hidden-dead-end,turn editing on,UNSAT,16542
+engine,StudentAttendance,hidden-unreachable,open class records,UNSAT,4541
+engine,StudentAttendance,hidden-dead-end,open class records,UNSAT,14750
+engine,StudentAttendance,hidden-unreachable,delete class,UNSAT,6125
+engine,StudentAttendance,hidden-dead-end,delete class,UNSAT,16458
+engine,StudentAttendance,hidden-unreachable,confirm deletion,UNSAT,5208
+engine,StudentAttendance,hidden-dead-end,confirm deletion,UNSAT,15875
+engine,StudentAttendance,hidden-unreachable,select the deletable class,UNSAT,5292
+engine,StudentAttendance,hidden-dead-end,select the deletable class,UNSAT,14541
+engine,StudentAttendance,hidden-unreachable,add new class,UNSAT,6667
+engine,StudentAttendance,hidden-dead-end,add new class,UNSAT,20375
+engine,StudentAttendance,hidden-unreachable,enter the name of the class,UNSAT,6083
+engine,StudentAttendance,hidden-dead-end,enter the name of the class,UNSAT,17125
+engine,StudentAttendance,hidden-unreachable,enter the class detail,UNSAT,5541
+engine,StudentAttendance,hidden-dead-end,enter the class detail,UNSAT,14917
+engine,StudentAttendance,hidden-unreachable,submit the class,UNSAT,5375
+engine,StudentAttendance,hidden-dead-end,submit the class,UNSAT,14292
+engine,StudentAttendance,hidden-unreachable,select the editable class,UNSAT,6875
+engine,StudentAttendance,hidden-dead-end,select the editable class,UNSAT,19875
+engine,StudentAttendance,hidden-unreachable,update the name of the class,UNSAT,6042
+engine,StudentAttendance,hidden-dead-end,update the name of the class,UNSAT,17000
+engine,StudentAttendance,hidden-unreachable,update the class detail,UNSAT,5791
+engine,StudentAttendance,hidden-dead-end,update the class detail,UNSAT,15334
+engine,StudentAttendance,hidden-unreachable,assign schedule,UNSAT,9583
+engine,StudentAttendance,hidden-dead-end,assign schedule,UNSAT,30292
+engine,StudentAttendance,hidden-unreachable,add new schedule,UNSAT,5958
+engine,StudentAttendance,hidden-dead-end,add new schedule,UNSAT,16292
+engine,StudentAttendance,hidden-unreachable,enter the days of the class,UNSAT,12041
+engine,StudentAttendance,hidden-dead-end,enter the days of the class,UNSAT,14750
+engine,StudentAttendance,hidden-unreachable,enter the hours of the class,UNSAT,5459
+engine,StudentAttendance,hidden-dead-end,enter the hours of the class,UNSAT,14000
+engine,StudentAttendance,hidden-unreachable,submit the class schedule,UNSAT,12167
+engine,StudentAttendance,hidden-dead-end,submit the class schedule,UNSAT,13750
+engine,StudentAttendance,hidden-unreachable,update the days of the class,UNSAT,6458
+engine,StudentAttendance,hidden-dead-end,update the days of the class,UNSAT,16041
+engine,StudentAttendance,hidden-unreachable,update the hours of the class,UNSAT,14084
+engine,StudentAttendance,hidden-dead-end,update the hours of the class,UNSAT,14958
+engine,StudentAttendance,hidden-unreachable,select the editable schedule,UNSAT,6708
+engine,StudentAttendance,hidden-dead-end,select the editable schedule,UNSAT,21584
+engine,StudentAttendance,hidden-unreachable,read the access card to the card reader,UNSAT,9125
+engine,StudentAttendance,hidden-dead-end,read the access card to the card reader,UNSAT,21167
+engine,StudentAttendance,hidden-unreachable,submit attendance,UNSAT,3708
+engine,StudentAttendance,hidden-dead-end,submit attendance,UNSAT,25667
+engine,StudentAttendance,hidden-unreachable,confirm your identity,UNSAT,4959
+engine,StudentAttendance,hidden-dead-end,confirm your identity,UNSAT,16750
+engine,StudentAttendance,hidden-unreachable,open notification settings,UNSAT,3709
+engine,StudentAttendance,hidden-dead-end,open notification settings,UNSAT,23875
+engine,StudentAttendance,hidden-unreachable,confirm notification settings,UNSAT,4125
+engine,StudentAttendance,hidden-dead-end,confirm notification settings,UNSAT,14042
+engine,StudentAttendance,hidden-unreachable,receive notifications as Email,UNSAT,7083
+engine,StudentAttendance,hidden-dead-end,receive notifications as Email,UNSAT,25417
+engine,StudentAttendance,hidden-unreachable,select the existing schedule,UNSAT,5416
+engine,StudentAttendance,hidden-dead-end,select the existing schedule,UNSAT,14875
+engine,StudentAttendance,hidden-unreachable,select the existing class,UNSAT,4750
+engine,StudentAttendance,hidden-dead-end,select the existing class,UNSAT,19541
+engine,StudentAttendance,hidden-unreachable,view schedule,UNSAT,4917
+engine,StudentAttendance,hidden-dead-end,view schedule,UNSAT,13042
+engine,StudentAttendance,hidden-unreachable,view class,UNSAT,5208
+engine,StudentAttendance,hidden-dead-end,view class,UNSAT,12583
+engine,StudentAttendance,hidden-unreachable,open student attendance records,UNSAT,11625
+engine,StudentAttendance,hidden-dead-end,open student attendance records,UNSAT,17792
+engine,StudentAttendance,hidden-unreachable,select a class-list attendance record,UNSAT,5833
+engine,StudentAttendance,hidden-dead-end,select a class-list attendance record,UNSAT,24792
+engine,StudentAttendance,hidden-unreachable,select an editable student-record,UNSAT,5625
+engine,StudentAttendance,hidden-dead-end,select an editable student-record,UNSAT,17291
+engine,StudentAttendance,hidden-unreachable,edit attendance status,UNSAT,5167
+engine,StudentAttendance,hidden-dead-end,edit attendance status,UNSAT,22708
+engine,StudentAttendance,hidden-unreachable,submit attendance record update,UNSAT,5250
+engine,StudentAttendance,hidden-dead-end,submit attendance record update,UNSAT,13875
+engine,StudentAttendance,hidden-unreachable,trace attendance activity of the class,UNSAT,5958
+engine,StudentAttendance,hidden-dead-end,trace attendance activity of the class,UNSAT,18417
+engine,StudentAttendance,hidden-unreachable,select the existing record,UNSAT,5583
+engine,StudentAttendance,hidden-dead-end,select the existing record,UNSAT,17500
+engine,StudentAttendance,hidden-unreachable,view record,UNSAT,5125
+engine,StudentAttendance,hidden-dead-end,view record,UNSAT,16917
+engine,StudentAttendance,hidden-unreachable,monitor current attendance status,UNSAT,4875
+engine,StudentAttendance,hidden-dead-end,monitor current attendance status,UNSAT,16292
+engine,StudentAttendance,hidden-unreachable,open my attendance records,UNSAT,4417
+engine,StudentAttendance,hidden-dead-end,open my attendance records,UNSAT,27834
+engine,StudentAttendance,hidden-unreachable,access as a student,UNSAT,4375
+engine,StudentAttendance,hidden-dead-end,access as a student,UNSAT,15083
+engine,StudentAttendance,hidden-unreachable,show the barcode to the barcodereader,UNSAT,8667
+engine,StudentAttendance,hidden-dead-end,show the barcode to the barcodereader,UNSAT,28916
+engine,StudentAttendance,hidden-unreachable,enter barcode manually,UNSAT,6958
+engine,StudentAttendance,hidden-dead-end,enter barcode manually,UNSAT,25084
+engine,StudentAttendance,hidden-unreachable,put your finger to the fingerprint scanner,UNSAT,8333
+engine,StudentAttendance,hidden-dead-end,put your finger to the fingerprint scanner,UNSAT,19542
+engine,StudentAttendance,hidden-unreachable,receive notifications as SMS,UNSAT,6375
+engine,StudentAttendance,hidden-dead-end,receive notifications as SMS,UNSAT,26625
+engine,StudentAttendance,hidden-unreachable,show the QR code to the QR code reader,UNSAT,8375
+engine,StudentAttendance,hidden-dead-end,show the QR code to the QR code reader,UNSAT,20625
+engine,StudentAttendance,no-complete-sequence,[,UNSAT,6417

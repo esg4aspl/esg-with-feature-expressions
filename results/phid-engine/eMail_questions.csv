@@ -1,0 +1,147 @@
+phid_source,model,kind,element,answer,nanos
+engine,eMail,dead-event,compose new email,SAT,113875
+engine,eMail,dead-event,enter receiver's email address,SAT,71875
+engine,eMail,dead-event,enter email subject,SAT,65666
+engine,eMail,dead-event,enter email body,SAT,58083
+engine,eMail,dead-event,send email,SAT,51833
+engine,eMail,dead-event,open mailbox,SAT,50250
+engine,eMail,dead-event,select email,SAT,50334
+engine,eMail,dead-event,enter email autoresponse date interval,SAT,115583
+engine,eMail,dead-event,enter autoresponse email body,SAT,49500
+engine,eMail,dead-event,enter the receiver's email address,SAT,70708
+engine,eMail,dead-event,enter alias email addresses of receiver,SAT,55541
+engine,eMail,dead-event,create an addressbook for a receiver,SAT,49209
+engine,eMail,dead-event,get alias email addresses of receiver,SAT,59125
+engine,eMail,dead-event,get receiver's public key,SAT,50125
+engine,eMail,dead-event,encrypt mail with receiver's public key,SAT,49042
+engine,eMail,dead-event,sign mail,SAT,55584
+engine,eMail,dead-event,enter forward receiver's email address,SAT,56917
+engine,eMail,dead-edge,enter receiver's email address->enter email subject,SAT,58084
+engine,eMail,dead-edge,enter email subject->enter email body,SAT,52959
+engine,eMail,dead-edge,open mailbox->select email,SAT,54375
+engine,eMail,dead-edge,compose new email->enter receiver's email address,SAT,55333
+engine,eMail,dead-edge,enter receiver's email address->send email,SAT,75375
+engine,eMail,dead-edge,enter receiver's email address->enter receiver's email address,SAT,52459
+engine,eMail,dead-edge,compose new email->enter email subject,SAT,57000
+engine,eMail,dead-edge,enter email subject->enter receiver's email address,SAT,49292
+engine,eMail,dead-edge,compose new email->enter email body,SAT,56542
+engine,eMail,dead-edge,enter email body->enter receiver's email address,SAT,53791
+engine,eMail,dead-edge,enter email subject->enter email subject,SAT,54042
+engine,eMail,dead-edge,enter email body->enter email body,SAT,60666
+engine,eMail,dead-edge,send email->],SAT,57625
+engine,eMail,dead-edge,select email->],SAT,53917
+engine,eMail,dead-edge,[->compose new email,SAT,59958
+engine,eMail,dead-edge,[->open mailbox,SAT,51000
+engine,eMail,dead-edge,enter email body->enter email subject,SAT,51292
+engine,eMail,dead-edge,enter email autoresponse date interval->enter autoresponse email body,SAT,51625
+engine,eMail,dead-edge,enter autoresponse email body->enter email autoresponse date interval,SAT,54208
+engine,eMail,dead-edge,[->enter email autoresponse date interval,SAT,49000
+engine,eMail,dead-edge,[->enter autoresponse email body,SAT,52500
+engine,eMail,dead-edge,enter email autoresponse date interval->],SAT,47875
+engine,eMail,dead-edge,enter the receiver's email address->enter alias email addresses of receiver,SAT,51334
+engine,eMail,dead-edge,create an addressbook for a receiver->enter the receiver's email address,SAT,77666
+engine,eMail,dead-edge,[->create an addressbook for a receiver,SAT,47625
+engine,eMail,dead-edge,enter alias email addresses of receiver->],SAT,48333
+engine,eMail,dead-edge,get alias email addresses of receiver->send email,SAT,49917
+engine,eMail,dead-edge,enter receiver's email address->get alias email addresses of receiver,SAT,56958
+engine,eMail,dead-edge,enter receiver's email address->get receiver's public key,SAT,49042
+engine,eMail,dead-edge,get receiver's public key->encrypt mail with receiver's public key,SAT,49083
+engine,eMail,dead-edge,encrypt mail with receiver's public key->send email,SAT,47875
+engine,eMail,dead-edge,enter receiver's email address->sign mail,SAT,53375
+engine,eMail,dead-edge,sign mail->send email,SAT,57875
+engine,eMail,dead-edge,select email->enter forward receiver's email address,SAT,56417
+engine,eMail,dead-edge,enter forward receiver's email address->send email,SAT,52417
+engine,eMail,core,compose new email,UNSAT,3375
+engine,eMail,reachable,[,SAT,58625
+engine,eMail,false-optional,compose new email|[,UNSAT,10166
+engine,eMail,core,enter receiver's email address,UNSAT,2875
+engine,eMail,reachable,compose new email,SAT,51625
+engine,eMail,false-optional,enter receiver's email address|compose new email,UNSAT,10000
+engine,eMail,false-optional,enter receiver's email address|enter receiver's email address,UNSAT,8750
+engine,eMail,false-optional,enter receiver's email address|enter email subject,UNSAT,8083
+engine,eMail,false-optional,enter receiver's email address|enter email body,UNSAT,8083
+engine,eMail,core,enter email subject,UNSAT,2834
+engine,eMail,reachable,enter receiver's email address,SAT,56459
+engine,eMail,false-optional,enter email subject|enter receiver's email address,UNSAT,9250
+engine,eMail,false-optional,enter email subject|compose new email,UNSAT,10167
+engine,eMail,false-optional,enter email subject|enter email subject,UNSAT,8625
+engine,eMail,false-optional,enter email subject|enter email body,UNSAT,7959
+engine,eMail,core,enter email body,UNSAT,2875
+engine,eMail,reachable,enter email subject,SAT,59667
+engine,eMail,false-optional,enter email body|enter email subject,UNSAT,8500
+engine,eMail,false-optional,enter email body|compose new email,UNSAT,11667
+engine,eMail,false-optional,enter email body|enter email body,UNSAT,8292
+engine,eMail,core,send email,UNSAT,2916
+engine,eMail,false-optional,send email|enter receiver's email address,UNSAT,8000
+engine,eMail,false-optional,send email|get alias email addresses of receiver,UNSAT,10083
+engine,eMail,false-optional,send email|encrypt mail with receiver's public key,UNSAT,9666
+engine,eMail,false-optional,send email|sign mail,UNSAT,8750
+engine,eMail,false-optional,send email|enter forward receiver's email address,UNSAT,10750
+engine,eMail,core,open mailbox,UNSAT,2792
+engine,eMail,false-optional,open mailbox|[,UNSAT,8750
+engine,eMail,core,select email,UNSAT,2750
+engine,eMail,reachable,open mailbox,SAT,53125
+engine,eMail,false-optional,select email|open mailbox,UNSAT,9167
+engine,eMail,core,enter email autoresponse date interval,SAT,59833
+engine,eMail,reachable,enter autoresponse email body,SAT,54958
+engine,eMail,false-optional,enter email autoresponse date interval|enter autoresponse email body,UNSAT,10583
+engine,eMail,false-optional,enter email autoresponse date interval|[,SAT,51167
+engine,eMail,core,enter autoresponse email body,SAT,57583
+engine,eMail,reachable,enter email autoresponse date interval,SAT,54083
+engine,eMail,false-optional,enter autoresponse email body|enter email autoresponse date interval,UNSAT,9666
+engine,eMail,false-optional,enter autoresponse email body|[,SAT,57291
+engine,eMail,core,enter the receiver's email address,SAT,55375
+engine,eMail,reachable,create an addressbook for a receiver,SAT,56542
+engine,eMail,false-optional,enter the receiver's email address|create an addressbook for a receiver,UNSAT,10375
+engine,eMail,core,enter alias email addresses of receiver,SAT,57208
+engine,eMail,reachable,enter the receiver's email address,SAT,54625
+engine,eMail,false-optional,enter alias email addresses of receiver|enter the receiver's email address,UNSAT,10875
+engine,eMail,core,create an addressbook for a receiver,SAT,54666
+engine,eMail,false-optional,create an addressbook for a receiver|[,SAT,52459
+engine,eMail,core,get alias email addresses of receiver,SAT,66333
+engine,eMail,false-optional,get alias email addresses of receiver|enter receiver's email address,SAT,49333
+engine,eMail,core,get receiver's public key,SAT,58292
+engine,eMail,false-optional,get receiver's public key|enter receiver's email address,SAT,53167
+engine,eMail,core,encrypt mail with receiver's public key,SAT,59792
+engine,eMail,reachable,get receiver's public key,SAT,67375
+engine,eMail,false-optional,encrypt mail with receiver's public key|get receiver's public key,UNSAT,10375
+engine,eMail,core,sign mail,SAT,53083
+engine,eMail,false-optional,sign mail|enter receiver's email address,SAT,55417
+engine,eMail,core,enter forward receiver's email address,SAT,49708
+engine,eMail,reachable,select email,SAT,49666
+engine,eMail,false-optional,enter forward receiver's email address|select email,SAT,49083
+engine,eMail,hidden-unreachable,compose new email,UNSAT,3208
+engine,eMail,hidden-dead-end,compose new email,UNSAT,9375
+engine,eMail,hidden-unreachable,enter receiver's email address,UNSAT,3042
+engine,eMail,hidden-dead-end,enter receiver's email address,UNSAT,8416
+engine,eMail,hidden-unreachable,enter email subject,UNSAT,2709
+engine,eMail,hidden-dead-end,enter email subject,UNSAT,8042
+engine,eMail,hidden-unreachable,enter email body,UNSAT,2875
+engine,eMail,hidden-dead-end,enter email body,UNSAT,7750
+engine,eMail,hidden-unreachable,send email,UNSAT,2666
+engine,eMail,hidden-dead-end,send email,UNSAT,6000
+engine,eMail,hidden-unreachable,open mailbox,UNSAT,2666
+engine,eMail,hidden-dead-end,open mailbox,UNSAT,9583
+engine,eMail,hidden-unreachable,select email,UNSAT,2834
+engine,eMail,hidden-dead-end,select email,UNSAT,8375
+engine,eMail,hidden-unreachable,enter email autoresponse date interval,UNSAT,3833
+engine,eMail,hidden-dead-end,enter email autoresponse date interval,UNSAT,9083
+engine,eMail,hidden-unreachable,enter autoresponse email body,UNSAT,3750
+engine,eMail,hidden-dead-end,enter autoresponse email body,UNSAT,8708
+engine,eMail,hidden-unreachable,enter the receiver's email address,UNSAT,11625
+engine,eMail,hidden-dead-end,enter the receiver's email address,UNSAT,10333
+engine,eMail,hidden-unreachable,enter alias email addresses of receiver,UNSAT,4375
+engine,eMail,hidden-dead-end,enter alias email addresses of receiver,UNSAT,9792
+engine,eMail,hidden-unreachable,create an addressbook for a receiver,UNSAT,4375
+engine,eMail,hidden-dead-end,create an addressbook for a receiver,UNSAT,9459
+engine,eMail,hidden-unreachable,get alias email addresses of receiver,UNSAT,4125
+engine,eMail,hidden-dead-end,get alias email addresses of receiver,UNSAT,10084
+engine,eMail,hidden-unreachable,get receiver's public key,UNSAT,4666
+engine,eMail,hidden-dead-end,get receiver's public key,UNSAT,9625
+engine,eMail,hidden-unreachable,encrypt mail with receiver's public key,UNSAT,4458
+engine,eMail,hidden-dead-end,encrypt mail with receiver's public key,UNSAT,8958
+engine,eMail,hidden-unreachable,sign mail,UNSAT,3584
+engine,eMail,hidden-dead-end,sign mail,UNSAT,8959
+engine,eMail,hidden-unreachable,enter forward receiver's email address,UNSAT,4917
+engine,eMail,hidden-dead-end,enter forward receiver's email address,UNSAT,10666
+engine,eMail,no-complete-sequence,[,UNSAT,3083

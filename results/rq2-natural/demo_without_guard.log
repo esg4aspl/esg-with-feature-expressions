@@ -1,0 +1,17 @@
+demo: product [HS, Po, Suc, Tbc, Ls, Tu, Sta, Me, SS, TA, ACh, SSta, Ord, Shi, PO], 52 events, 55 edges
+demo: balancing started at 1791293177417
+still running after 590 s; thread dump:
+"main" #1 prio=5 os_prio=31 cpu=567746.93ms elapsed=591.45s tid=0x0000000147013000 nid=0x2703 runnable  [0x000000016b162000]
+   java.lang.Thread.State: RUNNABLE
+	at org.jgrapht.alg.matching.KuhnMunkresMinimalWeightBipartitePerfectMatching$KuhnMunkresMatrixImplementation.buildMaximalMatching(KuhnMunkresMinimalWeightBipartitePerfectMatching.java:346)
+	at org.jgrapht.alg.matching.KuhnMunkresMinimalWeightBipartitePerfectMatching$KuhnMunkresMatrixImplementation.buildMatching(KuhnMunkresMinimalWeightBipartitePerfectMatching.java:220)
+	at org.jgrapht.alg.matching.KuhnMunkresMinimalWeightBipartitePerfectMatching.getMatching(KuhnMunkresMinimalWeightBipartitePerfectMatching.java:114)
+	at tr.edu.iyte.esg.esgbalancing.StronglyConnectedBalancedESGUtilities.getMatching(StronglyConnectedBalancedESGUtilities.java:132)
+	at tr.edu.iyte.esg.esgbalancing.StronglyConnectedBalancedESGGenerator.generateBalancedAndStronglyConnectedESG(StronglyConnectedBalancedESGGenerator.java:50)
+	at tr.edu.iyte.esgfx.testgeneration.util.StronglyConnectedBalancedESGFxGeneration.getStronglyConnectedBalancedESGFxGeneration(StronglyConnectedBalancedESGFxGeneration.java:26)
+	at tr.edu.iyte.esgfx.staticanalysis.NaturalRq2Runner.demo(NaturalRq2Runner.java:211)
+	at tr.edu.iyte.esgfx.staticanalysis.NaturalRq2Runner.main(NaturalRq2Runner.java:57)
+
+ELAPSED      TIME
+  09:51   9:33.28
+killed at 600 s

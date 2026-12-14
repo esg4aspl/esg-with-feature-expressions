@@ -1,0 +1,362 @@
+phid_source,model,kind,element,cause,witness,products,verified
+engine,HockertyShirts,dead-edge,Jenson->Vega,unreachable,,,
+engine,HockertyShirts,core,Design Your Shirt,,,,
+engine,HockertyShirts,false-optional,Design Your Shirt,core,,,
+engine,HockertyShirts,core,Style,,,,
+engine,HockertyShirts,false-optional,Style,core,,,
+engine,HockertyShirts,core,Accents,,,,
+engine,HockertyShirts,false-optional,Accents,core,,,
+engine,HockertyShirts,core,Type your initials,,,,
+engine,HockertyShirts,false-optional,Type your initials,core,,,
+engine,HockertyShirts,core,Next/HS,,,,
+engine,HockertyShirts,false-optional,Next/HS,core,,,
+engine,HockertyShirts,core,ZIP Code,,,,
+engine,HockertyShirts,false-optional,ZIP Code,core,,,
+engine,HockertyShirts,core,Country/Ord,,,,
+engine,HockertyShirts,false-optional,Country/Ord,core,,,
+engine,HockertyShirts,core,Edit your details,,,,
+engine,HockertyShirts,false-optional,Edit your details,core,,,
+engine,HockertyShirts,core,Name and surname,,,,
+engine,HockertyShirts,false-optional,Name and surname,core,,,
+engine,HockertyShirts,core,Zip code,,,,
+engine,HockertyShirts,false-optional,Zip code,core,,,
+engine,HockertyShirts,core,Address,,,,
+engine,HockertyShirts,false-optional,Address,core,,,
+engine,HockertyShirts,core,City,,,,
+engine,HockertyShirts,false-optional,City,core,,,
+engine,HockertyShirts,core,Country/Shi,,,,
+engine,HockertyShirts,false-optional,Country/Shi,core,,,
+engine,HockertyShirts,core,State,,,,
+engine,HockertyShirts,false-optional,State,core,,,
+engine,HockertyShirts,core,E-Mail,,,,
+engine,HockertyShirts,false-optional,E-Mail,core,,,
+engine,HockertyShirts,core,Telephone,,,,
+engine,HockertyShirts,false-optional,Telephone,core,,,
+engine,HockertyShirts,core,I accept the terms and conditions,,,,
+engine,HockertyShirts,false-optional,I accept the terms and conditions,core,,,
+engine,HockertyShirts,core,Invoice address same as my delivery,,,,
+engine,HockertyShirts,false-optional,Invoice address same as my delivery,core,,,
+engine,HockertyShirts,core,Next/HS,,,,
+engine,HockertyShirts,false-optional,Next/HS,core,,,
+engine,HockertyShirts,core,Name on card,,,,
+engine,HockertyShirts,false-optional,Name on card,core,,,
+engine,HockertyShirts,core,Card number,,,,
+engine,HockertyShirts,false-optional,Card number,core,,,
+engine,HockertyShirts,core,Expiry date,,,,
+engine,HockertyShirts,false-optional,Expiry date,core,,,
+engine,HockertyShirts,core,CVC-CVV,,,,
+engine,HockertyShirts,false-optional,CVC-CVV,core,,,
+engine,HockertyShirts,core,Pay,,,,
+engine,HockertyShirts,false-optional,Pay,core,,,
+engine,HockertyShirts,core,Add Measurements,,,,
+engine,HockertyShirts,false-optional,Add Measurements,core,,,
+engine,HockertyShirts,core,NAME,,,,
+engine,HockertyShirts,false-optional,NAME,core,,,
+engine,HockertyShirts,core,HEIGHT,,,,
+engine,HockertyShirts,false-optional,HEIGHT,core,,,
+engine,HockertyShirts,core,WEIGHT,,,,
+engine,HockertyShirts,false-optional,WEIGHT,core,,,
+engine,HockertyShirts,core,Next/Me,,,,
+engine,HockertyShirts,false-optional,Next/Me,core,,,
+engine,HockertyShirts,core,AGE,,,,
+engine,HockertyShirts,false-optional,AGE,core,,,
+engine,HockertyShirts,core,Next/Me,,,,
+engine,HockertyShirts,false-optional,Next/Me,core,,,
+engine,HockertyShirts,core,Edit,,,,
+engine,HockertyShirts,false-optional,Edit,core,,,
+engine,HockertyShirts,core,Confirm,,,,
+engine,HockertyShirts,false-optional,Confirm,core,,,
+engine,HockertyShirts,core,NECK,,,,
+engine,HockertyShirts,false-optional,NECK,core,,,
+engine,HockertyShirts,core,SLEEVES LENGTH,,,,
+engine,HockertyShirts,false-optional,SLEEVES LENGTH,core,,,
+engine,HockertyShirts,core,SHOLDER WIDTH,,,,
+engine,HockertyShirts,false-optional,SHOLDER WIDTH,core,,,
+engine,HockertyShirts,core,CHEST AROUND,,,,
+engine,HockertyShirts,false-optional,CHEST AROUND,core,,,
+engine,HockertyShirts,core,STOMACH,,,,
+engine,HockertyShirts,false-optional,STOMACH,core,,,
+engine,HockertyShirts,core,BICEPS AROUND,,,,
+engine,HockertyShirts,false-optional,BICEPS AROUND,core,,,
+engine,HockertyShirts,core,EDIT BODY SHAPE,,,,
+engine,HockertyShirts,false-optional,EDIT BODY SHAPE,core,,,
+engine,HockertyShirts,core,Cancel,,,,
+engine,HockertyShirts,false-optional,Cancel,core,,,
+engine,HockertyShirts,core,Change height&weight,,,,
+engine,HockertyShirts,false-optional,Change height&weight,core,,,
+engine,HockertyShirts,core,edit,,,,
+engine,HockertyShirts,false-optional,edit,core,,,
+engine,HockertyShirts,hidden-dead-end,Mayfield,,M;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Crowley,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Declan,,D;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Bort,,B;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Bertram,,Be;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Cranbins,,Cr;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Werd,,W;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Mckee,,Mc;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Fred,,F;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Mcdowell,,Mcd;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Petersen,,P;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Hunt,,H;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Stonearby,,S;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Rayside,,R;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Gilliam,,G;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Villiers,,V;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Vargas,,Va;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Villa,,Vi;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Miles,,Mi;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Berry,,Ber;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Mueller,,Mu;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Tasnim,,T;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Osborn,,O;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Stokenab,,St;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Vega,,Ve;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Jenson,,J;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Schaefer,,Sc;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Hasnain,,Ha;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Huff,,Hu;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Castaneda,,Ca;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Helton,,He;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Evesham,,E;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Jorddan,,Jo;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Newman,,N;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Ellesmere,,El;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Lasntage,,L;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Kye,,K;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Everest,,Ev;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Tamhard,,Ta;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Carver,,Car;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Aedan,,A;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Songin,,So;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Lindsay,,Li;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Yari,,Y;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Ella,,Ell;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Ethan,,Et;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Cupstock,,Cu;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Fleming,,Fl;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Ewing,,Ew;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Imani,,I;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Taptik,,Tap;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Arlice,,Ar;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Arman,,Arm;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Watts,,Wa;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Oliver,,Ol;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Mack,,Ma;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Altindere,,Al;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Howells,,Ho;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Beasley,,Bea;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Tinwil,,Ti;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Valdenabern,,Val;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Rkinghor,,Rk;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Wneemoor,,Wn;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Ginkgo,,Gi;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Midross,,Mid;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Cranage,,Cra;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Fernheath,,Fe;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Marmion,,Mar;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Copthall,,Co;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Orca,,Or;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Brandy,,Br;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Bronwyn,,Bro;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Reeves,,Re;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Amani,,Am;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Beverly,,Bev;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Swift,,Sw;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Baynes,,Ba;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Seren,,Se;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Dillip,,Di;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Major,,Maj;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Althea,,Alt;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Chapman,,Ch;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Gavin,,Ga;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Vance,,Van;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Clements,,Cl;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Tamzin,,Tam;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Reilly,,Rei;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Rylee,,Ry;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Traynor,,Tr;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Maurice,,Mau;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Holding,,Hol;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Chestnut,,Che;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Zander,,Z;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Powers,,Po;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Globefield,,Gl;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Nut,,Nu;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Gymlake,,Gy;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Singh,,Si;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Prentice,,Pr;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Saultmarl,,Sa;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Cassie,,Cas;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Kallum,,Ka;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Thagder,,Th;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Mountbou,,Mo;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Peterson,,Pe;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Leagrasce,,Le;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Torknob,,To;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Kendall,,Ke;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Hallie,,Hal;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Bystorm,,By;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Levine,,Lev;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Mcgowan,,Mcg;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Cally,,Cal;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Ratliff,,Ra;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Jace,,Ja;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Katell,,Kat;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Vickers,,Vic;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Hutchings,,Hut;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Mccarthy,,Mcc;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Roberts,,Ro;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Kayak,,Kay;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Regatta,,Reg;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Shabaz,,Sh;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Blakely,,Bl;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Coari,,Coa;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Mainecko,,Mai;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Jayson,,Jay;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Mcmillan,,Mcm;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Riggs,,Ri;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Naveed,,Na;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Mylo,,My;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Benjamin,,Ben;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Aniel,,An;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Williams,,Wi;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Kennet,,Ken;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Rees,,Ree;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Elvitt,,Elv;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Calhoun,,Calh;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Eliza,,Eli;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Martin,,Mart;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,West,,We;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Ruiz,,Ru;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Arbaaz,,Arb;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Atherton,,At;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Klein,,Kl;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Mandeep,,Man;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Safwan,,Saf;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Millar,,Mil;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Scoot,,Sco;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Charmaine,,Cha;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Kaycee,,Kayc;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Garner,,Gar;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Faheem,,Fa;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Marvin,,Marv;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Howard,,How;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Bridget,,Bri;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Benson,,Bens;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Seth,,Set;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Hollowhay,,Holl;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Azalaya,,Az;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Yama,,Ya;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Reuben,,Reu;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Naylor,,Nay;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Akaleya,,Ak;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Haris,,Har;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Design Your Shirt,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Style,,Ch;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,New Kent,,Ch;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Kent collar,,Ch;HS;Kc;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Button-down,,Ch;HS;Bd;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Stand-up collar,,Ch;HS;Suc;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Wing collar,,Ch;HS;Wc;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Rounded collar,,Ch;HS;Rc;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Single cuff 1 button,,Ch;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Single cuff 2 buttons,,Ch;HS;NK;Sc2b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,"Two-button-
+cut",,Ch;HS;NK;Tbc;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Rounded 1 button,,Ch;HS;NK;R1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Double squared,,Ch;HS;NK;Ds;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Long Sleeves,,Ch;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Short Sleeves,,Ch;HS;NK;Sc1b;Ss;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Tucked,,Ch;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Untucked,,Ch;HS;NK;Sc1b;Ls;UnT;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,No pocket,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Standard,,Ch;HS;NK;Sc1b;Ls;UnT;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Accents,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Type your initials,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Brush ATF Bold,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Only One Dollar Italic,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;ODI;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,YD Myungjo 500 550,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;YD;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Neue Alte Grotesk Medium,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;NAG;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Light Cream,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;YD;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Light Brown,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;LB;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Gold,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;Go;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Copper,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;Cop;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Red,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;Rr;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Light Pink,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;LP;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Purple,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;Pu;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Dark Brown,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;DB;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Medium Brown,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;MB;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Green,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;Gr;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Light Gray,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;LG;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Medium Gray,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;MG;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Dark Gray,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;DG;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Black,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;Bla;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Silver,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;Sil;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,On Chest,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;YD;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,On Cuff,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;Sil;Cuf;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Default Stitch,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;YD;LC;Ches;DSt;CBu;DC;DCu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,All Stitch,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;YD;LC;Ches;ASt;CBu;DC;DCu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Only Cuffs,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;YD;LC;Ches;OCu;CBu;DC;DCu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Custom Button,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;YD;LC;Ches;DSt;CBu;DC;DCu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Default Collar,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;YD;LC;Ches;CBu;DC;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,All Collar,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;Sil;Cuf;CBu;AC;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Inner Collar,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;BAB;Sil;Cuf;CBu;IC;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Default Cuff,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;YD;LC;Ches;CBu;DC;DCu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,All Cuff,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;YD;LC;Ches;CBu;DC;ACu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-dead-end,Inner Cuff,,Ch;HS;NK;Sc1b;Ls;Tu;Np;In;YD;LC;Ches;CBu;DC;ICu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,White Button,,D;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;DBu;WB;Ord;Shi;PO;Me;StS;TA;SCh;ASta,,true
+engine,HockertyShirts,hidden-unreachable,Blue Button,,D;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;DBu;BluB;Ord;Shi;PO;Me;SS;TA;ACh;CSta,,true
+engine,HockertyShirts,hidden-unreachable,Red Button,,D;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;DBu;RB;Ord;Shi;PO;Me;AS;TA;ACh;CSta,,true
+engine,HockertyShirts,hidden-unreachable,Black Button,,D;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;DBu;BB;Ord;Shi;PO;Me;SS;TA;ACh;CSta,,true
+engine,HockertyShirts,hidden-unreachable,Next/HS,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,ZIP Code,,Har;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Country/Ord,,Har;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Edit your details,,Har;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Name and surname,,Har;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Zip code,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Address,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,City,,H;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Country/Shi,,Ak;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,State,,Rk;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,E-Mail,,Rk;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Telephone,,H;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,I accept the terms and conditions,,Ak;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Invoice address same as my delivery,,Ak;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Next/HS,,Ak;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Name on card,,Ak;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Card number,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Expiry date,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,CVC-CVV,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Pay,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Add Measurements,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,NAME,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,HEIGHT,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,WEIGHT,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Next/Me,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,STRAIGHT SHOULDERS,,Ak;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,AVERAGE SHOULDERS,,H;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,STOOPED SHOULDERS,,H;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,AGE,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,THIN ABDOMEN,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,AVERAGE ABDOMEN,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;AA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,LARGE ABDOMEN,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;LA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,STRONG CHEST,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,AVERAGE CHEST,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;ACh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,CORPULENT CHEST,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;CCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,STRAIGHT STANCE,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,AVERAGE STANCE,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;ASta,,true
+engine,HockertyShirts,hidden-unreachable,CURVED STANCE,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;CSta,,true
+engine,HockertyShirts,hidden-unreachable,Next/Me,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Edit,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Confirm,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,NECK,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;StS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,SLEEVES LENGTH,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,SHOLDER WIDTH,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,CHEST AROUND,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,STOMACH,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,BICEPS AROUND,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,EDIT BODY SHAPE,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Cancel,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,Change height&weight,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true
+engine,HockertyShirts,hidden-unreachable,edit,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;SS;TA;SCh;SSta,,true
+engine,HockertyShirts,no-complete-sequence,[,,C;HS;NK;Sc1b;Ls;Tu;Sta;In;BAB;LC;Ches;CBu;Ord;Shi;PO;Me;AS;TA;SCh;SSta,,true

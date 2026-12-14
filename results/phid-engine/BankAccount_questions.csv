@@ -1,0 +1,301 @@
+phid_source,model,kind,element,answer,nanos
+engine,BankAccount,dead-event,get balance,SAT,87083
+engine,BankAccount,dead-event,select deposit,SAT,77459
+engine,BankAccount,dead-event,put money,SAT,85167
+engine,BankAccount,dead-event,enter deposit amount,SAT,62292
+engine,BankAccount,dead-event,select withdraw,SAT,63625
+engine,BankAccount,dead-event,take money,SAT,62500
+engine,BankAccount,dead-event,enter withdraw amount,SAT,62375
+engine,BankAccount,dead-event,cancel withdraw,SAT,63084
+engine,BankAccount,dead-event,confirm daily limit excess,SAT,64417
+engine,BankAccount,dead-event,enter daily withdraw limit,SAT,63916
+engine,BankAccount,dead-event,confirm overdraft limit excess,SAT,63625
+engine,BankAccount,dead-event,enter overdraft limit,SAT,65083
+engine,BankAccount,dead-event,cancel deposit,SAT,63709
+engine,BankAccount,dead-event,enter a credit amount,SAT,70875
+engine,BankAccount,dead-event,confirm credit amount,SAT,70250
+engine,BankAccount,dead-event,request an interest rate,SAT,67583
+engine,BankAccount,dead-event,confirm interest rate,SAT,64958
+engine,BankAccount,dead-event,enter days left,SAT,61292
+engine,BankAccount,dead-event,get estimated interest for days left,SAT,63958
+engine,BankAccount,dead-event,open account,SAT,64083
+engine,BankAccount,dead-event,select currency,SAT,68375
+engine,BankAccount,dead-event,TL,SAT,71000
+engine,BankAccount,dead-event,EUR,SAT,68917
+engine,BankAccount,dead-event,USD,SAT,69583
+engine,BankAccount,dead-event,update profile,SAT,74292
+engine,BankAccount,dead-event,update contact information,SAT,67292
+engine,BankAccount,dead-event,update preferences,SAT,68250
+engine,BankAccount,dead-event,save contact information changes,SAT,71875
+engine,BankAccount,dead-event,transfer money,SAT,67542
+engine,BankAccount,dead-event,enter receiver's IBAN,SAT,69250
+engine,BankAccount,dead-event,enter amount,SAT,68750
+engine,BankAccount,dead-event,select transfer type,SAT,65417
+engine,BankAccount,dead-event,view transfer details,SAT,72958
+engine,BankAccount,dead-event,confirm transfer,SAT,64375
+engine,BankAccount,dead-event,save preference changes,SAT,65042
+engine,BankAccount,dead-event,confirm daily withdraw limit,SAT,63083
+engine,BankAccount,dead-event,confirm overdraft limit,SAT,70875
+engine,BankAccount,dead-event,confirm TL account openning,SAT,67500
+engine,BankAccount,dead-event,confirm EUR account openning,SAT,64875
+engine,BankAccount,dead-event,confirm USD account openning,SAT,62000
+engine,BankAccount,dead-event,cancel transfer,SAT,65208
+engine,BankAccount,dead-event,revoke,SAT,66458
+engine,BankAccount,dead-edge,[->get balance,SAT,65917
+engine,BankAccount,dead-edge,select deposit->enter deposit amount,SAT,62583
+engine,BankAccount,dead-edge,enter deposit amount->put money,SAT,62625
+engine,BankAccount,dead-edge,get balance->select deposit,SAT,64041
+engine,BankAccount,dead-edge,select withdraw->enter withdraw amount,SAT,62500
+engine,BankAccount,dead-edge,enter withdraw amount->take money,SAT,62250
+engine,BankAccount,dead-edge,get balance->select withdraw,SAT,64500
+engine,BankAccount,dead-edge,put money->],SAT,66167
+engine,BankAccount,dead-edge,take money->],SAT,63875
+engine,BankAccount,dead-edge,select withdraw->cancel withdraw,SAT,69375
+engine,BankAccount,dead-edge,enter withdraw amount->confirm daily limit excess,SAT,67375
+engine,BankAccount,dead-edge,[->enter daily withdraw limit,SAT,65291
+engine,BankAccount,dead-edge,confirm daily limit excess->confirm overdraft limit excess,SAT,76666
+engine,BankAccount,dead-edge,confirm overdraft limit excess->cancel withdraw,SAT,67041
+engine,BankAccount,dead-edge,[->enter overdraft limit,SAT,64708
+engine,BankAccount,dead-edge,select deposit->cancel deposit,SAT,73792
+engine,BankAccount,dead-edge,[->enter a credit amount,SAT,63916
+engine,BankAccount,dead-edge,enter a credit amount->confirm credit amount,SAT,72875
+engine,BankAccount,dead-edge,confirm credit amount->],SAT,66750
+engine,BankAccount,dead-edge,[->request an interest rate,SAT,67083
+engine,BankAccount,dead-edge,request an interest rate->confirm interest rate,SAT,65000
+engine,BankAccount,dead-edge,request an interest rate->enter days left,SAT,67667
+engine,BankAccount,dead-edge,enter days left->get estimated interest for days left,SAT,74708
+engine,BankAccount,dead-edge,get estimated interest for days left->],SAT,77166
+engine,BankAccount,dead-edge,cancel deposit->],SAT,78166
+engine,BankAccount,dead-edge,cancel withdraw->],SAT,90708
+engine,BankAccount,dead-edge,enter daily withdraw limit->confirm daily withdraw limit,SAT,67792
+engine,BankAccount,dead-edge,confirm interest rate->],SAT,65958
+engine,BankAccount,dead-edge,open account->select currency,SAT,73041
+engine,BankAccount,dead-edge,select currency->TL,SAT,70791
+engine,BankAccount,dead-edge,select currency->EUR,SAT,64292
+engine,BankAccount,dead-edge,select currency->USD,SAT,61875
+engine,BankAccount,dead-edge,[->open account,SAT,64916
+engine,BankAccount,dead-edge,update profile->update contact information,SAT,64417
+engine,BankAccount,dead-edge,update profile->update preferences,SAT,61833
+engine,BankAccount,dead-edge,update contact information->save contact information changes,SAT,61125
+engine,BankAccount,dead-edge,[->update profile,SAT,64333
+engine,BankAccount,dead-edge,save contact information changes->],SAT,62250
+engine,BankAccount,dead-edge,transfer money->enter receiver's IBAN,SAT,66458
+engine,BankAccount,dead-edge,enter receiver's IBAN->enter amount,SAT,62167
+engine,BankAccount,dead-edge,enter amount->select transfer type,SAT,61000
+engine,BankAccount,dead-edge,select transfer type->view transfer details,SAT,61917
+engine,BankAccount,dead-edge,view transfer details->confirm transfer,SAT,62834
+engine,BankAccount,dead-edge,[->transfer money,SAT,72208
+engine,BankAccount,dead-edge,confirm transfer->],SAT,72709
+engine,BankAccount,dead-edge,update preferences->save preference changes,SAT,81084
+engine,BankAccount,dead-edge,save preference changes->],SAT,69917
+engine,BankAccount,dead-edge,confirm daily withdraw limit->],SAT,62416
+engine,BankAccount,dead-edge,enter overdraft limit->confirm overdraft limit,SAT,64458
+engine,BankAccount,dead-edge,confirm overdraft limit->],SAT,65666
+engine,BankAccount,dead-edge,TL->confirm TL account openning,SAT,64459
+engine,BankAccount,dead-edge,USD->confirm USD account openning,SAT,62125
+engine,BankAccount,dead-edge,EUR->confirm EUR account openning,SAT,60833
+engine,BankAccount,dead-edge,confirm TL account openning->],SAT,61125
+engine,BankAccount,dead-edge,confirm EUR account openning->],SAT,61083
+engine,BankAccount,dead-edge,confirm USD account openning->],SAT,60791
+engine,BankAccount,dead-edge,confirm overdraft limit excess->enter withdraw amount,SAT,65000
+engine,BankAccount,dead-edge,view transfer details->cancel transfer,SAT,64375
+engine,BankAccount,dead-edge,cancel transfer->],SAT,63416
+engine,BankAccount,dead-edge,confirm daily limit excess->cancel withdraw,SAT,64166
+engine,BankAccount,dead-edge,get balance->revoke,SAT,70875
+engine,BankAccount,dead-edge,revoke->select deposit,SAT,67625
+engine,BankAccount,core,get balance,UNSAT,4084
+engine,BankAccount,reachable,[,SAT,66875
+engine,BankAccount,false-optional,get balance|[,UNSAT,19625
+engine,BankAccount,core,select deposit,UNSAT,4333
+engine,BankAccount,reachable,get balance,SAT,69083
+engine,BankAccount,false-optional,select deposit|get balance,UNSAT,19750
+engine,BankAccount,false-optional,select deposit|revoke,UNSAT,19250
+engine,BankAccount,core,put money,UNSAT,4042
+engine,BankAccount,reachable,enter deposit amount,SAT,77209
+engine,BankAccount,false-optional,put money|enter deposit amount,UNSAT,25458
+engine,BankAccount,core,enter deposit amount,UNSAT,4583
+engine,BankAccount,reachable,select deposit,SAT,64917
+engine,BankAccount,false-optional,enter deposit amount|select deposit,UNSAT,19958
+engine,BankAccount,core,select withdraw,UNSAT,4167
+engine,BankAccount,false-optional,select withdraw|get balance,UNSAT,18167
+engine,BankAccount,core,take money,UNSAT,3750
+engine,BankAccount,reachable,enter withdraw amount,SAT,67250
+engine,BankAccount,false-optional,take money|enter withdraw amount,UNSAT,31417
+engine,BankAccount,core,enter withdraw amount,UNSAT,4375
+engine,BankAccount,reachable,select withdraw,SAT,76250
+engine,BankAccount,false-optional,enter withdraw amount|select withdraw,UNSAT,20500
+engine,BankAccount,false-optional,enter withdraw amount|confirm overdraft limit excess,UNSAT,27917
+engine,BankAccount,core,cancel withdraw,SAT,72584
+engine,BankAccount,false-optional,cancel withdraw|select withdraw,SAT,65458
+engine,BankAccount,core,confirm daily limit excess,SAT,68125
+engine,BankAccount,false-optional,confirm daily limit excess|enter withdraw amount,SAT,68541
+engine,BankAccount,core,enter daily withdraw limit,SAT,75917
+engine,BankAccount,false-optional,enter daily withdraw limit|[,SAT,67375
+engine,BankAccount,core,confirm overdraft limit excess,SAT,69041
+engine,BankAccount,reachable,confirm daily limit excess,SAT,68042
+engine,BankAccount,false-optional,confirm overdraft limit excess|confirm daily limit excess,SAT,63708
+engine,BankAccount,core,enter overdraft limit,SAT,75375
+engine,BankAccount,false-optional,enter overdraft limit|[,SAT,68208
+engine,BankAccount,core,cancel deposit,SAT,75083
+engine,BankAccount,false-optional,cancel deposit|select deposit,SAT,66375
+engine,BankAccount,core,enter a credit amount,SAT,71833
+engine,BankAccount,false-optional,enter a credit amount|[,SAT,69917
+engine,BankAccount,core,confirm credit amount,SAT,91875
+engine,BankAccount,reachable,enter a credit amount,SAT,76250
+engine,BankAccount,false-optional,confirm credit amount|enter a credit amount,UNSAT,26125
+engine,BankAccount,core,request an interest rate,SAT,81917
+engine,BankAccount,false-optional,request an interest rate|[,SAT,77000
+engine,BankAccount,core,confirm interest rate,SAT,74042
+engine,BankAccount,reachable,request an interest rate,SAT,65500
+engine,BankAccount,false-optional,confirm interest rate|request an interest rate,UNSAT,19583
+engine,BankAccount,core,enter days left,SAT,65458
+engine,BankAccount,false-optional,enter days left|request an interest rate,SAT,68375
+engine,BankAccount,core,get estimated interest for days left,SAT,76791
+engine,BankAccount,reachable,enter days left,SAT,68666
+engine,BankAccount,false-optional,get estimated interest for days left|enter days left,UNSAT,44125
+engine,BankAccount,core,open account,UNSAT,4333
+engine,BankAccount,false-optional,open account|[,UNSAT,19375
+engine,BankAccount,core,select currency,UNSAT,4209
+engine,BankAccount,reachable,open account,SAT,66834
+engine,BankAccount,false-optional,select currency|open account,UNSAT,19416
+engine,BankAccount,core,TL,SAT,79916
+engine,BankAccount,reachable,select currency,SAT,69958
+engine,BankAccount,false-optional,TL|select currency,SAT,64792
+engine,BankAccount,core,EUR,SAT,68334
+engine,BankAccount,false-optional,EUR|select currency,SAT,67167
+engine,BankAccount,core,USD,SAT,66000
+engine,BankAccount,false-optional,USD|select currency,SAT,70083
+engine,BankAccount,core,update profile,SAT,65875
+engine,BankAccount,false-optional,update profile|[,SAT,62458
+engine,BankAccount,core,update contact information,SAT,64292
+engine,BankAccount,reachable,update profile,SAT,64042
+engine,BankAccount,false-optional,update contact information|update profile,UNSAT,20209
+engine,BankAccount,core,update preferences,SAT,65625
+engine,BankAccount,false-optional,update preferences|update profile,UNSAT,20500
+engine,BankAccount,core,save contact information changes,SAT,66000
+engine,BankAccount,reachable,update contact information,SAT,64084
+engine,BankAccount,false-optional,save contact information changes|update contact information,UNSAT,20250
+engine,BankAccount,core,transfer money,SAT,66250
+engine,BankAccount,false-optional,transfer money|[,SAT,71834
+engine,BankAccount,core,enter receiver's IBAN,SAT,76209
+engine,BankAccount,reachable,transfer money,SAT,66916
+engine,BankAccount,false-optional,enter receiver's IBAN|transfer money,UNSAT,21042
+engine,BankAccount,core,enter amount,SAT,76750
+engine,BankAccount,reachable,enter receiver's IBAN,SAT,72750
+engine,BankAccount,false-optional,enter amount|enter receiver's IBAN,UNSAT,20708
+engine,BankAccount,core,select transfer type,SAT,66042
+engine,BankAccount,reachable,enter amount,SAT,102625
+engine,BankAccount,false-optional,select transfer type|enter amount,UNSAT,22459
+engine,BankAccount,core,view transfer details,SAT,72667
+engine,BankAccount,reachable,select transfer type,SAT,71791
+engine,BankAccount,false-optional,view transfer details|select transfer type,UNSAT,22791
+engine,BankAccount,core,confirm transfer,SAT,69083
+engine,BankAccount,reachable,view transfer details,SAT,74250
+engine,BankAccount,false-optional,confirm transfer|view transfer details,UNSAT,20959
+engine,BankAccount,core,save preference changes,SAT,66125
+engine,BankAccount,reachable,update preferences,SAT,65291
+engine,BankAccount,false-optional,save preference changes|update preferences,UNSAT,19666
+engine,BankAccount,core,confirm daily withdraw limit,SAT,65916
+engine,BankAccount,reachable,enter daily withdraw limit,SAT,64083
+engine,BankAccount,false-optional,confirm daily withdraw limit|enter daily withdraw limit,UNSAT,19750
+engine,BankAccount,core,confirm overdraft limit,SAT,65291
+engine,BankAccount,reachable,enter overdraft limit,SAT,67583
+engine,BankAccount,false-optional,confirm overdraft limit|enter overdraft limit,UNSAT,21375
+engine,BankAccount,core,confirm TL account openning,SAT,66833
+engine,BankAccount,reachable,TL,SAT,64167
+engine,BankAccount,false-optional,confirm TL account openning|TL,UNSAT,20625
+engine,BankAccount,core,confirm EUR account openning,SAT,67542
+engine,BankAccount,reachable,EUR,SAT,65625
+engine,BankAccount,false-optional,confirm EUR account openning|EUR,UNSAT,44084
+engine,BankAccount,core,confirm USD account openning,SAT,64042
+engine,BankAccount,reachable,USD,SAT,62792
+engine,BankAccount,false-optional,confirm USD account openning|USD,UNSAT,20250
+engine,BankAccount,core,cancel transfer,SAT,63709
+engine,BankAccount,false-optional,cancel transfer|view transfer details,UNSAT,21292
+engine,BankAccount,core,revoke,SAT,72042
+engine,BankAccount,false-optional,revoke|get balance,SAT,64875
+engine,BankAccount,hidden-unreachable,get balance,UNSAT,4250
+engine,BankAccount,hidden-dead-end,get balance,UNSAT,19000
+engine,BankAccount,hidden-unreachable,select deposit,UNSAT,3792
+engine,BankAccount,hidden-dead-end,select deposit,UNSAT,21041
+engine,BankAccount,hidden-unreachable,put money,UNSAT,3959
+engine,BankAccount,hidden-dead-end,put money,UNSAT,19291
+engine,BankAccount,hidden-unreachable,enter deposit amount,UNSAT,3750
+engine,BankAccount,hidden-dead-end,enter deposit amount,UNSAT,19042
+engine,BankAccount,hidden-unreachable,select withdraw,UNSAT,3792
+engine,BankAccount,hidden-dead-end,select withdraw,UNSAT,18375
+engine,BankAccount,hidden-unreachable,take money,UNSAT,4000
+engine,BankAccount,hidden-dead-end,take money,UNSAT,19208
+engine,BankAccount,hidden-unreachable,enter withdraw amount,UNSAT,3708
+engine,BankAccount,hidden-dead-end,enter withdraw amount,UNSAT,23125
+engine,BankAccount,hidden-unreachable,cancel withdraw,UNSAT,5042
+engine,BankAccount,hidden-dead-end,cancel withdraw,UNSAT,20667
+engine,BankAccount,hidden-unreachable,confirm daily limit excess,UNSAT,6166
+engine,BankAccount,hidden-dead-end,confirm daily limit excess,UNSAT,23000
+engine,BankAccount,hidden-unreachable,enter daily withdraw limit,UNSAT,13667
+engine,BankAccount,hidden-dead-end,enter daily withdraw limit,UNSAT,20416
+engine,BankAccount,hidden-unreachable,confirm overdraft limit excess,UNSAT,9000
+engine,BankAccount,hidden-dead-end,confirm overdraft limit excess,UNSAT,24625
+engine,BankAccount,hidden-unreachable,enter overdraft limit,UNSAT,7750
+engine,BankAccount,hidden-dead-end,enter overdraft limit,UNSAT,20292
+engine,BankAccount,hidden-unreachable,cancel deposit,UNSAT,5208
+engine,BankAccount,hidden-dead-end,cancel deposit,UNSAT,20042
+engine,BankAccount,hidden-unreachable,enter a credit amount,UNSAT,7667
+engine,BankAccount,hidden-dead-end,enter a credit amount,UNSAT,20250
+engine,BankAccount,hidden-unreachable,confirm credit amount,UNSAT,7000
+engine,BankAccount,hidden-dead-end,confirm credit amount,UNSAT,21500
+engine,BankAccount,hidden-unreachable,request an interest rate,UNSAT,7042
+engine,BankAccount,hidden-dead-end,request an interest rate,UNSAT,20250
+engine,BankAccount,hidden-unreachable,confirm interest rate,UNSAT,5292
+engine,BankAccount,hidden-dead-end,confirm interest rate,UNSAT,24750
+engine,BankAccount,hidden-unreachable,enter days left,UNSAT,6083
+engine,BankAccount,hidden-dead-end,enter days left,UNSAT,19667
+engine,BankAccount,hidden-unreachable,get estimated interest for days left,UNSAT,6167
+engine,BankAccount,hidden-dead-end,get estimated interest for days left,UNSAT,18666
+engine,BankAccount,hidden-unreachable,open account,UNSAT,3875
+engine,BankAccount,hidden-dead-end,open account,UNSAT,74084
+engine,BankAccount,hidden-unreachable,select currency,UNSAT,4125
+engine,BankAccount,hidden-dead-end,select currency,UNSAT,20000
+engine,BankAccount,hidden-unreachable,TL,UNSAT,8583
+engine,BankAccount,hidden-dead-end,TL,UNSAT,20208
+engine,BankAccount,hidden-unreachable,EUR,UNSAT,8084
+engine,BankAccount,hidden-dead-end,EUR,UNSAT,19500
+engine,BankAccount,hidden-unreachable,USD,UNSAT,7625
+engine,BankAccount,hidden-dead-end,USD,UNSAT,19834
+engine,BankAccount,hidden-unreachable,update profile,UNSAT,8125
+engine,BankAccount,hidden-dead-end,update profile,UNSAT,19792
+engine,BankAccount,hidden-unreachable,update contact information,UNSAT,6291
+engine,BankAccount,hidden-dead-end,update contact information,UNSAT,19167
+engine,BankAccount,hidden-unreachable,update preferences,UNSAT,13833
+engine,BankAccount,hidden-dead-end,update preferences,UNSAT,19708
+engine,BankAccount,hidden-unreachable,save contact information changes,UNSAT,6250
+engine,BankAccount,hidden-dead-end,save contact information changes,UNSAT,19292
+engine,BankAccount,hidden-unreachable,transfer money,UNSAT,6959
+engine,BankAccount,hidden-dead-end,transfer money,UNSAT,20625
+engine,BankAccount,hidden-unreachable,enter receiver's IBAN,UNSAT,6625
+engine,BankAccount,hidden-dead-end,enter receiver's IBAN,UNSAT,19958
+engine,BankAccount,hidden-unreachable,enter amount,UNSAT,6375
+engine,BankAccount,hidden-dead-end,enter amount,UNSAT,19708
+engine,BankAccount,hidden-unreachable,select transfer type,UNSAT,6834
+engine,BankAccount,hidden-dead-end,select transfer type,UNSAT,19417
+engine,BankAccount,hidden-unreachable,view transfer details,UNSAT,6583
+engine,BankAccount,hidden-dead-end,view transfer details,UNSAT,19208
+engine,BankAccount,hidden-unreachable,confirm transfer,UNSAT,6417
+engine,BankAccount,hidden-dead-end,confirm transfer,UNSAT,19167
+engine,BankAccount,hidden-unreachable,save preference changes,UNSAT,12875
+engine,BankAccount,hidden-dead-end,save preference changes,UNSAT,19875
+engine,BankAccount,hidden-unreachable,confirm daily withdraw limit,UNSAT,6209
+engine,BankAccount,hidden-dead-end,confirm daily withdraw limit,UNSAT,19416
+engine,BankAccount,hidden-unreachable,confirm overdraft limit,UNSAT,8125
+engine,BankAccount,hidden-dead-end,confirm overdraft limit,UNSAT,20083
+engine,BankAccount,hidden-unreachable,confirm TL account openning,UNSAT,7959
+engine,BankAccount,hidden-dead-end,confirm TL account openning,UNSAT,20125
+engine,BankAccount,hidden-unreachable,confirm EUR account openning,UNSAT,8041
+engine,BankAccount,hidden-dead-end,confirm EUR account openning,UNSAT,19875
+engine,BankAccount,hidden-unreachable,confirm USD account openning,UNSAT,8042
+engine,BankAccount,hidden-dead-end,confirm USD account openning,UNSAT,19625
+engine,BankAccount,hidden-unreachable,cancel transfer,UNSAT,6875
+engine,BankAccount,hidden-dead-end,cancel transfer,UNSAT,19875
+engine,BankAccount,hidden-unreachable,revoke,UNSAT,5333
+engine,BankAccount,hidden-dead-end,revoke,UNSAT,19083
+engine,BankAccount,no-complete-sequence,[,UNSAT,3875

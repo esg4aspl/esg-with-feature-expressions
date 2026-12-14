@@ -1,0 +1,2 @@
+phid_source,model,products,product_source,load_ms,enumeration_ms,check_ms,per_product_median_us,per_product_mean_us,not_well_formed,repetitions
+dimacs,syngovia,219,enumeration,148.3,10.036,48.459,210.96,221.27,0,11

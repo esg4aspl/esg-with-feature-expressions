@@ -1,0 +1,208 @@
+phid_source,model,kind,element,answer,nanos
+dimacs,Elevator,dead-event,release door open,SAT,63666
+dimacs,Elevator,dead-event,release door close,SAT,79084
+dimacs,Elevator,dead-event,press&hold door close,SAT,70292
+dimacs,Elevator,dead-event,press&hold door open,SAT,61916
+dimacs,Elevator,dead-event,press hall down,SAT,86875
+dimacs,Elevator,dead-event,press hall LobbyUp,SAT,90000
+dimacs,Elevator,dead-event,press hall RoofDown,SAT,74375
+dimacs,Elevator,dead-event,press hall up,SAT,73084
+dimacs,Elevator,dead-event,press cabin lobby,SAT,77458
+dimacs,Elevator,dead-event,press cabin roof,SAT,78542
+dimacs,Elevator,dead-event,press alarm button,SAT,72667
+dimacs,Elevator,dead-event,press intercom,SAT,70375
+dimacs,Elevator,dead-event,press cabin [1-N] floor,SAT,71250
+dimacs,Elevator,dead-event,tap mobile key,SAT,81917
+dimacs,Elevator,dead-event,read card,SAT,78042
+dimacs,Elevator,dead-event,press door open,SAT,86000
+dimacs,Elevator,dead-event,press door close,SAT,65417
+dimacs,Elevator,dead-event,press cabin executive floor,SAT,75792
+dimacs,Elevator,dead-event,enter PIN,SAT,73209
+dimacs,Elevator,dead-edge,[->press hall RoofDown,SAT,73208
+dimacs,Elevator,dead-edge,[->press hall up,SAT,68292
+dimacs,Elevator,dead-edge,[->press hall down,SAT,71750
+dimacs,Elevator,dead-edge,[->press hall LobbyUp,SAT,67458
+dimacs,Elevator,dead-edge,press door close->press door open,SAT,63667
+dimacs,Elevator,dead-edge,press door open->press door close,SAT,65958
+dimacs,Elevator,dead-edge,press hall up->press cabin [1-N] floor,SAT,67708
+dimacs,Elevator,dead-edge,press hall down->press cabin lobby,SAT,66708
+dimacs,Elevator,dead-edge,press hall LobbyUp->press cabin [1-N] floor,SAT,66417
+dimacs,Elevator,dead-edge,press hall LobbyUp->press cabin roof,SAT,68833
+dimacs,Elevator,dead-edge,press hall down->press cabin [1-N] floor,SAT,65041
+dimacs,Elevator,dead-edge,press hall down->press cabin roof,SAT,60333
+dimacs,Elevator,dead-edge,press hall up->press cabin roof,SAT,63833
+dimacs,Elevator,dead-edge,press hall RoofDown->press cabin [1-N] floor,SAT,57417
+dimacs,Elevator,dead-edge,press hall RoofDown->press cabin lobby,SAT,60584
+dimacs,Elevator,dead-edge,press hall up->press cabin lobby,SAT,52250
+dimacs,Elevator,dead-edge,press hall LobbyUp->tap mobile key,SAT,66041
+dimacs,Elevator,dead-edge,press hall down->tap mobile key,SAT,63709
+dimacs,Elevator,dead-edge,press hall up->tap mobile key,SAT,58667
+dimacs,Elevator,dead-edge,press hall RoofDown->tap mobile key,SAT,57542
+dimacs,Elevator,dead-edge,press hall down->enter PIN,SAT,67625
+dimacs,Elevator,dead-edge,press hall LobbyUp->enter PIN,SAT,66916
+dimacs,Elevator,dead-edge,press hall up->enter PIN,SAT,56750
+dimacs,Elevator,dead-edge,press hall RoofDown->enter PIN,SAT,62834
+dimacs,Elevator,dead-edge,press hall RoofDown->read card,SAT,65958
+dimacs,Elevator,dead-edge,press hall up->read card,SAT,88750
+dimacs,Elevator,dead-edge,press hall down->read card,SAT,62833
+dimacs,Elevator,dead-edge,press hall LobbyUp->read card,SAT,55166
+dimacs,Elevator,dead-edge,tap mobile key->press cabin roof,SAT,67541
+dimacs,Elevator,dead-edge,enter PIN->press cabin roof,SAT,66875
+dimacs,Elevator,dead-edge,read card->press cabin roof,SAT,59042
+dimacs,Elevator,dead-edge,read card->press cabin [1-N] floor,SAT,57667
+dimacs,Elevator,dead-edge,enter PIN->press cabin [1-N] floor,SAT,67750
+dimacs,Elevator,dead-edge,tap mobile key->press cabin [1-N] floor,SAT,57791
+dimacs,Elevator,dead-edge,read card->press cabin lobby,SAT,66000
+dimacs,Elevator,dead-edge,enter PIN->press cabin lobby,SAT,66292
+dimacs,Elevator,dead-edge,tap mobile key->press cabin lobby,SAT,63542
+dimacs,Elevator,dead-edge,press cabin executive floor->press door close,SAT,62000
+dimacs,Elevator,dead-edge,press cabin lobby->press door close,SAT,68750
+dimacs,Elevator,dead-edge,press cabin [1-N] floor->press door close,SAT,64083
+dimacs,Elevator,dead-edge,press cabin roof->press door close,SAT,68042
+dimacs,Elevator,dead-edge,press cabin lobby->press door open,SAT,66625
+dimacs,Elevator,dead-edge,press cabin [1-N] floor->press door open,SAT,60041
+dimacs,Elevator,dead-edge,press cabin roof->press door open,SAT,63250
+dimacs,Elevator,dead-edge,press cabin executive floor->press intercom,SAT,66458
+dimacs,Elevator,dead-edge,press cabin lobby->press intercom,SAT,63250
+dimacs,Elevator,dead-edge,press cabin [1-N] floor->press intercom,SAT,66792
+dimacs,Elevator,dead-edge,press cabin roof->press intercom,SAT,66250
+dimacs,Elevator,dead-edge,press cabin executive floor->],SAT,72792
+dimacs,Elevator,dead-edge,press door open->],SAT,66291
+dimacs,Elevator,dead-edge,press door close->],SAT,64667
+dimacs,Elevator,dead-edge,press alarm button->],SAT,63625
+dimacs,Elevator,dead-edge,press intercom->],SAT,66041
+dimacs,Elevator,dead-edge,press cabin [1-N] floor->press&hold door open,SAT,60208
+dimacs,Elevator,dead-edge,press cabin lobby->press&hold door open,SAT,65250
+dimacs,Elevator,dead-edge,press cabin lobby->press&hold door close,SAT,60250
+dimacs,Elevator,dead-edge,press&hold door close->release door close,SAT,58750
+dimacs,Elevator,dead-edge,release door close->press&hold door close,SAT,61291
+dimacs,Elevator,dead-edge,press&hold door open->release door open,SAT,64584
+dimacs,Elevator,dead-edge,release door open->press&hold door open,SAT,63083
+dimacs,Elevator,dead-edge,release door close->],SAT,63375
+dimacs,Elevator,dead-edge,press alarm button->press&hold door open,SAT,64500
+dimacs,Elevator,dead-edge,press alarm button->press&hold door close,SAT,56625
+dimacs,Elevator,dead-edge,press intercom->press&hold door close,SAT,64041
+dimacs,Elevator,dead-edge,press intercom->press&hold door open,SAT,60375
+dimacs,Elevator,dead-edge,press cabin lobby->],SAT,66417
+dimacs,Elevator,dead-edge,press cabin [1-N] floor->],SAT,65291
+dimacs,Elevator,dead-edge,press cabin roof->],SAT,66292
+dimacs,Elevator,dead-edge,release door open->],SAT,62834
+dimacs,Elevator,dead-edge,press cabin roof->press&hold door close,SAT,64292
+dimacs,Elevator,dead-edge,press cabin [1-N] floor->press&hold door close,SAT,72708
+dimacs,Elevator,dead-edge,press cabin roof->press&hold door open,SAT,63916
+dimacs,Elevator,dead-edge,read card->press cabin executive floor,SAT,74458
+dimacs,Elevator,dead-edge,enter PIN->press cabin executive floor,SAT,66792
+dimacs,Elevator,dead-edge,tap mobile key->press cabin executive floor,SAT,67125
+dimacs,Elevator,dead-edge,press cabin executive floor->press door open,SAT,69334
+dimacs,Elevator,dead-edge,press cabin executive floor->press alarm button,SAT,63500
+dimacs,Elevator,dead-edge,press cabin [1-N] floor->press alarm button,SAT,65125
+dimacs,Elevator,dead-edge,press cabin roof->press alarm button,SAT,63000
+dimacs,Elevator,dead-edge,press cabin lobby->press alarm button,SAT,60500
+dimacs,Elevator,core,release door open,SAT,90833
+dimacs,Elevator,reachable,press&hold door open,SAT,78792
+dimacs,Elevator,false-optional,release door open|press&hold door open,UNSAT,13208
+dimacs,Elevator,core,release door close,SAT,66417
+dimacs,Elevator,reachable,press&hold door close,SAT,63542
+dimacs,Elevator,false-optional,release door close|press&hold door close,UNSAT,11917
+dimacs,Elevator,core,press&hold door close,SAT,65375
+dimacs,Elevator,reachable,press cabin lobby,SAT,72292
+dimacs,Elevator,false-optional,press&hold door close|press cabin lobby,SAT,72250
+dimacs,Elevator,core,press&hold door open,SAT,70833
+dimacs,Elevator,reachable,press cabin [1-N] floor,SAT,76000
+dimacs,Elevator,false-optional,press&hold door open|press cabin [1-N] floor,SAT,75750
+dimacs,Elevator,core,press hall down,UNSAT,3375
+dimacs,Elevator,reachable,[,SAT,66792
+dimacs,Elevator,false-optional,press hall down|[,UNSAT,7250
+dimacs,Elevator,core,press hall LobbyUp,UNSAT,3375
+dimacs,Elevator,false-optional,press hall LobbyUp|[,UNSAT,6125
+dimacs,Elevator,core,press hall RoofDown,UNSAT,3458
+dimacs,Elevator,false-optional,press hall RoofDown|[,UNSAT,1846417
+dimacs,Elevator,core,press hall up,UNSAT,3667
+dimacs,Elevator,false-optional,press hall up|[,UNSAT,5000
+dimacs,Elevator,core,press cabin lobby,UNSAT,3958
+dimacs,Elevator,reachable,press hall down,SAT,71500
+dimacs,Elevator,false-optional,press cabin lobby|press hall down,UNSAT,6167
+dimacs,Elevator,false-optional,press cabin lobby|press hall RoofDown,UNSAT,6458
+dimacs,Elevator,false-optional,press cabin lobby|press hall up,UNSAT,5917
+dimacs,Elevator,false-optional,press cabin lobby|read card,UNSAT,11459
+dimacs,Elevator,false-optional,press cabin lobby|enter PIN,UNSAT,10500
+dimacs,Elevator,false-optional,press cabin lobby|tap mobile key,UNSAT,10833
+dimacs,Elevator,core,press cabin roof,UNSAT,3542
+dimacs,Elevator,reachable,press hall LobbyUp,SAT,62542
+dimacs,Elevator,false-optional,press cabin roof|press hall LobbyUp,UNSAT,5833
+dimacs,Elevator,false-optional,press cabin roof|press hall down,UNSAT,5833
+dimacs,Elevator,false-optional,press cabin roof|press hall up,UNSAT,6125
+dimacs,Elevator,false-optional,press cabin roof|tap mobile key,UNSAT,11458
+dimacs,Elevator,false-optional,press cabin roof|enter PIN,UNSAT,9875
+dimacs,Elevator,false-optional,press cabin roof|read card,UNSAT,11417
+dimacs,Elevator,core,press alarm button,SAT,75792
+dimacs,Elevator,reachable,press cabin executive floor,SAT,71791
+dimacs,Elevator,false-optional,press alarm button|press cabin executive floor,SAT,58875
+dimacs,Elevator,core,press intercom,SAT,90083
+dimacs,Elevator,false-optional,press intercom|press cabin executive floor,SAT,61875
+dimacs,Elevator,core,press cabin [1-N] floor,UNSAT,3500
+dimacs,Elevator,reachable,press hall up,SAT,65000
+dimacs,Elevator,false-optional,press cabin [1-N] floor|press hall up,UNSAT,6375
+dimacs,Elevator,false-optional,press cabin [1-N] floor|press hall LobbyUp,UNSAT,6041
+dimacs,Elevator,false-optional,press cabin [1-N] floor|press hall down,UNSAT,5917
+dimacs,Elevator,false-optional,press cabin [1-N] floor|press hall RoofDown,UNSAT,5584
+dimacs,Elevator,false-optional,press cabin [1-N] floor|read card,UNSAT,11000
+dimacs,Elevator,false-optional,press cabin [1-N] floor|enter PIN,UNSAT,10209
+dimacs,Elevator,false-optional,press cabin [1-N] floor|tap mobile key,UNSAT,9458
+dimacs,Elevator,core,tap mobile key,SAT,62834
+dimacs,Elevator,false-optional,tap mobile key|press hall LobbyUp,SAT,61458
+dimacs,Elevator,core,read card,SAT,75333
+dimacs,Elevator,reachable,press hall RoofDown,SAT,59125
+dimacs,Elevator,false-optional,read card|press hall RoofDown,SAT,51042
+dimacs,Elevator,core,press door open,SAT,65875
+dimacs,Elevator,reachable,press door close,SAT,64042
+dimacs,Elevator,false-optional,press door open|press door close,UNSAT,6667
+dimacs,Elevator,false-optional,press door open|press cabin lobby,SAT,53917
+dimacs,Elevator,core,press door close,SAT,72708
+dimacs,Elevator,reachable,press door open,SAT,64209
+dimacs,Elevator,false-optional,press door close|press door open,UNSAT,6375
+dimacs,Elevator,false-optional,press door close|press cabin executive floor,SAT,69166
+dimacs,Elevator,core,press cabin executive floor,SAT,70500
+dimacs,Elevator,reachable,read card,SAT,68708
+dimacs,Elevator,false-optional,press cabin executive floor|read card,SAT,60125
+dimacs,Elevator,core,enter PIN,SAT,62750
+dimacs,Elevator,false-optional,enter PIN|press hall down,SAT,66792
+dimacs,Elevator,hidden-unreachable,release door open,UNSAT,10541
+dimacs,Elevator,hidden-dead-end,release door open,UNSAT,12291
+dimacs,Elevator,hidden-unreachable,release door close,UNSAT,8958
+dimacs,Elevator,hidden-dead-end,release door close,UNSAT,10750
+dimacs,Elevator,hidden-unreachable,press&hold door close,UNSAT,9250
+dimacs,Elevator,hidden-dead-end,press&hold door close,UNSAT,8000
+dimacs,Elevator,hidden-unreachable,press&hold door open,UNSAT,7250
+dimacs,Elevator,hidden-dead-end,press&hold door open,UNSAT,7708
+dimacs,Elevator,hidden-unreachable,press hall down,UNSAT,3667
+dimacs,Elevator,hidden-dead-end,press hall down,UNSAT,5750
+dimacs,Elevator,hidden-unreachable,press hall LobbyUp,UNSAT,2542
+dimacs,Elevator,hidden-dead-end,press hall LobbyUp,UNSAT,6750
+dimacs,Elevator,hidden-unreachable,press hall RoofDown,UNSAT,2500
+dimacs,Elevator,hidden-dead-end,press hall RoofDown,UNSAT,5375
+dimacs,Elevator,hidden-unreachable,press hall up,UNSAT,2375
+dimacs,Elevator,hidden-dead-end,press hall up,UNSAT,5333
+dimacs,Elevator,hidden-unreachable,press cabin lobby,UNSAT,2500
+dimacs,Elevator,hidden-dead-end,press cabin lobby,UNSAT,4042
+dimacs,Elevator,hidden-unreachable,press cabin roof,UNSAT,2334
+dimacs,Elevator,hidden-dead-end,press cabin roof,UNSAT,4000
+dimacs,Elevator,hidden-unreachable,press alarm button,UNSAT,3875
+dimacs,Elevator,hidden-dead-end,press alarm button,UNSAT,5334
+dimacs,Elevator,hidden-unreachable,press intercom,UNSAT,3917
+dimacs,Elevator,hidden-dead-end,press intercom,UNSAT,5417
+dimacs,Elevator,hidden-unreachable,press cabin [1-N] floor,UNSAT,2750
+dimacs,Elevator,hidden-dead-end,press cabin [1-N] floor,UNSAT,3834
+dimacs,Elevator,hidden-unreachable,tap mobile key,UNSAT,13333
+dimacs,Elevator,hidden-dead-end,tap mobile key,UNSAT,9917
+dimacs,Elevator,hidden-unreachable,read card,UNSAT,7209
+dimacs,Elevator,hidden-dead-end,read card,UNSAT,10959
+dimacs,Elevator,hidden-unreachable,press door open,UNSAT,3708
+dimacs,Elevator,hidden-dead-end,press door open,UNSAT,6625
+dimacs,Elevator,hidden-unreachable,press door close,UNSAT,3250
+dimacs,Elevator,hidden-dead-end,press door close,UNSAT,5375
+dimacs,Elevator,hidden-unreachable,press cabin executive floor,UNSAT,4000
+dimacs,Elevator,hidden-dead-end,press cabin executive floor,UNSAT,3833
+dimacs,Elevator,hidden-unreachable,enter PIN,UNSAT,7458
+dimacs,Elevator,hidden-dead-end,enter PIN,UNSAT,8708
+dimacs,Elevator,no-complete-sequence,[,UNSAT,2542

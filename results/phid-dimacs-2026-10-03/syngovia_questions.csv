@@ -1,0 +1,2251 @@
+phid_source,model,kind,element,answer,nanos
+dimacs,syngovia,dead-event,Single Sign On,SAT,747333
+dimacs,syngovia,dead-event,Client,SAT,529500
+dimacs,syngovia,dead-event,Server Selection,SAT,534041
+dimacs,syngovia,dead-event,enter user name,SAT,322334
+dimacs,syngovia,dead-event,enter password,SAT,311750
+dimacs,syngovia,dead-event,select domain,SAT,307916
+dimacs,syngovia,dead-event,OK,SAT,302792
+dimacs,syngovia,dead-event,select the server from the list,SAT,374417
+dimacs,syngovia,dead-event,Set as home Server,SAT,384583
+dimacs,syngovia,dead-event,Patient,SAT,458917
+dimacs,syngovia,dead-event,connect,SAT,318125
+dimacs,syngovia,dead-event,Configuration Panel,SAT,361542
+dimacs,syngovia,dead-event,enter a server name OR IP address OR host name,SAT,389667
+dimacs,syngovia,dead-event,Close,SAT,324750
+dimacs,syngovia,dead-event,Enter search criteria in the Quick Search field,SAT,461166
+dimacs,syngovia,dead-event,select study from Results list,SAT,525958
+dimacs,syngovia,dead-event,login with other credentials,SAT,311125
+dimacs,syngovia,dead-event,login with OS credentials,SAT,303750
+dimacs,syngovia,dead-event,Online Help,SAT,325250
+dimacs,syngovia,dead-event,Minimize,SAT,305292
+dimacs,syngovia,dead-event,Save Work List,SAT,375708
+dimacs,syngovia,dead-event,Create new Work List,SAT,312000
+dimacs,syngovia,dead-event,"More
+Filters",SAT,321625
+dimacs,syngovia,dead-event,Create a Work List using the current filters,SAT,318709
+dimacs,syngovia,dead-event,Available for all users,SAT,302667
+dimacs,syngovia,dead-event,enter name of work list,SAT,310458
+dimacs,syngovia,dead-event,confirm,SAT,298625
+dimacs,syngovia,dead-event,Search,SAT,317458
+dimacs,syngovia,dead-event,select series from Series list,SAT,538167
+dimacs,syngovia,dead-event,select instance from Instances list,SAT,494792
+dimacs,syngovia,dead-event,Open,SAT,470042
+dimacs,syngovia,dead-event,Open with,SAT,452042
+dimacs,syngovia,dead-event,select workflow,SAT,323458
+dimacs,syngovia,dead-event,Print,SAT,339250
+dimacs,syngovia,dead-event,Import,SAT,305917
+dimacs,syngovia,dead-event,Export,SAT,307417
+dimacs,syngovia,dead-event,Correct,SAT,312666
+dimacs,syngovia,dead-event,Delete,SAT,296625
+dimacs,syngovia,dead-event,Enter search criteria in the search condition fields,SAT,459667
+dimacs,syngovia,dead-event,Add search condition field,SAT,424500
+dimacs,syngovia,dead-event,Remove search condition field,SAT,392000
+dimacs,syngovia,dead-event,Abort search,SAT,319250
+dimacs,syngovia,dead-event,More Work Lists,SAT,489500
+dimacs,syngovia,dead-event,select a work list from work list bar,SAT,476583
+dimacs,syngovia,dead-event,drag&drop from More work list menu,SAT,341417
+dimacs,syngovia,dead-event,drag&drop to More work list menu,SAT,308500
+dimacs,syngovia,dead-event,select a work list from More work list menu,SAT,317125
+dimacs,syngovia,dead-event,Delete the search criteria in the Quick Search field,SAT,407417
+dimacs,syngovia,dead-event,double-click to assign default workflow,SAT,304709
+dimacs,syngovia,dead-event,Asterisk to add to favorite workflows,SAT,325125
+dimacs,syngovia,dead-event,right click on the study,SAT,413000
+dimacs,syngovia,dead-event,Assign Workflow,SAT,307417
+dimacs,syngovia,dead-event,CT Reading,SAT,381125
+dimacs,syngovia,dead-event,MR Reading,SAT,389666
+dimacs,syngovia,dead-event,SPECT Reading,SAT,306834
+dimacs,syngovia,dead-event,PET Reading,SAT,300459
+dimacs,syngovia,dead-event,CR Reading,SAT,301750
+dimacs,syngovia,dead-event,RF&XA Reading,SAT,293042
+dimacs,syngovia,dead-event,Ultrasound Reading,SAT,303792
+dimacs,syngovia,dead-event,MG Reading,SAT,297625
+dimacs,syngovia,dead-event,MM Reading,SAT,319875
+dimacs,syngovia,dead-event,Batch Assign Workflow,SAT,306333
+dimacs,syngovia,dead-event,Switch Workflow,SAT,307583
+dimacs,syngovia,dead-event,Patient Browser,SAT,435500
+dimacs,syngovia,dead-event,Drag data into Patient tab,SAT,330834
+dimacs,syngovia,dead-event,Add into Demo List,SAT,300459
+dimacs,syngovia,dead-event,Information,SAT,342958
+dimacs,syngovia,dead-event,confirm info,SAT,304417
+dimacs,syngovia,dead-event,Layout Gallery,SAT,314833
+dimacs,syngovia,dead-event,select a layout,SAT,338125
+dimacs,syngovia,dead-event,New Layout,SAT,321292
+dimacs,syngovia,dead-event,Save,SAT,312959
+dimacs,syngovia,dead-event,Edit Layout,SAT,314917
+dimacs,syngovia,dead-event,Save As,SAT,311416
+dimacs,syngovia,dead-event,right click on layout,SAT,309542
+dimacs,syngovia,dead-event,Rename Layout,SAT,304042
+dimacs,syngovia,dead-event,Series Panel,SAT,324292
+dimacs,syngovia,dead-event,"Expand&Collapse
+Hierarchy",SAT,321584
+dimacs,syngovia,dead-event,Change View,SAT,301625
+dimacs,syngovia,dead-event,Expand&Collapse Series Panel,SAT,307958
+dimacs,syngovia,dead-event,Add Study,SAT,298334
+dimacs,syngovia,dead-event,Search Study,SAT,311000
+dimacs,syngovia,dead-event,Select Study,SAT,304375
+dimacs,syngovia,dead-event,Load Data,SAT,308208
+dimacs,syngovia,dead-event,Select Series,SAT,315292
+dimacs,syngovia,dead-event,Drag the series into a segment,SAT,300667
+dimacs,syngovia,dead-event,Right-click on Series Panel,SAT,298084
+dimacs,syngovia,dead-event,Insert before,SAT,320625
+dimacs,syngovia,dead-event,Replace,SAT,303541
+dimacs,syngovia,dead-event,Favorite Tools Panel,SAT,330709
+dimacs,syngovia,dead-event,More,SAT,302834
+dimacs,syngovia,dead-event,drag icon to the Favorite Tools Panel,SAT,315000
+dimacs,syngovia,dead-event,right-click on icon,SAT,298750
+dimacs,syngovia,dead-event,Add to Favorites,SAT,304292
+dimacs,syngovia,dead-event,right-click on favorite icon,SAT,306083
+dimacs,syngovia,dead-event,Remove from Favorites,SAT,296959
+dimacs,syngovia,dead-event,select image segment(s),SAT,327792
+dimacs,syngovia,dead-event,top right corner menu,SAT,421541
+dimacs,syngovia,dead-event,Tool Gallery,SAT,318459
+dimacs,syngovia,dead-event,"NextStudy&
+PreviousStudy",SAT,321791
+dimacs,syngovia,dead-event,Synch,SAT,295208
+dimacs,syngovia,dead-event,Align,SAT,303709
+dimacs,syngovia,dead-event,Align Timepoints,SAT,294125
+dimacs,syngovia,dead-event,VOI Freehand,SAT,306292
+dimacs,syngovia,dead-event,VOI Sphere,SAT,299458
+dimacs,syngovia,dead-event,Distance Line,SAT,306875
+dimacs,syngovia,dead-event,ROI Circle,SAT,306292
+dimacs,syngovia,dead-event,Pixel Lens,SAT,302625
+dimacs,syngovia,dead-event,Text,SAT,327375
+dimacs,syngovia,dead-event,Marker,SAT,314041
+dimacs,syngovia,dead-event,Angle,SAT,319042
+dimacs,syngovia,dead-event,Arrow,SAT,317000
+dimacs,syngovia,dead-event,Distance Polyline,SAT,320708
+dimacs,syngovia,dead-event,ROI Freehand,SAT,310834
+dimacs,syngovia,dead-event,ROI Polygonal,SAT,324583
+dimacs,syngovia,dead-event,top left corner menu,SAT,453458
+dimacs,syngovia,dead-event,Movie,SAT,384583
+dimacs,syngovia,dead-event,Zoom&Pan,SAT,300792
+dimacs,syngovia,dead-event,Windowing,SAT,298291
+dimacs,syngovia,dead-event,Fit to Segment,SAT,306542
+dimacs,syngovia,dead-event,3D Reference Point,SAT,383833
+dimacs,syngovia,dead-event,Bone Removal Leg,SAT,300375
+dimacs,syngovia,dead-event,Lock Reference Lines,SAT,294333
+dimacs,syngovia,dead-event,Bone Removal Auto,SAT,294583
+dimacs,syngovia,dead-event,Structure Isolation,SAT,294750
+dimacs,syngovia,dead-event,Scroll,SAT,305333
+dimacs,syngovia,dead-event,Edit Bone Removal,SAT,302083
+dimacs,syngovia,dead-event,Bone Removal Head,SAT,293292
+dimacs,syngovia,dead-event,Bone Opacity,SAT,295458
+dimacs,syngovia,dead-event,Bone Removal Body,SAT,295792
+dimacs,syngovia,dead-event,Fit to Acquisition Size,SAT,302708
+dimacs,syngovia,dead-event,Rotate,SAT,292958
+dimacs,syngovia,dead-event,Correlated Cursors,SAT,301500
+dimacs,syngovia,dead-event,Flip Vertical,SAT,316375
+dimacs,syngovia,dead-event,Flip Horizontal,SAT,295584
+dimacs,syngovia,dead-event,bottom left corner menu,SAT,426417
+dimacs,syngovia,dead-event,Cinematic VRT,SAT,294916
+dimacs,syngovia,dead-event,VRT&MIP,SAT,293459
+dimacs,syngovia,dead-event,MPR&MPR,SAT,310459
+dimacs,syngovia,dead-event,MinIP Thin,SAT,294542
+dimacs,syngovia,dead-event,MIP Thin,SAT,302625
+dimacs,syngovia,dead-event,MPR Thick,SAT,293500
+dimacs,syngovia,dead-event,MPR,SAT,292375
+dimacs,syngovia,dead-event,MIP,SAT,291334
+dimacs,syngovia,dead-event,2D,SAT,291833
+dimacs,syngovia,dead-event,DRR,SAT,292458
+dimacs,syngovia,dead-event,VRT,SAT,293041
+dimacs,syngovia,dead-event,VRT Thin,SAT,294625
+dimacs,syngovia,dead-event,VRT Gallery,SAT,292292
+dimacs,syngovia,dead-event,bottom right corner menu,SAT,395042
+dimacs,syngovia,dead-event,Autoviews,SAT,307000
+dimacs,syngovia,dead-event,Presets,SAT,294917
+dimacs,syngovia,dead-event,Color LUT,SAT,303333
+dimacs,syngovia,dead-event,Reset Windowing,SAT,303208
+dimacs,syngovia,dead-event,Home Position,SAT,295333
+dimacs,syngovia,dead-event,Shutters On&Off,SAT,304583
+dimacs,syngovia,dead-event,Visual Alignment,SAT,301875
+dimacs,syngovia,dead-event,Automatic Registration,SAT,293417
+dimacs,syngovia,dead-event,Table Removal,SAT,315959
+dimacs,syngovia,dead-event,Region Growing,SAT,298167
+dimacs,syngovia,dead-event,Anatomy Visualizer,SAT,306417
+dimacs,syngovia,dead-event,Punch,SAT,303708
+dimacs,syngovia,dead-event,Clip Plane,SAT,302709
+dimacs,syngovia,dead-event,Clip Plane Slab,SAT,291000
+dimacs,syngovia,dead-event,Clip Box,SAT,300500
+dimacs,syngovia,dead-event,Ranges,SAT,294292
+dimacs,syngovia,dead-event,Parallel Ranges,SAT,293791
+dimacs,syngovia,dead-event,Radial Sliced Ranges,SAT,292209
+dimacs,syngovia,dead-event,Radial Ranges,SAT,291625
+dimacs,syngovia,dead-event,Curved Ranges,SAT,293500
+dimacs,syngovia,dead-event,Spine Ranges,SAT,292541
+dimacs,syngovia,dead-event,Vascular Ranges,SAT,292208
+dimacs,syngovia,dead-event,Edit Result,SAT,302459
+dimacs,syngovia,dead-event,Save as Series,SAT,302333
+dimacs,syngovia,dead-event,Custom text,SAT,304292
+dimacs,syngovia,dead-event,Full text,SAT,295000
+dimacs,syngovia,dead-event,Hide Lines,SAT,300416
+dimacs,syngovia,dead-event,Time curve,SAT,291541
+dimacs,syngovia,dead-event,Time ROI,SAT,302250
+dimacs,syngovia,dead-event,Define Vessel,SAT,295417
+dimacs,syngovia,dead-event,Show Vessel,SAT,313792
+dimacs,syngovia,dead-event,Heart Isolation,SAT,294375
+dimacs,syngovia,dead-event,Coronary Tree,SAT,301750
+dimacs,syngovia,dead-event,Assisted Perpendicular,SAT,301250
+dimacs,syngovia,dead-event,Division,SAT,296333
+dimacs,syngovia,dead-event,Subtraction,SAT,301542
+dimacs,syngovia,dead-event,Addition,SAT,294000
+dimacs,syngovia,dead-event,Multiplication,SAT,294666
+dimacs,syngovia,dead-event,2D Distortion Correction,SAT,310500
+dimacs,syngovia,dead-event,Arithmetic Mean,SAT,291792
+dimacs,syngovia,dead-event,Motion Correction,SAT,300958
+dimacs,syngovia,dead-event,ADC&b-value,SAT,292958
+dimacs,syngovia,dead-event,Lung CAD,SAT,297000
+dimacs,syngovia,dead-event,Image Filter& Smooth,SAT,302708
+dimacs,syngovia,dead-event,New Compose,SAT,294459
+dimacs,syngovia,dead-event,CT Lung Change,SAT,310291
+dimacs,syngovia,dead-event,New Combine,SAT,320542
+dimacs,syngovia,dead-event,Print Image,SAT,302167
+dimacs,syngovia,dead-event,Print Layout,SAT,300667
+dimacs,syngovia,dead-event,Print Stack,SAT,291875
+dimacs,syngovia,dead-event,Hide Graphics,SAT,294833
+dimacs,syngovia,dead-event,select an icon from Favorite Tools,SAT,297083
+dimacs,syngovia,dead-event,select a tool from Tool Gallery,SAT,299083
+dimacs,syngovia,dead-event,LayoutGallery icon,SAT,415833
+dimacs,syngovia,dead-event,Findings Panel,SAT,440292
+dimacs,syngovia,dead-event,create a non-measurement finding,SAT,311083
+dimacs,syngovia,dead-event,select finding type,SAT,306041
+dimacs,syngovia,dead-event,draw the measurements,SAT,309667
+dimacs,syngovia,dead-event,create measurements,SAT,300125
+dimacs,syngovia,dead-event,create a finding,SAT,306959
+dimacs,syngovia,dead-event,assign finding type,SAT,297292
+dimacs,syngovia,dead-event,specify the findings attributes,SAT,312875
+dimacs,syngovia,dead-event,"export
+findings",SAT,312625
+dimacs,syngovia,dead-event,Findings Navigator,SAT,349583
+dimacs,syngovia,dead-event,review findings,SAT,306875
+dimacs,syngovia,dead-event,modify findings,SAT,300250
+dimacs,syngovia,dead-event,include findings in the report,SAT,328667
+dimacs,syngovia,dead-event,Save and Pause,SAT,328958
+dimacs,syngovia,dead-event,close,SAT,321500
+dimacs,syngovia,dead-event,Discard Changes,SAT,301375
+dimacs,syngovia,dead-event,Save and Send,SAT,317166
+dimacs,syngovia,dead-event,MI Reading,SAT,328667
+dimacs,syngovia,dead-edge,[->Single Sign On,SAT,335792
+dimacs,syngovia,dead-edge,Client->enter user name,SAT,318083
+dimacs,syngovia,dead-edge,enter user name->enter password,SAT,306958
+dimacs,syngovia,dead-edge,select domain->OK,SAT,303125
+dimacs,syngovia,dead-edge,enter password->select domain,SAT,302042
+dimacs,syngovia,dead-edge,Server Selection->enter a server name OR IP address OR host name,SAT,305583
+dimacs,syngovia,dead-edge,Server Selection->select the server from the list,SAT,302625
+dimacs,syngovia,dead-edge,[->Server Selection,SAT,299500
+dimacs,syngovia,dead-edge,enter a server name OR IP address OR host name->Set as home Server,SAT,305709
+dimacs,syngovia,dead-edge,select the server from the list->Set as home Server,SAT,298459
+dimacs,syngovia,dead-edge,select the server from the list->login with OS credentials,SAT,299792
+dimacs,syngovia,dead-edge,select the server from the list->login with other credentials,SAT,297292
+dimacs,syngovia,dead-edge,enter a server name OR IP address OR host name->login with OS credentials,SAT,302167
+dimacs,syngovia,dead-edge,enter a server name OR IP address OR host name->login with other credentials,SAT,296500
+dimacs,syngovia,dead-edge,Set as home Server->login with OS credentials,SAT,298833
+dimacs,syngovia,dead-edge,Set as home Server->login with other credentials,SAT,295042
+dimacs,syngovia,dead-edge,login with OS credentials->connect,SAT,295958
+dimacs,syngovia,dead-edge,login with other credentials->connect,SAT,298458
+dimacs,syngovia,dead-edge,connect->Client,SAT,299291
+dimacs,syngovia,dead-edge,[->Client,SAT,295375
+dimacs,syngovia,dead-edge,connect->Single Sign On,SAT,326833
+dimacs,syngovia,dead-edge,Save Work List->Create a Work List using the current filters,SAT,343750
+dimacs,syngovia,dead-edge,Create new Work List->Create a Work List using the current filters,SAT,316833
+dimacs,syngovia,dead-edge,Create a Work List using the current filters->Available for all users,SAT,306875
+dimacs,syngovia,dead-edge,Available for all users->enter name of work list,SAT,309458
+dimacs,syngovia,dead-edge,enter name of work list->confirm,SAT,301625
+dimacs,syngovia,dead-edge,Create a Work List using the current filters->enter name of work list,SAT,299916
+dimacs,syngovia,dead-edge,Search->select study from Results list,SAT,327750
+dimacs,syngovia,dead-edge,Open with->select workflow,SAT,300541
+dimacs,syngovia,dead-edge,select study from Results list->Open,SAT,304417
+dimacs,syngovia,dead-edge,select series from Series list->Open,SAT,299667
+dimacs,syngovia,dead-edge,select instance from Instances list->Open,SAT,305583
+dimacs,syngovia,dead-edge,select study from Results list->Open with,SAT,297167
+dimacs,syngovia,dead-edge,select series from Series list->select instance from Instances list,SAT,298916
+dimacs,syngovia,dead-edge,select study from Results list->select series from Series list,SAT,316375
+dimacs,syngovia,dead-edge,"Enter search criteria in the Quick Search field->More
+Filters",SAT,309291
+dimacs,syngovia,dead-edge,"More
+Filters->Enter search criteria in the search condition fields",SAT,380625
+dimacs,syngovia,dead-edge,Enter search criteria in the search condition fields->Enter search criteria in the search condition fields,SAT,381542
+dimacs,syngovia,dead-edge,Enter search criteria in the search condition fields->Add search condition field,SAT,376959
+dimacs,syngovia,dead-edge,"More
+Filters->Add search condition field",SAT,311291
+dimacs,syngovia,dead-edge,Add search condition field->Remove search condition field,SAT,368167
+dimacs,syngovia,dead-edge,"More
+Filters->Remove search condition field",SAT,300792
+dimacs,syngovia,dead-edge,Add search condition field->Enter search criteria in the search condition fields,SAT,313125
+dimacs,syngovia,dead-edge,Remove search condition field->Enter search criteria in the search condition fields,SAT,296584
+dimacs,syngovia,dead-edge,Remove search condition field->Add search condition field,SAT,304666
+dimacs,syngovia,dead-edge,Enter search criteria in the search condition fields->Remove search condition field,SAT,309541
+dimacs,syngovia,dead-edge,Enter search criteria in the search condition fields->Search,SAT,312000
+dimacs,syngovia,dead-edge,Enter search criteria in the Quick Search field->Search,SAT,295083
+dimacs,syngovia,dead-edge,Search->Abort search,SAT,321250
+dimacs,syngovia,dead-edge,select a work list from work list bar->drag&drop to More work list menu,SAT,311875
+dimacs,syngovia,dead-edge,More Work Lists->select a work list from More work list menu,SAT,327792
+dimacs,syngovia,dead-edge,select a work list from More work list menu->drag&drop from More work list menu,SAT,327292
+dimacs,syngovia,dead-edge,"Delete the search criteria in the Quick Search field->More
+Filters",SAT,318459
+dimacs,syngovia,dead-edge,"More
+Filters->Save Work List",SAT,319667
+dimacs,syngovia,dead-edge,"More
+Filters->Create new Work List",SAT,301125
+dimacs,syngovia,dead-edge,Delete the search criteria in the Quick Search field->Enter search criteria in the Quick Search field,SAT,340875
+dimacs,syngovia,dead-edge,select study from Results list->select study from Results list,SAT,302583
+dimacs,syngovia,dead-edge,select workflow->Asterisk to add to favorite workflows,SAT,326125
+dimacs,syngovia,dead-edge,select study from Results list->right click on the study,SAT,316667
+dimacs,syngovia,dead-edge,right click on the study->Assign Workflow,SAT,298708
+dimacs,syngovia,dead-edge,Assign Workflow->select workflow,SAT,296042
+dimacs,syngovia,dead-edge,select workflow->MM Reading,SAT,310334
+dimacs,syngovia,dead-edge,select workflow->CT Reading,SAT,311916
+dimacs,syngovia,dead-edge,select workflow->MR Reading,SAT,307042
+dimacs,syngovia,dead-edge,select workflow->SPECT Reading,SAT,304875
+dimacs,syngovia,dead-edge,select workflow->PET Reading,SAT,295083
+dimacs,syngovia,dead-edge,select workflow->CR Reading,SAT,311375
+dimacs,syngovia,dead-edge,select workflow->RF&XA Reading,SAT,302791
+dimacs,syngovia,dead-edge,select workflow->Ultrasound Reading,SAT,302375
+dimacs,syngovia,dead-edge,select workflow->MG Reading,SAT,292417
+dimacs,syngovia,dead-edge,right click on the study->Batch Assign Workflow,SAT,308291
+dimacs,syngovia,dead-edge,Batch Assign Workflow->select workflow,SAT,307125
+dimacs,syngovia,dead-edge,Open->Switch Workflow,SAT,297167
+dimacs,syngovia,dead-edge,Switch Workflow->select workflow,SAT,304166
+dimacs,syngovia,dead-edge,select series from Series list->Open with,SAT,292834
+dimacs,syngovia,dead-edge,select instance from Instances list->Open with,SAT,301417
+dimacs,syngovia,dead-edge,select series from Series list->select series from Series list,SAT,307000
+dimacs,syngovia,dead-edge,select instance from Instances list->select instance from Instances list,SAT,297000
+dimacs,syngovia,dead-edge,OK->select a work list from work list bar,SAT,308166
+dimacs,syngovia,dead-edge,OK->More Work Lists,SAT,298125
+dimacs,syngovia,dead-edge,OK->Enter search criteria in the Quick Search field,SAT,317500
+dimacs,syngovia,dead-edge,OK->Delete the search criteria in the Quick Search field,SAT,340250
+dimacs,syngovia,dead-edge,Single Sign On->Delete the search criteria in the Quick Search field,SAT,323333
+dimacs,syngovia,dead-edge,Single Sign On->Enter search criteria in the Quick Search field,SAT,312709
+dimacs,syngovia,dead-edge,Single Sign On->select a work list from work list bar,SAT,319125
+dimacs,syngovia,dead-edge,Single Sign On->More Work Lists,SAT,311542
+dimacs,syngovia,dead-edge,select a work list from work list bar->Open,SAT,299958
+dimacs,syngovia,dead-edge,select a work list from work list bar->Open with,SAT,297791
+dimacs,syngovia,dead-edge,select a work list from More work list menu->Open,SAT,297750
+dimacs,syngovia,dead-edge,select a work list from More work list menu->Open with,SAT,298584
+dimacs,syngovia,dead-edge,"Single Sign On->More
+Filters",SAT,309333
+dimacs,syngovia,dead-edge,"OK->More
+Filters",SAT,297958
+dimacs,syngovia,dead-edge,select study from Results list->double-click to assign default workflow,SAT,307625
+dimacs,syngovia,dead-edge,select series from Series list->double-click to assign default workflow,SAT,296834
+dimacs,syngovia,dead-edge,select instance from Instances list->double-click to assign default workflow,SAT,293209
+dimacs,syngovia,dead-edge,double-click to assign default workflow->Open,SAT,293541
+dimacs,syngovia,dead-edge,select study from Results list->Drag data into Patient tab,SAT,323959
+dimacs,syngovia,dead-edge,select series from Series list->Drag data into Patient tab,SAT,312417
+dimacs,syngovia,dead-edge,select instance from Instances list->Drag data into Patient tab,SAT,299541
+dimacs,syngovia,dead-edge,select study from Results list->Add into Demo List,SAT,310958
+dimacs,syngovia,dead-edge,Information->confirm info,SAT,318333
+dimacs,syngovia,dead-edge,Layout Gallery->select a layout,SAT,311792
+dimacs,syngovia,dead-edge,LayoutGallery icon->New Layout,SAT,329083
+dimacs,syngovia,dead-edge,select a layout->Edit Layout,SAT,317667
+dimacs,syngovia,dead-edge,Edit Layout->Save,SAT,317292
+dimacs,syngovia,dead-edge,New Layout->Save,SAT,300792
+dimacs,syngovia,dead-edge,Edit Layout->Save As,SAT,313583
+dimacs,syngovia,dead-edge,New Layout->Save As,SAT,296875
+dimacs,syngovia,dead-edge,select a layout->right click on layout,SAT,320417
+dimacs,syngovia,dead-edge,right click on layout->Rename Layout,SAT,310583
+dimacs,syngovia,dead-edge,"Series Panel->Expand&Collapse
+Hierarchy",SAT,310084
+dimacs,syngovia,dead-edge,Series Panel->Change View,SAT,321417
+dimacs,syngovia,dead-edge,Series Panel->Expand&Collapse Series Panel,SAT,306875
+dimacs,syngovia,dead-edge,Series Panel->Add Study,SAT,306625
+dimacs,syngovia,dead-edge,Add Study->Search Study,SAT,298459
+dimacs,syngovia,dead-edge,Search Study->Select Study,SAT,295542
+dimacs,syngovia,dead-edge,Select Study->Load Data,SAT,297209
+dimacs,syngovia,dead-edge,Series Panel->Select Series,SAT,327333
+dimacs,syngovia,dead-edge,Select Series->Drag the series into a segment,SAT,307458
+dimacs,syngovia,dead-edge,Drag the series into a segment->Right-click on Series Panel,SAT,298125
+dimacs,syngovia,dead-edge,Right-click on Series Panel->Insert before,SAT,311292
+dimacs,syngovia,dead-edge,Right-click on Series Panel->Replace,SAT,316083
+dimacs,syngovia,dead-edge,Favorite Tools Panel->More,SAT,323750
+dimacs,syngovia,dead-edge,right-click on icon->Add to Favorites,SAT,316834
+dimacs,syngovia,dead-edge,right-click on favorite icon->Remove from Favorites,SAT,313250
+dimacs,syngovia,dead-edge,Patient->Favorite Tools Panel,SAT,322917
+dimacs,syngovia,dead-edge,MM Reading->Patient,SAT,301791
+dimacs,syngovia,dead-edge,CT Reading->Patient,SAT,329958
+dimacs,syngovia,dead-edge,MR Reading->Patient,SAT,315584
+dimacs,syngovia,dead-edge,SPECT Reading->Patient,SAT,302667
+dimacs,syngovia,dead-edge,PET Reading->Patient,SAT,294292
+dimacs,syngovia,dead-edge,CR Reading->Patient,SAT,295709
+dimacs,syngovia,dead-edge,RF&XA Reading->Patient,SAT,301541
+dimacs,syngovia,dead-edge,Ultrasound Reading->Patient,SAT,300166
+dimacs,syngovia,dead-edge,MG Reading->Patient,SAT,299042
+dimacs,syngovia,dead-edge,Patient->select image segment(s),SAT,309666
+dimacs,syngovia,dead-edge,Patient->Information,SAT,316958
+dimacs,syngovia,dead-edge,Single Sign On->Patient Browser,SAT,327292
+dimacs,syngovia,dead-edge,OK->Patient Browser,SAT,310542
+dimacs,syngovia,dead-edge,Patient Browser->Delete the search criteria in the Quick Search field,SAT,313041
+dimacs,syngovia,dead-edge,"Patient Browser->More
+Filters",SAT,308417
+dimacs,syngovia,dead-edge,Patient Browser->Enter search criteria in the Quick Search field,SAT,298459
+dimacs,syngovia,dead-edge,Patient Browser->More Work Lists,SAT,304625
+dimacs,syngovia,dead-edge,Patient Browser->select a work list from work list bar,SAT,299292
+dimacs,syngovia,dead-edge,select study from Results list->Delete,SAT,320250
+dimacs,syngovia,dead-edge,select series from Series list->Delete,SAT,300541
+dimacs,syngovia,dead-edge,select instance from Instances list->Delete,SAT,324125
+dimacs,syngovia,dead-edge,Patient->Patient Browser,SAT,327583
+dimacs,syngovia,dead-edge,Patient->Minimize,SAT,326250
+dimacs,syngovia,dead-edge,Patient->Close,SAT,308958
+dimacs,syngovia,dead-edge,Patient Browser->Minimize,SAT,308542
+dimacs,syngovia,dead-edge,Patient Browser->Close,SAT,310709
+dimacs,syngovia,dead-edge,Patient->Layout Gallery,SAT,303291
+dimacs,syngovia,dead-edge,Patient->Online Help,SAT,306417
+dimacs,syngovia,dead-edge,Patient->Configuration Panel,SAT,313583
+dimacs,syngovia,dead-edge,Patient Browser->Online Help,SAT,301459
+dimacs,syngovia,dead-edge,Patient Browser->Configuration Panel,SAT,305917
+dimacs,syngovia,dead-edge,Open->Patient,SAT,330041
+dimacs,syngovia,dead-edge,Patient->Series Panel,SAT,311209
+dimacs,syngovia,dead-edge,More->Tool Gallery,SAT,313917
+dimacs,syngovia,dead-edge,"Tool Gallery->NextStudy&
+PreviousStudy",SAT,308291
+dimacs,syngovia,dead-edge,Favorite Tools Panel->Synch,SAT,300583
+dimacs,syngovia,dead-edge,Favorite Tools Panel->Align,SAT,295291
+dimacs,syngovia,dead-edge,Favorite Tools Panel->Align Timepoints,SAT,294792
+dimacs,syngovia,dead-edge,top right corner menu->ROI Polygonal,SAT,309792
+dimacs,syngovia,dead-edge,top right corner menu->ROI Freehand,SAT,309458
+dimacs,syngovia,dead-edge,top right corner menu->VOI Sphere,SAT,305750
+dimacs,syngovia,dead-edge,top right corner menu->VOI Freehand,SAT,302958
+dimacs,syngovia,dead-edge,top right corner menu->ROI Circle,SAT,298250
+dimacs,syngovia,dead-edge,top right corner menu->Pixel Lens,SAT,304209
+dimacs,syngovia,dead-edge,top right corner menu->Angle,SAT,304541
+dimacs,syngovia,dead-edge,top right corner menu->Distance Polyline,SAT,297750
+dimacs,syngovia,dead-edge,top right corner menu->Marker,SAT,302875
+dimacs,syngovia,dead-edge,top right corner menu->Arrow,SAT,298291
+dimacs,syngovia,dead-edge,top right corner menu->Text,SAT,302333
+dimacs,syngovia,dead-edge,top right corner menu->Distance Line,SAT,294958
+dimacs,syngovia,dead-edge,top left corner menu->Correlated Cursors,SAT,298625
+dimacs,syngovia,dead-edge,top left corner menu->Movie,SAT,333250
+dimacs,syngovia,dead-edge,top left corner menu->Windowing,SAT,306916
+dimacs,syngovia,dead-edge,top left corner menu->Flip Vertical,SAT,302000
+dimacs,syngovia,dead-edge,top left corner menu->Rotate,SAT,302333
+dimacs,syngovia,dead-edge,top left corner menu->Fit to Acquisition Size,SAT,309584
+dimacs,syngovia,dead-edge,top left corner menu->Fit to Segment,SAT,297750
+dimacs,syngovia,dead-edge,top left corner menu->Zoom&Pan,SAT,300000
+dimacs,syngovia,dead-edge,top left corner menu->3D Reference Point,SAT,298291
+dimacs,syngovia,dead-edge,top left corner menu->Scroll,SAT,294625
+dimacs,syngovia,dead-edge,top left corner menu->Lock Reference Lines,SAT,305125
+dimacs,syngovia,dead-edge,top left corner menu->Bone Removal Auto,SAT,301084
+dimacs,syngovia,dead-edge,top left corner menu->Bone Removal Head,SAT,301667
+dimacs,syngovia,dead-edge,top left corner menu->Bone Removal Body,SAT,292833
+dimacs,syngovia,dead-edge,top left corner menu->Edit Bone Removal,SAT,293208
+dimacs,syngovia,dead-edge,top left corner menu->Bone Opacity,SAT,304625
+dimacs,syngovia,dead-edge,top left corner menu->Structure Isolation,SAT,315042
+dimacs,syngovia,dead-edge,top left corner menu->Bone Removal Leg,SAT,300583
+dimacs,syngovia,dead-edge,top left corner menu->Flip Horizontal,SAT,293375
+dimacs,syngovia,dead-edge,bottom left corner menu->VRT Thin,SAT,300000
+dimacs,syngovia,dead-edge,bottom left corner menu->VRT,SAT,302959
+dimacs,syngovia,dead-edge,bottom left corner menu->VRT&MIP,SAT,301584
+dimacs,syngovia,dead-edge,bottom left corner menu->Cinematic VRT,SAT,292791
+dimacs,syngovia,dead-edge,bottom left corner menu->MinIP Thin,SAT,292500
+dimacs,syngovia,dead-edge,bottom left corner menu->MIP Thin,SAT,303292
+dimacs,syngovia,dead-edge,bottom left corner menu->MIP,SAT,294250
+dimacs,syngovia,dead-edge,bottom left corner menu->DRR,SAT,300083
+dimacs,syngovia,dead-edge,bottom left corner menu->MPR,SAT,301375
+dimacs,syngovia,dead-edge,bottom left corner menu->2D,SAT,310375
+dimacs,syngovia,dead-edge,bottom left corner menu->MPR Thick,SAT,305042
+dimacs,syngovia,dead-edge,bottom left corner menu->MPR&MPR,SAT,309125
+dimacs,syngovia,dead-edge,bottom left corner menu->VRT Gallery,SAT,305125
+dimacs,syngovia,dead-edge,bottom right corner menu->Color LUT,SAT,315708
+dimacs,syngovia,dead-edge,bottom right corner menu->Reset Windowing,SAT,295625
+dimacs,syngovia,dead-edge,bottom right corner menu->Presets,SAT,295250
+dimacs,syngovia,dead-edge,bottom right corner menu->Autoviews,SAT,301792
+dimacs,syngovia,dead-edge,top left corner menu->Save as Series,SAT,303375
+dimacs,syngovia,dead-edge,top left corner menu->Edit Result,SAT,293042
+dimacs,syngovia,dead-edge,top left corner menu->Vascular Ranges,SAT,292875
+dimacs,syngovia,dead-edge,top left corner menu->Spine Ranges,SAT,301417
+dimacs,syngovia,dead-edge,top left corner menu->Curved Ranges,SAT,300958
+dimacs,syngovia,dead-edge,top left corner menu->Radial Ranges,SAT,299875
+dimacs,syngovia,dead-edge,top left corner menu->Radial Sliced Ranges,SAT,299500
+dimacs,syngovia,dead-edge,top left corner menu->Parallel Ranges,SAT,292917
+dimacs,syngovia,dead-edge,top left corner menu->Ranges,SAT,309541
+dimacs,syngovia,dead-edge,top left corner menu->Clip Box,SAT,292000
+dimacs,syngovia,dead-edge,top left corner menu->Clip Plane Slab,SAT,292042
+dimacs,syngovia,dead-edge,top left corner menu->Clip Plane,SAT,299875
+dimacs,syngovia,dead-edge,top left corner menu->Punch,SAT,292167
+dimacs,syngovia,dead-edge,top left corner menu->Anatomy Visualizer,SAT,301834
+dimacs,syngovia,dead-edge,top left corner menu->Region Growing,SAT,305667
+dimacs,syngovia,dead-edge,top left corner menu->Table Removal,SAT,303375
+dimacs,syngovia,dead-edge,top left corner menu->Visual Alignment,SAT,305834
+dimacs,syngovia,dead-edge,top left corner menu->Shutters On&Off,SAT,294584
+dimacs,syngovia,dead-edge,top left corner menu->Home Position,SAT,299833
+dimacs,syngovia,dead-edge,top left corner menu->Automatic Registration,SAT,305250
+dimacs,syngovia,dead-edge,select image segment(s)->Favorite Tools Panel,SAT,315250
+dimacs,syngovia,dead-edge,Tool Gallery->Time curve,SAT,307666
+dimacs,syngovia,dead-edge,Favorite Tools Panel->Full text,SAT,298583
+dimacs,syngovia,dead-edge,Favorite Tools Panel->Custom text,SAT,297083
+dimacs,syngovia,dead-edge,Favorite Tools Panel->Hide Lines,SAT,303625
+dimacs,syngovia,dead-edge,Tool Gallery->Time ROI,SAT,306542
+dimacs,syngovia,dead-edge,Tool Gallery->Define Vessel,SAT,304292
+dimacs,syngovia,dead-edge,Tool Gallery->New Combine,SAT,295625
+dimacs,syngovia,dead-edge,Tool Gallery->Show Vessel,SAT,293333
+dimacs,syngovia,dead-edge,Tool Gallery->Coronary Tree,SAT,295416
+dimacs,syngovia,dead-edge,Tool Gallery->Heart Isolation,SAT,292459
+dimacs,syngovia,dead-edge,Tool Gallery->Subtraction,SAT,293375
+dimacs,syngovia,dead-edge,Tool Gallery->Addition,SAT,291833
+dimacs,syngovia,dead-edge,Tool Gallery->Multiplication,SAT,291500
+dimacs,syngovia,dead-edge,Tool Gallery->Division,SAT,291291
+dimacs,syngovia,dead-edge,Tool Gallery->Arithmetic Mean,SAT,292000
+dimacs,syngovia,dead-edge,Tool Gallery->Motion Correction,SAT,294250
+dimacs,syngovia,dead-edge,Tool Gallery->ADC&b-value,SAT,292292
+dimacs,syngovia,dead-edge,Tool Gallery->2D Distortion Correction,SAT,290166
+dimacs,syngovia,dead-edge,Tool Gallery->Image Filter& Smooth,SAT,292959
+dimacs,syngovia,dead-edge,Tool Gallery->New Compose,SAT,293625
+dimacs,syngovia,dead-edge,Tool Gallery->CT Lung Change,SAT,290708
+dimacs,syngovia,dead-edge,Tool Gallery->Lung CAD,SAT,290375
+dimacs,syngovia,dead-edge,select study from Results list->Print,SAT,317917
+dimacs,syngovia,dead-edge,select series from Series list->Print,SAT,305625
+dimacs,syngovia,dead-edge,select instance from Instances list->Print,SAT,297542
+dimacs,syngovia,dead-edge,select series from Series list->Correct,SAT,299542
+dimacs,syngovia,dead-edge,select instance from Instances list->Correct,SAT,311875
+dimacs,syngovia,dead-edge,select instance from Instances list->Export,SAT,334917
+dimacs,syngovia,dead-edge,select instance from Instances list->Import,SAT,313375
+dimacs,syngovia,dead-edge,select series from Series list->Export,SAT,297292
+dimacs,syngovia,dead-edge,select series from Series list->Import,SAT,296750
+dimacs,syngovia,dead-edge,select study from Results list->Correct,SAT,295875
+dimacs,syngovia,dead-edge,select study from Results list->Export,SAT,294500
+dimacs,syngovia,dead-edge,select study from Results list->Import,SAT,314000
+dimacs,syngovia,dead-edge,Favorite Tools Panel->Print Image,SAT,321750
+dimacs,syngovia,dead-edge,Favorite Tools Panel->Hide Graphics,SAT,301125
+dimacs,syngovia,dead-edge,Favorite Tools Panel->Print Layout,SAT,295458
+dimacs,syngovia,dead-edge,Favorite Tools Panel->Print Stack,SAT,292166
+dimacs,syngovia,dead-edge,select image segment(s)->top left corner menu,SAT,307916
+dimacs,syngovia,dead-edge,select image segment(s)->top right corner menu,SAT,299417
+dimacs,syngovia,dead-edge,select image segment(s)->bottom left corner menu,SAT,307417
+dimacs,syngovia,dead-edge,select image segment(s)->bottom right corner menu,SAT,305875
+dimacs,syngovia,dead-edge,Tool Gallery->Assisted Perpendicular,SAT,329208
+dimacs,syngovia,dead-edge,Favorite Tools Panel->select an icon from Favorite Tools,SAT,298791
+dimacs,syngovia,dead-edge,select an icon from Favorite Tools->right-click on favorite icon,SAT,325250
+dimacs,syngovia,dead-edge,Tool Gallery->select a tool from Tool Gallery,SAT,317375
+dimacs,syngovia,dead-edge,select a tool from Tool Gallery->right-click on icon,SAT,320958
+dimacs,syngovia,dead-edge,select a tool from Tool Gallery->drag icon to the Favorite Tools Panel,SAT,309667
+dimacs,syngovia,dead-edge,Patient->LayoutGallery icon,SAT,323000
+dimacs,syngovia,dead-edge,LayoutGallery icon->select a layout,SAT,315416
+dimacs,syngovia,dead-edge,Patient->Findings Panel,SAT,319416
+dimacs,syngovia,dead-edge,Findings Panel->create a non-measurement finding,SAT,325083
+dimacs,syngovia,dead-edge,create a non-measurement finding->select finding type,SAT,300292
+dimacs,syngovia,dead-edge,select finding type->draw the measurements,SAT,297334
+dimacs,syngovia,dead-edge,create measurements->create a finding,SAT,299750
+dimacs,syngovia,dead-edge,create a finding->assign finding type,SAT,295875
+dimacs,syngovia,dead-edge,Findings Panel->create measurements,SAT,294750
+dimacs,syngovia,dead-edge,draw the measurements->specify the findings attributes,SAT,295417
+dimacs,syngovia,dead-edge,assign finding type->specify the findings attributes,SAT,294750
+dimacs,syngovia,dead-edge,"specify the findings attributes->export
+findings",SAT,316625
+dimacs,syngovia,dead-edge,Findings Navigator->review findings,SAT,325875
+dimacs,syngovia,dead-edge,Findings Navigator->modify findings,SAT,298916
+dimacs,syngovia,dead-edge,review findings->include findings in the report,SAT,311459
+dimacs,syngovia,dead-edge,modify findings->include findings in the report,SAT,297417
+dimacs,syngovia,dead-edge,Patient->Findings Navigator,SAT,314833
+dimacs,syngovia,dead-edge,close->Discard Changes,SAT,319084
+dimacs,syngovia,dead-edge,Add to Favorites->],SAT,312542
+dimacs,syngovia,dead-edge,drag icon to the Favorite Tools Panel->],SAT,296583
+dimacs,syngovia,dead-edge,Save as Series->close,SAT,315500
+dimacs,syngovia,dead-edge,Edit Result->close,SAT,298375
+dimacs,syngovia,dead-edge,Vascular Ranges->close,SAT,296917
+dimacs,syngovia,dead-edge,Spine Ranges->close,SAT,296125
+dimacs,syngovia,dead-edge,Curved Ranges->close,SAT,296833
+dimacs,syngovia,dead-edge,Radial Ranges->close,SAT,295958
+dimacs,syngovia,dead-edge,Radial Sliced Ranges->close,SAT,294500
+dimacs,syngovia,dead-edge,Parallel Ranges->close,SAT,293083
+dimacs,syngovia,dead-edge,Ranges->close,SAT,295708
+dimacs,syngovia,dead-edge,Clip Box->close,SAT,294083
+dimacs,syngovia,dead-edge,Clip Plane Slab->close,SAT,295250
+dimacs,syngovia,dead-edge,Clip Plane->close,SAT,308583
+dimacs,syngovia,dead-edge,Punch->close,SAT,294708
+dimacs,syngovia,dead-edge,Anatomy Visualizer->close,SAT,295500
+dimacs,syngovia,dead-edge,Region Growing->close,SAT,295500
+dimacs,syngovia,dead-edge,Table Removal->close,SAT,313875
+dimacs,syngovia,dead-edge,Bone Opacity->close,SAT,304083
+dimacs,syngovia,dead-edge,Edit Bone Removal->close,SAT,311125
+dimacs,syngovia,dead-edge,Structure Isolation->close,SAT,302667
+dimacs,syngovia,dead-edge,Bone Removal Leg->close,SAT,304459
+dimacs,syngovia,dead-edge,Bone Removal Body->close,SAT,305250
+dimacs,syngovia,dead-edge,Bone Removal Head->close,SAT,293709
+dimacs,syngovia,dead-edge,Bone Removal Auto->close,SAT,303125
+dimacs,syngovia,dead-edge,Lock Reference Lines->close,SAT,302542
+dimacs,syngovia,dead-edge,3D Reference Point->close,SAT,312292
+dimacs,syngovia,dead-edge,Automatic Registration->close,SAT,312125
+dimacs,syngovia,dead-edge,Visual Alignment->close,SAT,301042
+dimacs,syngovia,dead-edge,Shutters On&Off->close,SAT,302167
+dimacs,syngovia,dead-edge,Home Position->close,SAT,294667
+dimacs,syngovia,dead-edge,Fit to Acquisition Size->close,SAT,317792
+dimacs,syngovia,dead-edge,Fit to Segment->close,SAT,312334
+dimacs,syngovia,dead-edge,Zoom&Pan->close,SAT,302250
+dimacs,syngovia,dead-edge,Flip Vertical->close,SAT,295667
+dimacs,syngovia,dead-edge,Flip Horizontal->close,SAT,294292
+dimacs,syngovia,dead-edge,Rotate->close,SAT,298791
+dimacs,syngovia,dead-edge,Correlated Cursors->close,SAT,301416
+dimacs,syngovia,dead-edge,Windowing->close,SAT,312334
+dimacs,syngovia,dead-edge,Movie->close,SAT,295584
+dimacs,syngovia,dead-edge,Scroll->close,SAT,312042
+dimacs,syngovia,dead-edge,Save as Series->Save and Send,SAT,309916
+dimacs,syngovia,dead-edge,Save as Series->Save and Pause,SAT,322084
+dimacs,syngovia,dead-edge,Edit Result->Save and Send,SAT,310333
+dimacs,syngovia,dead-edge,Edit Result->Save and Pause,SAT,313167
+dimacs,syngovia,dead-edge,Vascular Ranges->Save and Send,SAT,311042
+dimacs,syngovia,dead-edge,Vascular Ranges->Save and Pause,SAT,309042
+dimacs,syngovia,dead-edge,Spine Ranges->Save and Send,SAT,308083
+dimacs,syngovia,dead-edge,Spine Ranges->Save and Pause,SAT,318417
+dimacs,syngovia,dead-edge,Curved Ranges->Save and Send,SAT,316083
+dimacs,syngovia,dead-edge,Curved Ranges->Save and Pause,SAT,321708
+dimacs,syngovia,dead-edge,Radial Ranges->Save and Send,SAT,308709
+dimacs,syngovia,dead-edge,Radial Ranges->Save and Pause,SAT,312792
+dimacs,syngovia,dead-edge,Radial Sliced Ranges->Save and Send,SAT,307792
+dimacs,syngovia,dead-edge,Radial Sliced Ranges->Save and Pause,SAT,305375
+dimacs,syngovia,dead-edge,Parallel Ranges->Save and Send,SAT,308000
+dimacs,syngovia,dead-edge,Parallel Ranges->Save and Pause,SAT,305041
+dimacs,syngovia,dead-edge,Ranges->Save and Send,SAT,310708
+dimacs,syngovia,dead-edge,Ranges->Save and Pause,SAT,321166
+dimacs,syngovia,dead-edge,Clip Box->Save and Send,SAT,304125
+dimacs,syngovia,dead-edge,Clip Box->Save and Pause,SAT,305042
+dimacs,syngovia,dead-edge,Clip Plane Slab->Save and Send,SAT,305542
+dimacs,syngovia,dead-edge,Clip Plane Slab->Save and Pause,SAT,302541
+dimacs,syngovia,dead-edge,Clip Plane->Save and Send,SAT,305459
+dimacs,syngovia,dead-edge,Clip Plane->Save and Pause,SAT,303958
+dimacs,syngovia,dead-edge,Punch->Save and Send,SAT,304375
+dimacs,syngovia,dead-edge,Punch->Save and Pause,SAT,304375
+dimacs,syngovia,dead-edge,Anatomy Visualizer->Save and Send,SAT,306416
+dimacs,syngovia,dead-edge,Anatomy Visualizer->Save and Pause,SAT,304250
+dimacs,syngovia,dead-edge,Bone Opacity->Save and Send,SAT,307041
+dimacs,syngovia,dead-edge,Bone Opacity->Save and Pause,SAT,303166
+dimacs,syngovia,dead-edge,Edit Bone Removal->Save and Send,SAT,304542
+dimacs,syngovia,dead-edge,Edit Bone Removal->Save and Pause,SAT,306041
+dimacs,syngovia,dead-edge,Structure Isolation->Save and Send,SAT,306000
+dimacs,syngovia,dead-edge,Structure Isolation->Save and Pause,SAT,304000
+dimacs,syngovia,dead-edge,Bone Removal Leg->Save and Send,SAT,306500
+dimacs,syngovia,dead-edge,3D Reference Point->Save and Send,SAT,297333
+dimacs,syngovia,dead-edge,3D Reference Point->Save and Pause,SAT,310584
+dimacs,syngovia,dead-edge,Scroll->Save and Send,SAT,305875
+dimacs,syngovia,dead-edge,Scroll->Save and Pause,SAT,305458
+dimacs,syngovia,dead-edge,Movie->Save and Send,SAT,305875
+dimacs,syngovia,dead-edge,Movie->Save and Pause,SAT,305333
+dimacs,syngovia,dead-edge,Windowing->Save and Send,SAT,304333
+dimacs,syngovia,dead-edge,Windowing->Save and Pause,SAT,309084
+dimacs,syngovia,dead-edge,Correlated Cursors->Save and Send,SAT,305750
+dimacs,syngovia,dead-edge,Correlated Cursors->Save and Pause,SAT,303167
+dimacs,syngovia,dead-edge,Rotate->Save and Send,SAT,311708
+dimacs,syngovia,dead-edge,Rotate->Save and Pause,SAT,303666
+dimacs,syngovia,dead-edge,Flip Horizontal->Save and Send,SAT,313292
+dimacs,syngovia,dead-edge,Flip Horizontal->Save and Pause,SAT,304833
+dimacs,syngovia,dead-edge,Flip Vertical->Save and Send,SAT,306584
+dimacs,syngovia,dead-edge,Flip Vertical->Save and Pause,SAT,303375
+dimacs,syngovia,dead-edge,Zoom&Pan->Save and Send,SAT,306250
+dimacs,syngovia,dead-edge,Zoom&Pan->Save and Pause,SAT,304750
+dimacs,syngovia,dead-edge,Fit to Segment->Save and Send,SAT,307792
+dimacs,syngovia,dead-edge,Home Position->Save and Send,SAT,302750
+dimacs,syngovia,dead-edge,Home Position->Save and Pause,SAT,308833
+dimacs,syngovia,dead-edge,Shutters On&Off->Save and Pause,SAT,304208
+dimacs,syngovia,dead-edge,Visual Alignment->Save and Pause,SAT,327666
+dimacs,syngovia,dead-edge,Automatic Registration->Save and Pause,SAT,308125
+dimacs,syngovia,dead-edge,3D Reference Point->Automatic Registration,SAT,320792
+dimacs,syngovia,dead-edge,Bone Removal Body->Save and Pause,SAT,314167
+dimacs,syngovia,dead-edge,Bone Removal Head->Save and Pause,SAT,305500
+dimacs,syngovia,dead-edge,Bone Removal Auto->Save and Pause,SAT,306084
+dimacs,syngovia,dead-edge,Lock Reference Lines->Save and Pause,SAT,305625
+dimacs,syngovia,dead-edge,Bone Removal Leg->Save and Pause,SAT,295084
+dimacs,syngovia,dead-edge,Flip Horizontal->Fit to Acquisition Size,SAT,312125
+dimacs,syngovia,dead-edge,Movie->Visual Alignment,SAT,311875
+dimacs,syngovia,dead-edge,Flip Vertical->Rotate,SAT,312083
+dimacs,syngovia,dead-edge,Shutters On&Off->Save and Send,SAT,315875
+dimacs,syngovia,dead-edge,Fit to Acquisition Size->Save and Send,SAT,303000
+dimacs,syngovia,dead-edge,Visual Alignment->Save and Send,SAT,315500
+dimacs,syngovia,dead-edge,Automatic Registration->Save and Send,SAT,296375
+dimacs,syngovia,dead-edge,Lock Reference Lines->Save and Send,SAT,313042
+dimacs,syngovia,dead-edge,Bone Removal Auto->Save and Send,SAT,315125
+dimacs,syngovia,dead-edge,Bone Removal Body->Save and Send,SAT,307084
+dimacs,syngovia,dead-edge,Bone Removal Head->Save and Send,SAT,304709
+dimacs,syngovia,dead-edge,2D->Save and Pause,SAT,310500
+dimacs,syngovia,dead-edge,2D->Save and Send,SAT,306417
+dimacs,syngovia,dead-edge,2D->close,SAT,306500
+dimacs,syngovia,dead-edge,VRT&MIP->close,SAT,314833
+dimacs,syngovia,dead-edge,VRT&MIP->Save and Pause,SAT,301250
+dimacs,syngovia,dead-edge,VRT&MIP->Save and Send,SAT,306416
+dimacs,syngovia,dead-edge,MPR->close,SAT,302875
+dimacs,syngovia,dead-edge,MPR->Save and Pause,SAT,300708
+dimacs,syngovia,dead-edge,MPR->Save and Send,SAT,316125
+dimacs,syngovia,dead-edge,MPR Thick->close,SAT,318917
+dimacs,syngovia,dead-edge,MPR Thick->Save and Pause,SAT,302834
+dimacs,syngovia,dead-edge,MPR Thick->Save and Send,SAT,305750
+dimacs,syngovia,dead-edge,MPR&MPR->close,SAT,321333
+dimacs,syngovia,dead-edge,MPR&MPR->Save and Pause,SAT,301584
+dimacs,syngovia,dead-edge,MPR&MPR->Save and Send,SAT,305875
+dimacs,syngovia,dead-edge,DRR->close,SAT,310916
+dimacs,syngovia,dead-edge,DRR->Save and Pause,SAT,312500
+dimacs,syngovia,dead-edge,DRR->Save and Send,SAT,320000
+dimacs,syngovia,dead-edge,MIP->close,SAT,316834
+dimacs,syngovia,dead-edge,MIP->Save and Pause,SAT,307542
+dimacs,syngovia,dead-edge,MIP->Save and Send,SAT,321208
+dimacs,syngovia,dead-edge,MIP Thin->close,SAT,299625
+dimacs,syngovia,dead-edge,MIP Thin->Save and Pause,SAT,317208
+dimacs,syngovia,dead-edge,MIP Thin->Save and Send,SAT,319875
+dimacs,syngovia,dead-edge,MinIP Thin->close,SAT,309000
+dimacs,syngovia,dead-edge,MinIP Thin->Save and Pause,SAT,298708
+dimacs,syngovia,dead-edge,MinIP Thin->Save and Send,SAT,306833
+dimacs,syngovia,dead-edge,VRT->close,SAT,308000
+dimacs,syngovia,dead-edge,VRT->Save and Pause,SAT,300125
+dimacs,syngovia,dead-edge,VRT->Save and Send,SAT,313084
+dimacs,syngovia,dead-edge,VRT Thin->close,SAT,310083
+dimacs,syngovia,dead-edge,VRT Thin->Save and Pause,SAT,300250
+dimacs,syngovia,dead-edge,VRT Thin->Save and Send,SAT,313166
+dimacs,syngovia,dead-edge,Cinematic VRT->close,SAT,300209
+dimacs,syngovia,dead-edge,Cinematic VRT->Save and Send,SAT,309125
+dimacs,syngovia,dead-edge,Cinematic VRT->Save and Pause,SAT,305750
+dimacs,syngovia,dead-edge,VRT Gallery->close,SAT,307166
+dimacs,syngovia,dead-edge,VRT Gallery->Save and Pause,SAT,301333
+dimacs,syngovia,dead-edge,VRT Gallery->Save and Send,SAT,312791
+dimacs,syngovia,dead-edge,ROI Polygonal->close,SAT,317458
+dimacs,syngovia,dead-edge,ROI Polygonal->Save and Pause,SAT,299917
+dimacs,syngovia,dead-edge,ROI Polygonal->Save and Send,SAT,311750
+dimacs,syngovia,dead-edge,ROI Freehand->close,SAT,318750
+dimacs,syngovia,dead-edge,ROI Freehand->Save and Pause,SAT,309167
+dimacs,syngovia,dead-edge,ROI Freehand->Save and Send,SAT,306541
+dimacs,syngovia,dead-edge,VOI Sphere->close,SAT,975167
+dimacs,syngovia,dead-edge,VOI Sphere->Save and Pause,SAT,361291
+dimacs,syngovia,dead-edge,VOI Sphere->Save and Send,SAT,310708
+dimacs,syngovia,dead-edge,VOI Freehand->close,SAT,301000
+dimacs,syngovia,dead-edge,VOI Freehand->Save and Pause,SAT,307750
+dimacs,syngovia,dead-edge,VOI Freehand->Save and Send,SAT,313833
+dimacs,syngovia,dead-edge,ROI Circle->close,SAT,304708
+dimacs,syngovia,dead-edge,ROI Circle->Save and Pause,SAT,300125
+dimacs,syngovia,dead-edge,ROI Circle->Save and Send,SAT,308750
+dimacs,syngovia,dead-edge,Pixel Lens->close,SAT,305625
+dimacs,syngovia,dead-edge,Pixel Lens->Save and Pause,SAT,295542
+dimacs,syngovia,dead-edge,Pixel Lens->Save and Send,SAT,306625
+dimacs,syngovia,dead-edge,Angle->close,SAT,295750
+dimacs,syngovia,dead-edge,Angle->Save and Pause,SAT,308500
+dimacs,syngovia,dead-edge,Angle->Save and Send,SAT,306791
+dimacs,syngovia,dead-edge,Distance Polyline->close,SAT,301792
+dimacs,syngovia,dead-edge,Distance Polyline->Save and Pause,SAT,292833
+dimacs,syngovia,dead-edge,Distance Polyline->Save and Send,SAT,305417
+dimacs,syngovia,dead-edge,Marker->close,SAT,297084
+dimacs,syngovia,dead-edge,Marker->Save and Pause,SAT,297541
+dimacs,syngovia,dead-edge,Marker->Save and Send,SAT,307375
+dimacs,syngovia,dead-edge,Arrow->close,SAT,295292
+dimacs,syngovia,dead-edge,Arrow->Save and Pause,SAT,301625
+dimacs,syngovia,dead-edge,Arrow->Save and Send,SAT,311375
+dimacs,syngovia,dead-edge,Text->close,SAT,303583
+dimacs,syngovia,dead-edge,Text->Save and Pause,SAT,300708
+dimacs,syngovia,dead-edge,Text->Save and Send,SAT,299250
+dimacs,syngovia,dead-edge,Distance Line->close,SAT,306667
+dimacs,syngovia,dead-edge,Distance Line->Save and Pause,SAT,295209
+dimacs,syngovia,dead-edge,Distance Line->Save and Send,SAT,301667
+dimacs,syngovia,dead-edge,Color LUT->close,SAT,303750
+dimacs,syngovia,dead-edge,Color LUT->Save and Pause,SAT,314250
+dimacs,syngovia,dead-edge,Color LUT->Save and Send,SAT,316334
+dimacs,syngovia,dead-edge,Reset Windowing->close,SAT,297834
+dimacs,syngovia,dead-edge,Reset Windowing->Save and Pause,SAT,316917
+dimacs,syngovia,dead-edge,Reset Windowing->Save and Send,SAT,316042
+dimacs,syngovia,dead-edge,Presets->close,SAT,305667
+dimacs,syngovia,dead-edge,Presets->Save and Pause,SAT,301791
+dimacs,syngovia,dead-edge,Presets->Save and Send,SAT,315583
+dimacs,syngovia,dead-edge,Autoviews->close,SAT,295167
+dimacs,syngovia,dead-edge,Autoviews->Save and Pause,SAT,295167
+dimacs,syngovia,dead-edge,Autoviews->Save and Send,SAT,308167
+dimacs,syngovia,dead-edge,More->close,SAT,308083
+dimacs,syngovia,dead-edge,More->Save and Pause,SAT,301459
+dimacs,syngovia,dead-edge,More->Save and Send,SAT,302208
+dimacs,syngovia,dead-edge,Synch->close,SAT,306875
+dimacs,syngovia,dead-edge,Synch->Save and Pause,SAT,305334
+dimacs,syngovia,dead-edge,Synch->Save and Send,SAT,301459
+dimacs,syngovia,dead-edge,Align->close,SAT,297542
+dimacs,syngovia,dead-edge,Align->Save and Pause,SAT,295667
+dimacs,syngovia,dead-edge,Align->Save and Send,SAT,310584
+dimacs,syngovia,dead-edge,Align Timepoints->close,SAT,297709
+dimacs,syngovia,dead-edge,Align Timepoints->Save and Pause,SAT,302541
+dimacs,syngovia,dead-edge,Align Timepoints->Save and Send,SAT,310959
+dimacs,syngovia,dead-edge,Full text->close,SAT,296083
+dimacs,syngovia,dead-edge,Full text->Save and Pause,SAT,302250
+dimacs,syngovia,dead-edge,Full text->Save and Send,SAT,304958
+dimacs,syngovia,dead-edge,Custom text->close,SAT,303583
+dimacs,syngovia,dead-edge,Custom text->Save and Pause,SAT,303250
+dimacs,syngovia,dead-edge,Custom text->Save and Send,SAT,306000
+dimacs,syngovia,dead-edge,Hide Lines->close,SAT,312500
+dimacs,syngovia,dead-edge,Hide Lines->Save and Pause,SAT,294042
+dimacs,syngovia,dead-edge,Hide Lines->Save and Send,SAT,316000
+dimacs,syngovia,dead-edge,Print Image->close,SAT,309625
+dimacs,syngovia,dead-edge,Print Image->Save and Pause,SAT,303542
+dimacs,syngovia,dead-edge,Print Image->Save and Send,SAT,307666
+dimacs,syngovia,dead-edge,Hide Graphics->close,SAT,302500
+dimacs,syngovia,dead-edge,Hide Graphics->Save and Pause,SAT,294708
+dimacs,syngovia,dead-edge,Hide Graphics->Save and Send,SAT,309291
+dimacs,syngovia,dead-edge,Print Layout->close,SAT,302042
+dimacs,syngovia,dead-edge,Print Layout->Save and Pause,SAT,295625
+dimacs,syngovia,dead-edge,Print Layout->Save and Send,SAT,309084
+dimacs,syngovia,dead-edge,Print Stack->close,SAT,296208
+dimacs,syngovia,dead-edge,Print Stack->Save and Pause,SAT,301042
+dimacs,syngovia,dead-edge,Print Stack->Save and Send,SAT,297459
+dimacs,syngovia,dead-edge,select an icon from Favorite Tools->close,SAT,301041
+dimacs,syngovia,dead-edge,select an icon from Favorite Tools->Save and Pause,SAT,302125
+dimacs,syngovia,dead-edge,select an icon from Favorite Tools->Save and Send,SAT,308291
+dimacs,syngovia,dead-edge,"NextStudy&
+PreviousStudy->close",SAT,297000
+dimacs,syngovia,dead-edge,"NextStudy&
+PreviousStudy->Save and Pause",SAT,296625
+dimacs,syngovia,dead-edge,"NextStudy&
+PreviousStudy->Save and Send",SAT,307625
+dimacs,syngovia,dead-edge,Time curve->close,SAT,295291
+dimacs,syngovia,dead-edge,Time curve->Save and Pause,SAT,318500
+dimacs,syngovia,dead-edge,Time curve->Save and Send,SAT,311709
+dimacs,syngovia,dead-edge,Time ROI->close,SAT,294834
+dimacs,syngovia,dead-edge,Time ROI->Save and Pause,SAT,307875
+dimacs,syngovia,dead-edge,Time ROI->Save and Send,SAT,298125
+dimacs,syngovia,dead-edge,Define Vessel->close,SAT,302792
+dimacs,syngovia,dead-edge,Define Vessel->Save and Pause,SAT,294208
+dimacs,syngovia,dead-edge,Define Vessel->Save and Send,SAT,315167
+dimacs,syngovia,dead-edge,New Combine->close,SAT,313292
+dimacs,syngovia,dead-edge,New Combine->Save and Pause,SAT,311292
+dimacs,syngovia,dead-edge,New Combine->Save and Send,SAT,308292
+dimacs,syngovia,dead-edge,Show Vessel->close,SAT,305208
+dimacs,syngovia,dead-edge,Show Vessel->Save and Pause,SAT,301375
+dimacs,syngovia,dead-edge,Show Vessel->Save and Send,SAT,309334
+dimacs,syngovia,dead-edge,Coronary Tree->close,SAT,294958
+dimacs,syngovia,dead-edge,Coronary Tree->Save and Pause,SAT,300334
+dimacs,syngovia,dead-edge,Coronary Tree->Save and Send,SAT,307250
+dimacs,syngovia,dead-edge,Heart Isolation->close,SAT,311500
+dimacs,syngovia,dead-edge,Heart Isolation->Save and Pause,SAT,292666
+dimacs,syngovia,dead-edge,Heart Isolation->Save and Send,SAT,308125
+dimacs,syngovia,dead-edge,Subtraction->close,SAT,305125
+dimacs,syngovia,dead-edge,Subtraction->Save and Pause,SAT,311500
+dimacs,syngovia,dead-edge,Subtraction->Save and Send,SAT,301083
+dimacs,syngovia,dead-edge,Addition->close,SAT,310500
+dimacs,syngovia,dead-edge,Addition->Save and Pause,SAT,306917
+dimacs,syngovia,dead-edge,Addition->Save and Send,SAT,301125
+dimacs,syngovia,dead-edge,Multiplication->close,SAT,293792
+dimacs,syngovia,dead-edge,Multiplication->Save and Pause,SAT,320250
+dimacs,syngovia,dead-edge,Multiplication->Save and Send,SAT,311084
+dimacs,syngovia,dead-edge,Division->close,SAT,309208
+dimacs,syngovia,dead-edge,Division->Save and Pause,SAT,307125
+dimacs,syngovia,dead-edge,Division->Save and Send,SAT,301208
+dimacs,syngovia,dead-edge,Arithmetic Mean->close,SAT,296458
+dimacs,syngovia,dead-edge,Arithmetic Mean->Save and Pause,SAT,295208
+dimacs,syngovia,dead-edge,Arithmetic Mean->Save and Send,SAT,309709
+dimacs,syngovia,dead-edge,Motion Correction->close,SAT,318958
+dimacs,syngovia,dead-edge,Motion Correction->Save and Pause,SAT,310125
+dimacs,syngovia,dead-edge,Motion Correction->Save and Send,SAT,306833
+dimacs,syngovia,dead-edge,ADC&b-value->close,SAT,308834
+dimacs,syngovia,dead-edge,ADC&b-value->Save and Pause,SAT,294042
+dimacs,syngovia,dead-edge,ADC&b-value->Save and Send,SAT,297083
+dimacs,syngovia,dead-edge,2D Distortion Correction->close,SAT,295167
+dimacs,syngovia,dead-edge,2D Distortion Correction->Save and Pause,SAT,308875
+dimacs,syngovia,dead-edge,2D Distortion Correction->Save and Send,SAT,307042
+dimacs,syngovia,dead-edge,Image Filter& Smooth->close,SAT,292625
+dimacs,syngovia,dead-edge,Image Filter& Smooth->Save and Pause,SAT,292583
+dimacs,syngovia,dead-edge,Image Filter& Smooth->Save and Send,SAT,306500
+dimacs,syngovia,dead-edge,New Compose->close,SAT,301000
+dimacs,syngovia,dead-edge,New Compose->Save and Pause,SAT,298792
+dimacs,syngovia,dead-edge,New Compose->Save and Send,SAT,309791
+dimacs,syngovia,dead-edge,CT Lung Change->close,SAT,293500
+dimacs,syngovia,dead-edge,CT Lung Change->Save and Pause,SAT,302292
+dimacs,syngovia,dead-edge,CT Lung Change->Save and Send,SAT,307708
+dimacs,syngovia,dead-edge,Lung CAD->close,SAT,290792
+dimacs,syngovia,dead-edge,Lung CAD->Save and Pause,SAT,307541
+dimacs,syngovia,dead-edge,Lung CAD->Save and Send,SAT,315250
+dimacs,syngovia,dead-edge,Assisted Perpendicular->close,SAT,301375
+dimacs,syngovia,dead-edge,Assisted Perpendicular->Save and Pause,SAT,293291
+dimacs,syngovia,dead-edge,Assisted Perpendicular->Save and Send,SAT,307083
+dimacs,syngovia,dead-edge,select a tool from Tool Gallery->close,SAT,295041
+dimacs,syngovia,dead-edge,select a tool from Tool Gallery->Save and Pause,SAT,310834
+dimacs,syngovia,dead-edge,select a tool from Tool Gallery->Save and Send,SAT,300042
+dimacs,syngovia,dead-edge,Configuration Panel->],SAT,307292
+dimacs,syngovia,dead-edge,Close->],SAT,307541
+dimacs,syngovia,dead-edge,Online Help->],SAT,297083
+dimacs,syngovia,dead-edge,Minimize->],SAT,288291
+dimacs,syngovia,dead-edge,confirm->],SAT,295958
+dimacs,syngovia,dead-edge,Print->],SAT,292709
+dimacs,syngovia,dead-edge,Import->],SAT,290000
+dimacs,syngovia,dead-edge,Export->],SAT,291708
+dimacs,syngovia,dead-edge,Correct->],SAT,293167
+dimacs,syngovia,dead-edge,Delete->],SAT,290000
+dimacs,syngovia,dead-edge,Abort search->],SAT,286875
+dimacs,syngovia,dead-edge,drag&drop from More work list menu->],SAT,290208
+dimacs,syngovia,dead-edge,drag&drop to More work list menu->],SAT,290625
+dimacs,syngovia,dead-edge,Asterisk to add to favorite workflows->],SAT,292666
+dimacs,syngovia,dead-edge,Drag data into Patient tab->],SAT,312834
+dimacs,syngovia,dead-edge,Add into Demo List->],SAT,286375
+dimacs,syngovia,dead-edge,confirm info->],SAT,318208
+dimacs,syngovia,dead-edge,Save->],SAT,314583
+dimacs,syngovia,dead-edge,Save As->],SAT,300375
+dimacs,syngovia,dead-edge,Rename Layout->],SAT,315042
+dimacs,syngovia,dead-edge,"Expand&Collapse
+Hierarchy->]",SAT,302250
+dimacs,syngovia,dead-edge,Change View->],SAT,289416
+dimacs,syngovia,dead-edge,Expand&Collapse Series Panel->],SAT,291209
+dimacs,syngovia,dead-edge,Load Data->],SAT,298792
+dimacs,syngovia,dead-edge,Insert before->],SAT,306083
+dimacs,syngovia,dead-edge,Replace->],SAT,289583
+dimacs,syngovia,dead-edge,Remove from Favorites->],SAT,305875
+dimacs,syngovia,dead-edge,specify the findings attributes->],SAT,300250
+dimacs,syngovia,dead-edge,"export
+findings->]",SAT,301500
+dimacs,syngovia,dead-edge,review findings->],SAT,322500
+dimacs,syngovia,dead-edge,modify findings->],SAT,306542
+dimacs,syngovia,dead-edge,include findings in the report->],SAT,305792
+dimacs,syngovia,dead-edge,Save and Pause->],SAT,330875
+dimacs,syngovia,dead-edge,Discard Changes->],SAT,321292
+dimacs,syngovia,dead-edge,Save and Send->],SAT,316416
+dimacs,syngovia,dead-edge,select workflow->MI Reading,SAT,323583
+dimacs,syngovia,dead-edge,MI Reading->Patient,SAT,299208
+dimacs,syngovia,core,Single Sign On,SAT,352166
+dimacs,syngovia,reachable,[,SAT,431625
+dimacs,syngovia,false-optional,Single Sign On|[,SAT,305667
+dimacs,syngovia,core,Client,SAT,333209
+dimacs,syngovia,reachable,connect,SAT,327542
+dimacs,syngovia,false-optional,Client|connect,SAT,303042
+dimacs,syngovia,core,Server Selection,UNSAT,35167
+dimacs,syngovia,false-optional,Server Selection|[,UNSAT,94166
+dimacs,syngovia,core,enter user name,SAT,325875
+dimacs,syngovia,reachable,Client,SAT,318916
+dimacs,syngovia,false-optional,enter user name|Client,UNSAT,114458
+dimacs,syngovia,core,enter password,SAT,329000
+dimacs,syngovia,reachable,enter user name,SAT,314875
+dimacs,syngovia,false-optional,enter password|enter user name,UNSAT,112375
+dimacs,syngovia,core,select domain,SAT,327000
+dimacs,syngovia,reachable,enter password,SAT,322667
+dimacs,syngovia,false-optional,select domain|enter password,UNSAT,111833
+dimacs,syngovia,core,OK,SAT,318416
+dimacs,syngovia,reachable,select domain,SAT,348750
+dimacs,syngovia,false-optional,OK|select domain,UNSAT,120834
+dimacs,syngovia,core,select the server from the list,UNSAT,30125
+dimacs,syngovia,reachable,Server Selection,SAT,420917
+dimacs,syngovia,false-optional,select the server from the list|Server Selection,UNSAT,99625
+dimacs,syngovia,core,Set as home Server,UNSAT,27625
+dimacs,syngovia,reachable,enter a server name OR IP address OR host name,SAT,395833
+dimacs,syngovia,false-optional,Set as home Server|enter a server name OR IP address OR host name,UNSAT,100083
+dimacs,syngovia,false-optional,Set as home Server|select the server from the list,UNSAT,94334
+dimacs,syngovia,core,Patient,UNSAT,27708
+dimacs,syngovia,reachable,MM Reading,SAT,299125
+dimacs,syngovia,false-optional,Patient|MM Reading,UNSAT,111833
+dimacs,syngovia,false-optional,Patient|CT Reading,UNSAT,117625
+dimacs,syngovia,false-optional,Patient|MR Reading,UNSAT,121208
+dimacs,syngovia,false-optional,Patient|SPECT Reading,UNSAT,119292
+dimacs,syngovia,false-optional,Patient|PET Reading,UNSAT,118167
+dimacs,syngovia,false-optional,Patient|CR Reading,UNSAT,109500
+dimacs,syngovia,false-optional,Patient|RF&XA Reading,UNSAT,125250
+dimacs,syngovia,false-optional,Patient|Ultrasound Reading,UNSAT,118459
+dimacs,syngovia,false-optional,Patient|MG Reading,UNSAT,118083
+dimacs,syngovia,false-optional,Patient|Open,UNSAT,110875
+dimacs,syngovia,false-optional,Patient|MI Reading,UNSAT,123375
+dimacs,syngovia,core,connect,UNSAT,36750
+dimacs,syngovia,reachable,login with OS credentials,SAT,324666
+dimacs,syngovia,false-optional,connect|login with OS credentials,UNSAT,111459
+dimacs,syngovia,false-optional,connect|login with other credentials,UNSAT,105666
+dimacs,syngovia,core,Configuration Panel,UNSAT,35000
+dimacs,syngovia,reachable,Patient,SAT,302417
+dimacs,syngovia,false-optional,Configuration Panel|Patient,UNSAT,100000
+dimacs,syngovia,false-optional,Configuration Panel|Patient Browser,UNSAT,93375
+dimacs,syngovia,core,enter a server name OR IP address OR host name,UNSAT,27500
+dimacs,syngovia,false-optional,enter a server name OR IP address OR host name|Server Selection,UNSAT,90958
+dimacs,syngovia,core,Close,UNSAT,27833
+dimacs,syngovia,false-optional,Close|Patient,UNSAT,90917
+dimacs,syngovia,false-optional,Close|Patient Browser,UNSAT,91000
+dimacs,syngovia,core,Enter search criteria in the Quick Search field,UNSAT,27916
+dimacs,syngovia,reachable,Delete the search criteria in the Quick Search field,SAT,297166
+dimacs,syngovia,false-optional,Enter search criteria in the Quick Search field|Delete the search criteria in the Quick Search field,UNSAT,118875
+dimacs,syngovia,false-optional,Enter search criteria in the Quick Search field|OK,UNSAT,106500
+dimacs,syngovia,false-optional,Enter search criteria in the Quick Search field|Single Sign On,UNSAT,113125
+dimacs,syngovia,false-optional,Enter search criteria in the Quick Search field|Patient Browser,UNSAT,98625
+dimacs,syngovia,core,select study from Results list,UNSAT,27791
+dimacs,syngovia,reachable,Search,SAT,294667
+dimacs,syngovia,false-optional,select study from Results list|Search,UNSAT,98333
+dimacs,syngovia,false-optional,select study from Results list|select study from Results list,UNSAT,91083
+dimacs,syngovia,core,login with other credentials,SAT,329917
+dimacs,syngovia,reachable,select the server from the list,SAT,423041
+dimacs,syngovia,false-optional,login with other credentials|select the server from the list,SAT,310167
+dimacs,syngovia,core,login with OS credentials,SAT,329625
+dimacs,syngovia,false-optional,login with OS credentials|select the server from the list,SAT,321667
+dimacs,syngovia,core,Online Help,UNSAT,33208
+dimacs,syngovia,false-optional,Online Help|Patient,UNSAT,93458
+dimacs,syngovia,false-optional,Online Help|Patient Browser,UNSAT,91083
+dimacs,syngovia,core,Minimize,UNSAT,45750
+dimacs,syngovia,false-optional,Minimize|Patient,UNSAT,91875
+dimacs,syngovia,false-optional,Minimize|Patient Browser,UNSAT,105875
+dimacs,syngovia,core,Save Work List,UNSAT,27417
+dimacs,syngovia,reachable,"More
+Filters",SAT,291250
+dimacs,syngovia,false-optional,"Save Work List|More
+Filters",UNSAT,100083
+dimacs,syngovia,core,Create new Work List,UNSAT,27250
+dimacs,syngovia,false-optional,"Create new Work List|More
+Filters",UNSAT,92334
+dimacs,syngovia,core,"More
+Filters",UNSAT,28667
+dimacs,syngovia,reachable,Enter search criteria in the Quick Search field,SAT,291292
+dimacs,syngovia,false-optional,"More
+Filters|Enter search criteria in the Quick Search field",UNSAT,96625
+dimacs,syngovia,false-optional,"More
+Filters|Delete the search criteria in the Quick Search field",UNSAT,91833
+dimacs,syngovia,false-optional,"More
+Filters|Single Sign On",UNSAT,103834
+dimacs,syngovia,false-optional,"More
+Filters|OK",UNSAT,120583
+dimacs,syngovia,false-optional,"More
+Filters|Patient Browser",UNSAT,90750
+dimacs,syngovia,core,Create a Work List using the current filters,UNSAT,37208
+dimacs,syngovia,reachable,Save Work List,SAT,298208
+dimacs,syngovia,false-optional,Create a Work List using the current filters|Save Work List,UNSAT,97541
+dimacs,syngovia,false-optional,Create a Work List using the current filters|Create new Work List,UNSAT,91333
+dimacs,syngovia,core,Available for all users,UNSAT,36875
+dimacs,syngovia,reachable,Create a Work List using the current filters,SAT,289667
+dimacs,syngovia,false-optional,Available for all users|Create a Work List using the current filters,UNSAT,96250
+dimacs,syngovia,core,enter name of work list,UNSAT,28875
+dimacs,syngovia,reachable,Available for all users,SAT,297917
+dimacs,syngovia,false-optional,enter name of work list|Available for all users,UNSAT,104250
+dimacs,syngovia,false-optional,enter name of work list|Create a Work List using the current filters,UNSAT,89959
+dimacs,syngovia,core,confirm,UNSAT,37042
+dimacs,syngovia,reachable,enter name of work list,SAT,298250
+dimacs,syngovia,false-optional,confirm|enter name of work list,UNSAT,96167
+dimacs,syngovia,core,Search,UNSAT,27750
+dimacs,syngovia,reachable,Enter search criteria in the search condition fields,SAT,296125
+dimacs,syngovia,false-optional,Search|Enter search criteria in the search condition fields,UNSAT,97833
+dimacs,syngovia,false-optional,Search|Enter search criteria in the Quick Search field,UNSAT,92416
+dimacs,syngovia,core,select series from Series list,UNSAT,30208
+dimacs,syngovia,reachable,select study from Results list,SAT,288250
+dimacs,syngovia,false-optional,select series from Series list|select study from Results list,UNSAT,96333
+dimacs,syngovia,false-optional,select series from Series list|select series from Series list,UNSAT,90708
+dimacs,syngovia,core,select instance from Instances list,UNSAT,29583
+dimacs,syngovia,reachable,select series from Series list,SAT,288333
+dimacs,syngovia,false-optional,select instance from Instances list|select series from Series list,UNSAT,97667
+dimacs,syngovia,false-optional,select instance from Instances list|select instance from Instances list,UNSAT,92750
+dimacs,syngovia,core,Open,UNSAT,28834
+dimacs,syngovia,false-optional,Open|select study from Results list,UNSAT,90041
+dimacs,syngovia,false-optional,Open|select series from Series list,UNSAT,90542
+dimacs,syngovia,false-optional,Open|select instance from Instances list,UNSAT,101709
+dimacs,syngovia,false-optional,Open|select a work list from work list bar,UNSAT,90083
+dimacs,syngovia,false-optional,Open|select a work list from More work list menu,UNSAT,90917
+dimacs,syngovia,false-optional,Open|double-click to assign default workflow,UNSAT,90875
+dimacs,syngovia,core,Open with,UNSAT,27375
+dimacs,syngovia,false-optional,Open with|select study from Results list,UNSAT,91541
+dimacs,syngovia,false-optional,Open with|select series from Series list,UNSAT,90083
+dimacs,syngovia,false-optional,Open with|select instance from Instances list,UNSAT,89833
+dimacs,syngovia,false-optional,Open with|select a work list from work list bar,UNSAT,90792
+dimacs,syngovia,false-optional,Open with|select a work list from More work list menu,UNSAT,99250
+dimacs,syngovia,core,select workflow,UNSAT,45292
+dimacs,syngovia,reachable,Open with,SAT,298083
+dimacs,syngovia,false-optional,select workflow|Open with,UNSAT,96500
+dimacs,syngovia,false-optional,select workflow|Assign Workflow,UNSAT,94666
+dimacs,syngovia,false-optional,select workflow|Batch Assign Workflow,UNSAT,94834
+dimacs,syngovia,false-optional,select workflow|Switch Workflow,UNSAT,91792
+dimacs,syngovia,core,Print,UNSAT,27375
+dimacs,syngovia,false-optional,Print|select study from Results list,UNSAT,91166
+dimacs,syngovia,false-optional,Print|select series from Series list,UNSAT,90709
+dimacs,syngovia,false-optional,Print|select instance from Instances list,UNSAT,90166
+dimacs,syngovia,core,Import,UNSAT,29750
+dimacs,syngovia,reachable,select instance from Instances list,SAT,289625
+dimacs,syngovia,false-optional,Import|select instance from Instances list,UNSAT,97000
+dimacs,syngovia,false-optional,Import|select series from Series list,UNSAT,90834
+dimacs,syngovia,false-optional,Import|select study from Results list,UNSAT,92083
+dimacs,syngovia,core,Export,UNSAT,29042
+dimacs,syngovia,false-optional,Export|select instance from Instances list,UNSAT,89458
+dimacs,syngovia,false-optional,Export|select series from Series list,UNSAT,90125
+dimacs,syngovia,false-optional,Export|select study from Results list,UNSAT,90333
+dimacs,syngovia,core,Correct,UNSAT,28958
+dimacs,syngovia,false-optional,Correct|select series from Series list,UNSAT,90708
+dimacs,syngovia,false-optional,Correct|select instance from Instances list,UNSAT,92209
+dimacs,syngovia,false-optional,Correct|select study from Results list,UNSAT,91375
+dimacs,syngovia,core,Delete,UNSAT,29333
+dimacs,syngovia,false-optional,Delete|select study from Results list,UNSAT,90375
+dimacs,syngovia,false-optional,Delete|select series from Series list,UNSAT,92416
+dimacs,syngovia,false-optional,Delete|select instance from Instances list,UNSAT,90333
+dimacs,syngovia,core,Enter search criteria in the search condition fields,UNSAT,27792
+dimacs,syngovia,false-optional,"Enter search criteria in the search condition fields|More
+Filters",UNSAT,91708
+dimacs,syngovia,false-optional,Enter search criteria in the search condition fields|Enter search criteria in the search condition fields,UNSAT,90542
+dimacs,syngovia,false-optional,Enter search criteria in the search condition fields|Add search condition field,UNSAT,90209
+dimacs,syngovia,false-optional,Enter search criteria in the search condition fields|Remove search condition field,UNSAT,90708
+dimacs,syngovia,core,Add search condition field,UNSAT,28375
+dimacs,syngovia,false-optional,Add search condition field|Enter search criteria in the search condition fields,UNSAT,90084
+dimacs,syngovia,false-optional,"Add search condition field|More
+Filters",UNSAT,90708
+dimacs,syngovia,false-optional,Add search condition field|Remove search condition field,UNSAT,90750
+dimacs,syngovia,core,Remove search condition field,UNSAT,27833
+dimacs,syngovia,reachable,Add search condition field,SAT,298666
+dimacs,syngovia,false-optional,Remove search condition field|Add search condition field,UNSAT,100292
+dimacs,syngovia,false-optional,"Remove search condition field|More
+Filters",UNSAT,90959
+dimacs,syngovia,false-optional,Remove search condition field|Enter search criteria in the search condition fields,UNSAT,90291
+dimacs,syngovia,core,Abort search,UNSAT,45791
+dimacs,syngovia,false-optional,Abort search|Search,UNSAT,89375
+dimacs,syngovia,core,More Work Lists,UNSAT,45958
+dimacs,syngovia,reachable,OK,SAT,288375
+dimacs,syngovia,false-optional,More Work Lists|OK,UNSAT,113750
+dimacs,syngovia,false-optional,More Work Lists|Single Sign On,UNSAT,104584
+dimacs,syngovia,false-optional,More Work Lists|Patient Browser,UNSAT,90667
+dimacs,syngovia,core,select a work list from work list bar,UNSAT,27083
+dimacs,syngovia,false-optional,select a work list from work list bar|OK,UNSAT,105209
+dimacs,syngovia,false-optional,select a work list from work list bar|Single Sign On,UNSAT,115333
+dimacs,syngovia,false-optional,select a work list from work list bar|Patient Browser,UNSAT,98916
+dimacs,syngovia,core,drag&drop from More work list menu,UNSAT,39000
+dimacs,syngovia,reachable,select a work list from More work list menu,SAT,296916
+dimacs,syngovia,false-optional,drag&drop from More work list menu|select a work list from More work list menu,UNSAT,96750
+dimacs,syngovia,core,drag&drop to More work list menu,UNSAT,28291
+dimacs,syngovia,reachable,select a work list from work list bar,SAT,298375
+dimacs,syngovia,false-optional,drag&drop to More work list menu|select a work list from work list bar,UNSAT,96500
+dimacs,syngovia,core,select a work list from More work list menu,UNSAT,28542
+dimacs,syngovia,reachable,More Work Lists,SAT,288167
+dimacs,syngovia,false-optional,select a work list from More work list menu|More Work Lists,UNSAT,96042
+dimacs,syngovia,core,Delete the search criteria in the Quick Search field,UNSAT,27584
+dimacs,syngovia,false-optional,Delete the search criteria in the Quick Search field|OK,UNSAT,105584
+dimacs,syngovia,false-optional,Delete the search criteria in the Quick Search field|Single Sign On,UNSAT,113125
+dimacs,syngovia,false-optional,Delete the search criteria in the Quick Search field|Patient Browser,UNSAT,97750
+dimacs,syngovia,core,double-click to assign default workflow,UNSAT,38000
+dimacs,syngovia,false-optional,double-click to assign default workflow|select study from Results list,UNSAT,90583
+dimacs,syngovia,false-optional,double-click to assign default workflow|select series from Series list,UNSAT,89958
+dimacs,syngovia,false-optional,double-click to assign default workflow|select instance from Instances list,UNSAT,100959
+dimacs,syngovia,core,Asterisk to add to favorite workflows,UNSAT,27042
+dimacs,syngovia,reachable,select workflow,SAT,291500
+dimacs,syngovia,false-optional,Asterisk to add to favorite workflows|select workflow,UNSAT,98042
+dimacs,syngovia,core,right click on the study,UNSAT,28750
+dimacs,syngovia,false-optional,right click on the study|select study from Results list,UNSAT,90084
+dimacs,syngovia,core,Assign Workflow,UNSAT,37958
+dimacs,syngovia,reachable,right click on the study,SAT,287166
+dimacs,syngovia,false-optional,Assign Workflow|right click on the study,UNSAT,98000
+dimacs,syngovia,core,CT Reading,SAT,476958
+dimacs,syngovia,false-optional,CT Reading|select workflow,SAT,314500
+dimacs,syngovia,core,MR Reading,SAT,480667
+dimacs,syngovia,false-optional,MR Reading|select workflow,SAT,314625
+dimacs,syngovia,core,SPECT Reading,SAT,471000
+dimacs,syngovia,false-optional,SPECT Reading|select workflow,SAT,321250
+dimacs,syngovia,core,PET Reading,SAT,468958
+dimacs,syngovia,false-optional,PET Reading|select workflow,SAT,310250
+dimacs,syngovia,core,CR Reading,SAT,474083
+dimacs,syngovia,false-optional,CR Reading|select workflow,SAT,331000
+dimacs,syngovia,core,RF&XA Reading,SAT,463750
+dimacs,syngovia,false-optional,RF&XA Reading|select workflow,SAT,318541
+dimacs,syngovia,core,Ultrasound Reading,SAT,465625
+dimacs,syngovia,false-optional,Ultrasound Reading|select workflow,SAT,316333
+dimacs,syngovia,core,MG Reading,SAT,473791
+dimacs,syngovia,false-optional,MG Reading|select workflow,SAT,320000
+dimacs,syngovia,core,MM Reading,SAT,442667
+dimacs,syngovia,false-optional,MM Reading|select workflow,SAT,311167
+dimacs,syngovia,core,Batch Assign Workflow,UNSAT,33417
+dimacs,syngovia,false-optional,Batch Assign Workflow|right click on the study,UNSAT,93750
+dimacs,syngovia,core,Switch Workflow,UNSAT,27500
+dimacs,syngovia,reachable,Open,SAT,296292
+dimacs,syngovia,false-optional,Switch Workflow|Open,UNSAT,100500
+dimacs,syngovia,core,Patient Browser,UNSAT,27167
+dimacs,syngovia,reachable,Single Sign On,SAT,290000
+dimacs,syngovia,false-optional,Patient Browser|Single Sign On,UNSAT,112041
+dimacs,syngovia,false-optional,Patient Browser|OK,UNSAT,120916
+dimacs,syngovia,false-optional,Patient Browser|Patient,UNSAT,94208
+dimacs,syngovia,core,Drag data into Patient tab,UNSAT,29916
+dimacs,syngovia,false-optional,Drag data into Patient tab|select study from Results list,UNSAT,89667
+dimacs,syngovia,false-optional,Drag data into Patient tab|select series from Series list,UNSAT,90125
+dimacs,syngovia,false-optional,Drag data into Patient tab|select instance from Instances list,UNSAT,90042
+dimacs,syngovia,core,Add into Demo List,UNSAT,27250
+dimacs,syngovia,false-optional,Add into Demo List|select study from Results list,UNSAT,89959
+dimacs,syngovia,core,Information,SAT,461625
+dimacs,syngovia,false-optional,Information|Patient,SAT,315125
+dimacs,syngovia,core,confirm info,SAT,475000
+dimacs,syngovia,reachable,Information,SAT,317125
+dimacs,syngovia,false-optional,confirm info|Information,UNSAT,115500
+dimacs,syngovia,core,Layout Gallery,SAT,430834
+dimacs,syngovia,false-optional,Layout Gallery|Patient,SAT,314166
+dimacs,syngovia,core,select a layout,UNSAT,33208
+dimacs,syngovia,reachable,Layout Gallery,SAT,311417
+dimacs,syngovia,false-optional,select a layout|Layout Gallery,UNSAT,108041
+dimacs,syngovia,false-optional,select a layout|LayoutGallery icon,UNSAT,89334
+dimacs,syngovia,core,New Layout,SAT,452333
+dimacs,syngovia,reachable,LayoutGallery icon,SAT,310334
+dimacs,syngovia,false-optional,New Layout|LayoutGallery icon,SAT,306834
+dimacs,syngovia,core,Save,SAT,466250
+dimacs,syngovia,reachable,Edit Layout,SAT,325834
+dimacs,syngovia,false-optional,Save|Edit Layout,UNSAT,112375
+dimacs,syngovia,false-optional,Save|New Layout,UNSAT,107000
+dimacs,syngovia,core,Edit Layout,SAT,467291
+dimacs,syngovia,reachable,select a layout,SAT,313000
+dimacs,syngovia,false-optional,Edit Layout|select a layout,SAT,300792
+dimacs,syngovia,core,Save As,SAT,463750
+dimacs,syngovia,false-optional,Save As|Edit Layout,UNSAT,118083
+dimacs,syngovia,false-optional,Save As|New Layout,UNSAT,104542
+dimacs,syngovia,core,right click on layout,UNSAT,44834
+dimacs,syngovia,false-optional,right click on layout|select a layout,UNSAT,102417
+dimacs,syngovia,core,Rename Layout,UNSAT,27583
+dimacs,syngovia,reachable,right click on layout,SAT,293000
+dimacs,syngovia,false-optional,Rename Layout|right click on layout,UNSAT,98875
+dimacs,syngovia,core,Series Panel,UNSAT,27708
+dimacs,syngovia,false-optional,Series Panel|Patient,UNSAT,90834
+dimacs,syngovia,core,"Expand&Collapse
+Hierarchy",UNSAT,27542
+dimacs,syngovia,reachable,Series Panel,SAT,307333
+dimacs,syngovia,false-optional,"Expand&Collapse
+Hierarchy|Series Panel",UNSAT,93958
+dimacs,syngovia,core,Change View,UNSAT,27833
+dimacs,syngovia,false-optional,Change View|Series Panel,UNSAT,87041
+dimacs,syngovia,core,Expand&Collapse Series Panel,UNSAT,27833
+dimacs,syngovia,false-optional,Expand&Collapse Series Panel|Series Panel,UNSAT,88709
+dimacs,syngovia,core,Add Study,UNSAT,29625
+dimacs,syngovia,false-optional,Add Study|Series Panel,UNSAT,88041
+dimacs,syngovia,core,Search Study,UNSAT,30458
+dimacs,syngovia,reachable,Add Study,SAT,295000
+dimacs,syngovia,false-optional,Search Study|Add Study,UNSAT,94708
+dimacs,syngovia,core,Select Study,UNSAT,27333
+dimacs,syngovia,reachable,Search Study,SAT,302750
+dimacs,syngovia,false-optional,Select Study|Search Study,UNSAT,94125
+dimacs,syngovia,core,Load Data,UNSAT,27209
+dimacs,syngovia,reachable,Select Study,SAT,290750
+dimacs,syngovia,false-optional,Load Data|Select Study,UNSAT,95375
+dimacs,syngovia,core,Select Series,UNSAT,29000
+dimacs,syngovia,false-optional,Select Series|Series Panel,UNSAT,87333
+dimacs,syngovia,core,Drag the series into a segment,UNSAT,27583
+dimacs,syngovia,reachable,Select Series,SAT,299542
+dimacs,syngovia,false-optional,Drag the series into a segment|Select Series,UNSAT,93416
+dimacs,syngovia,core,Right-click on Series Panel,UNSAT,27875
+dimacs,syngovia,reachable,Drag the series into a segment,SAT,290625
+dimacs,syngovia,false-optional,Right-click on Series Panel|Drag the series into a segment,UNSAT,94916
+dimacs,syngovia,core,Insert before,UNSAT,27334
+dimacs,syngovia,reachable,Right-click on Series Panel,SAT,294584
+dimacs,syngovia,false-optional,Insert before|Right-click on Series Panel,UNSAT,93583
+dimacs,syngovia,core,Replace,UNSAT,29042
+dimacs,syngovia,false-optional,Replace|Right-click on Series Panel,UNSAT,86500
+dimacs,syngovia,core,Favorite Tools Panel,SAT,430459
+dimacs,syngovia,false-optional,Favorite Tools Panel|Patient,SAT,310375
+dimacs,syngovia,core,More,SAT,455167
+dimacs,syngovia,reachable,Favorite Tools Panel,SAT,321125
+dimacs,syngovia,false-optional,More|Favorite Tools Panel,UNSAT,107542
+dimacs,syngovia,core,drag icon to the Favorite Tools Panel,SAT,444750
+dimacs,syngovia,reachable,select a tool from Tool Gallery,SAT,319875
+dimacs,syngovia,false-optional,drag icon to the Favorite Tools Panel|select a tool from Tool Gallery,UNSAT,107958
+dimacs,syngovia,core,right-click on icon,SAT,435500
+dimacs,syngovia,false-optional,right-click on icon|select a tool from Tool Gallery,UNSAT,119792
+dimacs,syngovia,core,Add to Favorites,SAT,433166
+dimacs,syngovia,reachable,right-click on icon,SAT,308500
+dimacs,syngovia,false-optional,Add to Favorites|right-click on icon,UNSAT,107542
+dimacs,syngovia,core,right-click on favorite icon,SAT,433292
+dimacs,syngovia,reachable,select an icon from Favorite Tools,SAT,317792
+dimacs,syngovia,false-optional,right-click on favorite icon|select an icon from Favorite Tools,UNSAT,107292
+dimacs,syngovia,core,Remove from Favorites,SAT,428667
+dimacs,syngovia,reachable,right-click on favorite icon,SAT,316250
+dimacs,syngovia,false-optional,Remove from Favorites|right-click on favorite icon,UNSAT,108334
+dimacs,syngovia,core,select image segment(s),UNSAT,27542
+dimacs,syngovia,false-optional,select image segment(s)|Patient,UNSAT,97083
+dimacs,syngovia,core,top right corner menu,UNSAT,29042
+dimacs,syngovia,reachable,select image segment(s),SAT,292416
+dimacs,syngovia,false-optional,top right corner menu|select image segment(s),UNSAT,96208
+dimacs,syngovia,core,Tool Gallery,SAT,436125
+dimacs,syngovia,reachable,More,SAT,317333
+dimacs,syngovia,false-optional,Tool Gallery|More,UNSAT,107208
+dimacs,syngovia,core,"NextStudy&
+PreviousStudy",SAT,425750
+dimacs,syngovia,reachable,Tool Gallery,SAT,308667
+dimacs,syngovia,false-optional,"NextStudy&
+PreviousStudy|Tool Gallery",UNSAT,106667
+dimacs,syngovia,core,Synch,SAT,434334
+dimacs,syngovia,false-optional,Synch|Favorite Tools Panel,UNSAT,131125
+dimacs,syngovia,core,Align,SAT,440250
+dimacs,syngovia,false-optional,Align|Favorite Tools Panel,UNSAT,119750
+dimacs,syngovia,core,Align Timepoints,SAT,437667
+dimacs,syngovia,false-optional,Align Timepoints|Favorite Tools Panel,UNSAT,119292
+dimacs,syngovia,core,VOI Freehand,UNSAT,28125
+dimacs,syngovia,reachable,top right corner menu,SAT,306916
+dimacs,syngovia,false-optional,VOI Freehand|top right corner menu,UNSAT,95625
+dimacs,syngovia,core,VOI Sphere,UNSAT,27625
+dimacs,syngovia,false-optional,VOI Sphere|top right corner menu,UNSAT,87792
+dimacs,syngovia,core,Distance Line,UNSAT,29584
+dimacs,syngovia,false-optional,Distance Line|top right corner menu,UNSAT,87458
+dimacs,syngovia,core,ROI Circle,UNSAT,38750
+dimacs,syngovia,false-optional,ROI Circle|top right corner menu,UNSAT,86750
+dimacs,syngovia,core,Pixel Lens,UNSAT,28375
+dimacs,syngovia,false-optional,Pixel Lens|top right corner menu,UNSAT,86500
+dimacs,syngovia,core,Text,UNSAT,29042
+dimacs,syngovia,false-optional,Text|top right corner menu,UNSAT,86209
+dimacs,syngovia,core,Marker,UNSAT,27875
+dimacs,syngovia,false-optional,Marker|top right corner menu,UNSAT,86917
+dimacs,syngovia,core,Angle,UNSAT,28125
+dimacs,syngovia,false-optional,Angle|top right corner menu,UNSAT,86583
+dimacs,syngovia,core,Arrow,UNSAT,27542
+dimacs,syngovia,false-optional,Arrow|top right corner menu,UNSAT,87291
+dimacs,syngovia,core,Distance Polyline,UNSAT,29583
+dimacs,syngovia,false-optional,Distance Polyline|top right corner menu,UNSAT,86333
+dimacs,syngovia,core,ROI Freehand,UNSAT,28917
+dimacs,syngovia,false-optional,ROI Freehand|top right corner menu,UNSAT,86667
+dimacs,syngovia,core,ROI Polygonal,UNSAT,41291
+dimacs,syngovia,false-optional,ROI Polygonal|top right corner menu,UNSAT,88333
+dimacs,syngovia,core,top left corner menu,UNSAT,28125
+dimacs,syngovia,false-optional,top left corner menu|select image segment(s),UNSAT,94958
+dimacs,syngovia,core,Movie,UNSAT,43750
+dimacs,syngovia,reachable,top left corner menu,SAT,301375
+dimacs,syngovia,false-optional,Movie|top left corner menu,UNSAT,95417
+dimacs,syngovia,core,Zoom&Pan,UNSAT,27375
+dimacs,syngovia,false-optional,Zoom&Pan|top left corner menu,UNSAT,87458
+dimacs,syngovia,core,Windowing,UNSAT,29375
+dimacs,syngovia,false-optional,Windowing|top left corner menu,UNSAT,86833
+dimacs,syngovia,core,Fit to Segment,UNSAT,28250
+dimacs,syngovia,false-optional,Fit to Segment|top left corner menu,UNSAT,86500
+dimacs,syngovia,core,3D Reference Point,UNSAT,27417
+dimacs,syngovia,false-optional,3D Reference Point|top left corner menu,UNSAT,86292
+dimacs,syngovia,core,Bone Removal Leg,UNSAT,27625
+dimacs,syngovia,false-optional,Bone Removal Leg|top left corner menu,UNSAT,86042
+dimacs,syngovia,core,Lock Reference Lines,UNSAT,27709
+dimacs,syngovia,false-optional,Lock Reference Lines|top left corner menu,UNSAT,88416
+dimacs,syngovia,core,Bone Removal Auto,UNSAT,27792
+dimacs,syngovia,false-optional,Bone Removal Auto|top left corner menu,UNSAT,88250
+dimacs,syngovia,core,Structure Isolation,UNSAT,27334
+dimacs,syngovia,false-optional,Structure Isolation|top left corner menu,UNSAT,86167
+dimacs,syngovia,core,Scroll,UNSAT,27542
+dimacs,syngovia,false-optional,Scroll|top left corner menu,UNSAT,86334
+dimacs,syngovia,core,Edit Bone Removal,UNSAT,27375
+dimacs,syngovia,false-optional,Edit Bone Removal|top left corner menu,UNSAT,86208
+dimacs,syngovia,core,Bone Removal Head,UNSAT,38667
+dimacs,syngovia,false-optional,Bone Removal Head|top left corner menu,UNSAT,86000
+dimacs,syngovia,core,Bone Opacity,UNSAT,27834
+dimacs,syngovia,false-optional,Bone Opacity|top left corner menu,UNSAT,86250
+dimacs,syngovia,core,Bone Removal Body,UNSAT,27916
+dimacs,syngovia,false-optional,Bone Removal Body|top left corner menu,UNSAT,87375
+dimacs,syngovia,core,Fit to Acquisition Size,UNSAT,32000
+dimacs,syngovia,false-optional,Fit to Acquisition Size|top left corner menu,UNSAT,99000
+dimacs,syngovia,false-optional,Fit to Acquisition Size|Flip Horizontal,UNSAT,101541
+dimacs,syngovia,core,Rotate,UNSAT,27917
+dimacs,syngovia,false-optional,Rotate|top left corner menu,UNSAT,88625
+dimacs,syngovia,false-optional,Rotate|Flip Vertical,UNSAT,91250
+dimacs,syngovia,core,Correlated Cursors,UNSAT,27917
+dimacs,syngovia,false-optional,Correlated Cursors|top left corner menu,UNSAT,88250
+dimacs,syngovia,core,Flip Vertical,UNSAT,28041
+dimacs,syngovia,false-optional,Flip Vertical|top left corner menu,UNSAT,86125
+dimacs,syngovia,core,Flip Horizontal,UNSAT,28042
+dimacs,syngovia,false-optional,Flip Horizontal|top left corner menu,UNSAT,86333
+dimacs,syngovia,core,bottom left corner menu,UNSAT,27750
+dimacs,syngovia,false-optional,bottom left corner menu|select image segment(s),UNSAT,93500
+dimacs,syngovia,core,Cinematic VRT,UNSAT,27750
+dimacs,syngovia,reachable,bottom left corner menu,SAT,302875
+dimacs,syngovia,false-optional,Cinematic VRT|bottom left corner menu,UNSAT,95334
+dimacs,syngovia,core,VRT&MIP,UNSAT,28125
+dimacs,syngovia,false-optional,VRT&MIP|bottom left corner menu,UNSAT,87709
+dimacs,syngovia,core,MPR&MPR,UNSAT,29584
+dimacs,syngovia,false-optional,MPR&MPR|bottom left corner menu,UNSAT,87167
+dimacs,syngovia,core,MinIP Thin,UNSAT,28917
+dimacs,syngovia,false-optional,MinIP Thin|bottom left corner menu,UNSAT,86542
+dimacs,syngovia,core,MIP Thin,UNSAT,27750
+dimacs,syngovia,false-optional,MIP Thin|bottom left corner menu,UNSAT,88875
+dimacs,syngovia,core,MPR Thick,UNSAT,29250
+dimacs,syngovia,false-optional,MPR Thick|bottom left corner menu,UNSAT,86875
+dimacs,syngovia,core,MPR,UNSAT,29541
+dimacs,syngovia,false-optional,MPR|bottom left corner menu,UNSAT,86791
+dimacs,syngovia,core,MIP,UNSAT,27833
+dimacs,syngovia,false-optional,MIP|bottom left corner menu,UNSAT,86584
+dimacs,syngovia,core,2D,UNSAT,28042
+dimacs,syngovia,false-optional,2D|bottom left corner menu,UNSAT,86250
+dimacs,syngovia,core,DRR,UNSAT,27833
+dimacs,syngovia,false-optional,DRR|bottom left corner menu,UNSAT,87792
+dimacs,syngovia,core,VRT,UNSAT,29542
+dimacs,syngovia,false-optional,VRT|bottom left corner menu,UNSAT,86541
+dimacs,syngovia,core,VRT Thin,UNSAT,28000
+dimacs,syngovia,false-optional,VRT Thin|bottom left corner menu,UNSAT,87500
+dimacs,syngovia,core,VRT Gallery,UNSAT,28625
+dimacs,syngovia,false-optional,VRT Gallery|bottom left corner menu,UNSAT,88250
+dimacs,syngovia,core,bottom right corner menu,UNSAT,28959
+dimacs,syngovia,false-optional,bottom right corner menu|select image segment(s),UNSAT,96959
+dimacs,syngovia,core,Autoviews,UNSAT,27250
+dimacs,syngovia,reachable,bottom right corner menu,SAT,303834
+dimacs,syngovia,false-optional,Autoviews|bottom right corner menu,UNSAT,94583
+dimacs,syngovia,core,Presets,UNSAT,27500
+dimacs,syngovia,false-optional,Presets|bottom right corner menu,UNSAT,86917
+dimacs,syngovia,core,Color LUT,UNSAT,36041
+dimacs,syngovia,false-optional,Color LUT|bottom right corner menu,UNSAT,101834
+dimacs,syngovia,core,Reset Windowing,UNSAT,28125
+dimacs,syngovia,false-optional,Reset Windowing|bottom right corner menu,UNSAT,86958
+dimacs,syngovia,core,Home Position,UNSAT,37875
+dimacs,syngovia,false-optional,Home Position|top left corner menu,UNSAT,89208
+dimacs,syngovia,core,Shutters On&Off,UNSAT,38792
+dimacs,syngovia,false-optional,Shutters On&Off|top left corner menu,UNSAT,86375
+dimacs,syngovia,core,Visual Alignment,UNSAT,27541
+dimacs,syngovia,false-optional,Visual Alignment|top left corner menu,UNSAT,86833
+dimacs,syngovia,false-optional,Visual Alignment|Movie,UNSAT,91458
+dimacs,syngovia,core,Automatic Registration,UNSAT,40333
+dimacs,syngovia,false-optional,Automatic Registration|top left corner menu,UNSAT,88500
+dimacs,syngovia,false-optional,Automatic Registration|3D Reference Point,UNSAT,90000
+dimacs,syngovia,core,Table Removal,UNSAT,27334
+dimacs,syngovia,false-optional,Table Removal|top left corner menu,UNSAT,87959
+dimacs,syngovia,core,Region Growing,UNSAT,28125
+dimacs,syngovia,false-optional,Region Growing|top left corner menu,UNSAT,85958
+dimacs,syngovia,core,Anatomy Visualizer,UNSAT,27541
+dimacs,syngovia,false-optional,Anatomy Visualizer|top left corner menu,UNSAT,86084
+dimacs,syngovia,core,Punch,UNSAT,27792
+dimacs,syngovia,false-optional,Punch|top left corner menu,UNSAT,87917
+dimacs,syngovia,core,Clip Plane,UNSAT,29500
+dimacs,syngovia,false-optional,Clip Plane|top left corner menu,UNSAT,86542
+dimacs,syngovia,core,Clip Plane Slab,UNSAT,27584
+dimacs,syngovia,false-optional,Clip Plane Slab|top left corner menu,UNSAT,87417
+dimacs,syngovia,core,Clip Box,UNSAT,27458
+dimacs,syngovia,false-optional,Clip Box|top left corner menu,UNSAT,86417
+dimacs,syngovia,core,Ranges,UNSAT,40958
+dimacs,syngovia,false-optional,Ranges|top left corner menu,UNSAT,85875
+dimacs,syngovia,core,Parallel Ranges,UNSAT,37625
+dimacs,syngovia,false-optional,Parallel Ranges|top left corner menu,UNSAT,86000
+dimacs,syngovia,core,Radial Sliced Ranges,UNSAT,27875
+dimacs,syngovia,false-optional,Radial Sliced Ranges|top left corner menu,UNSAT,86042
+dimacs,syngovia,core,Radial Ranges,UNSAT,27666
+dimacs,syngovia,false-optional,Radial Ranges|top left corner menu,UNSAT,86166
+dimacs,syngovia,core,Curved Ranges,UNSAT,29041
+dimacs,syngovia,false-optional,Curved Ranges|top left corner menu,UNSAT,86083
+dimacs,syngovia,core,Spine Ranges,UNSAT,27833
+dimacs,syngovia,false-optional,Spine Ranges|top left corner menu,UNSAT,88125
+dimacs,syngovia,core,Vascular Ranges,UNSAT,29625
+dimacs,syngovia,false-optional,Vascular Ranges|top left corner menu,UNSAT,87875
+dimacs,syngovia,core,Edit Result,UNSAT,27708
+dimacs,syngovia,false-optional,Edit Result|top left corner menu,UNSAT,86333
+dimacs,syngovia,core,Save as Series,UNSAT,27916
+dimacs,syngovia,false-optional,Save as Series|top left corner menu,UNSAT,86250
+dimacs,syngovia,core,Custom text,SAT,437917
+dimacs,syngovia,false-optional,Custom text|Favorite Tools Panel,UNSAT,120500
+dimacs,syngovia,core,Full text,SAT,431833
+dimacs,syngovia,false-optional,Full text|Favorite Tools Panel,UNSAT,119916
+dimacs,syngovia,core,Hide Lines,SAT,432208
+dimacs,syngovia,false-optional,Hide Lines|Favorite Tools Panel,UNSAT,119666
+dimacs,syngovia,core,Time curve,SAT,429375
+dimacs,syngovia,false-optional,Time curve|Tool Gallery,UNSAT,119167
+dimacs,syngovia,core,Time ROI,SAT,436708
+dimacs,syngovia,false-optional,Time ROI|Tool Gallery,UNSAT,119167
+dimacs,syngovia,core,Define Vessel,SAT,468875
+dimacs,syngovia,false-optional,Define Vessel|Tool Gallery,SAT,323042
+dimacs,syngovia,core,Show Vessel,SAT,442042
+dimacs,syngovia,false-optional,Show Vessel|Tool Gallery,UNSAT,119291
+dimacs,syngovia,core,Heart Isolation,SAT,468750
+dimacs,syngovia,false-optional,Heart Isolation|Tool Gallery,SAT,324791
+dimacs,syngovia,core,Coronary Tree,SAT,463708
+dimacs,syngovia,false-optional,Coronary Tree|Tool Gallery,SAT,321292
+dimacs,syngovia,core,Assisted Perpendicular,SAT,436833
+dimacs,syngovia,false-optional,Assisted Perpendicular|Tool Gallery,UNSAT,119792
+dimacs,syngovia,core,Division,SAT,476583
+dimacs,syngovia,false-optional,Division|Tool Gallery,SAT,316459
+dimacs,syngovia,core,Subtraction,SAT,461583
+dimacs,syngovia,false-optional,Subtraction|Tool Gallery,SAT,310959
+dimacs,syngovia,core,Addition,SAT,458583
+dimacs,syngovia,false-optional,Addition|Tool Gallery,SAT,317500
+dimacs,syngovia,core,Multiplication,SAT,477792
+dimacs,syngovia,false-optional,Multiplication|Tool Gallery,SAT,308167
+dimacs,syngovia,core,2D Distortion Correction,SAT,464750
+dimacs,syngovia,false-optional,2D Distortion Correction|Tool Gallery,SAT,306292
+dimacs,syngovia,core,Arithmetic Mean,SAT,455208
+dimacs,syngovia,false-optional,Arithmetic Mean|Tool Gallery,SAT,304417
+dimacs,syngovia,core,Motion Correction,SAT,467375
+dimacs,syngovia,false-optional,Motion Correction|Tool Gallery,SAT,313000
+dimacs,syngovia,core,ADC&b-value,SAT,517500
+dimacs,syngovia,false-optional,ADC&b-value|Tool Gallery,SAT,315208
+dimacs,syngovia,core,Lung CAD,SAT,467000
+dimacs,syngovia,false-optional,Lung CAD|Tool Gallery,SAT,303792
+dimacs,syngovia,core,Image Filter& Smooth,SAT,455500
+dimacs,syngovia,false-optional,Image Filter& Smooth|Tool Gallery,SAT,305209
+dimacs,syngovia,core,New Compose,SAT,459708
+dimacs,syngovia,false-optional,New Compose|Tool Gallery,SAT,303583
+dimacs,syngovia,core,CT Lung Change,SAT,459083
+dimacs,syngovia,false-optional,CT Lung Change|Tool Gallery,SAT,312458
+dimacs,syngovia,core,New Combine,SAT,531709
+dimacs,syngovia,false-optional,New Combine|Tool Gallery,SAT,307917
+dimacs,syngovia,core,Print Image,SAT,435042
+dimacs,syngovia,false-optional,Print Image|Favorite Tools Panel,UNSAT,119000
+dimacs,syngovia,core,Print Layout,SAT,442292
+dimacs,syngovia,false-optional,Print Layout|Favorite Tools Panel,UNSAT,120250
+dimacs,syngovia,core,Print Stack,SAT,426500
+dimacs,syngovia,false-optional,Print Stack|Favorite Tools Panel,UNSAT,118375
+dimacs,syngovia,core,Hide Graphics,SAT,435875
+dimacs,syngovia,false-optional,Hide Graphics|Favorite Tools Panel,UNSAT,118833
+dimacs,syngovia,core,select an icon from Favorite Tools,SAT,444375
+dimacs,syngovia,false-optional,select an icon from Favorite Tools|Favorite Tools Panel,UNSAT,119458
+dimacs,syngovia,core,select a tool from Tool Gallery,SAT,433458
+dimacs,syngovia,false-optional,select a tool from Tool Gallery|Tool Gallery,UNSAT,120500
+dimacs,syngovia,core,LayoutGallery icon,UNSAT,29125
+dimacs,syngovia,false-optional,LayoutGallery icon|Patient,UNSAT,94500
+dimacs,syngovia,core,Findings Panel,SAT,431791
+dimacs,syngovia,false-optional,Findings Panel|Patient,SAT,319292
+dimacs,syngovia,core,create a non-measurement finding,SAT,446625
+dimacs,syngovia,reachable,Findings Panel,SAT,311292
+dimacs,syngovia,false-optional,create a non-measurement finding|Findings Panel,UNSAT,107708
+dimacs,syngovia,core,select finding type,SAT,419208
+dimacs,syngovia,reachable,create a non-measurement finding,SAT,309250
+dimacs,syngovia,false-optional,select finding type|create a non-measurement finding,UNSAT,107417
+dimacs,syngovia,core,draw the measurements,SAT,427334
+dimacs,syngovia,reachable,select finding type,SAT,316500
+dimacs,syngovia,false-optional,draw the measurements|select finding type,UNSAT,106583
+dimacs,syngovia,core,create measurements,SAT,424833
+dimacs,syngovia,false-optional,create measurements|Findings Panel,UNSAT,114375
+dimacs,syngovia,core,create a finding,SAT,422416
+dimacs,syngovia,reachable,create measurements,SAT,322542
+dimacs,syngovia,false-optional,create a finding|create measurements,UNSAT,106791
+dimacs,syngovia,core,assign finding type,SAT,434750
+dimacs,syngovia,reachable,create a finding,SAT,310459
+dimacs,syngovia,false-optional,assign finding type|create a finding,UNSAT,106250
+dimacs,syngovia,core,specify the findings attributes,SAT,428833
+dimacs,syngovia,reachable,draw the measurements,SAT,317209
+dimacs,syngovia,false-optional,specify the findings attributes|draw the measurements,UNSAT,106209
+dimacs,syngovia,false-optional,specify the findings attributes|assign finding type,UNSAT,100000
+dimacs,syngovia,core,"export
+findings",SAT,437334
+dimacs,syngovia,reachable,specify the findings attributes,SAT,322250
+dimacs,syngovia,false-optional,"export
+findings|specify the findings attributes",UNSAT,109583
+dimacs,syngovia,core,Findings Navigator,SAT,454625
+dimacs,syngovia,false-optional,Findings Navigator|Patient,SAT,312542
+dimacs,syngovia,core,review findings,SAT,543709
+dimacs,syngovia,reachable,Findings Navigator,SAT,309000
+dimacs,syngovia,false-optional,review findings|Findings Navigator,UNSAT,111875
+dimacs,syngovia,core,modify findings,SAT,453208
+dimacs,syngovia,false-optional,modify findings|Findings Navigator,UNSAT,120417
+dimacs,syngovia,core,include findings in the report,SAT,465750
+dimacs,syngovia,reachable,review findings,SAT,342667
+dimacs,syngovia,false-optional,include findings in the report|review findings,UNSAT,115709
+dimacs,syngovia,false-optional,include findings in the report|modify findings,UNSAT,108250
+dimacs,syngovia,core,Save and Pause,UNSAT,30125
+dimacs,syngovia,reachable,Save as Series,SAT,316167
+dimacs,syngovia,false-optional,Save and Pause|Save as Series,UNSAT,99541
+dimacs,syngovia,false-optional,Save and Pause|Edit Result,UNSAT,93417
+dimacs,syngovia,false-optional,Save and Pause|Vascular Ranges,UNSAT,91208
+dimacs,syngovia,false-optional,Save and Pause|Spine Ranges,UNSAT,100417
+dimacs,syngovia,false-optional,Save and Pause|Curved Ranges,UNSAT,91500
+dimacs,syngovia,false-optional,Save and Pause|Radial Ranges,UNSAT,91500
+dimacs,syngovia,false-optional,Save and Pause|Radial Sliced Ranges,UNSAT,89667
+dimacs,syngovia,false-optional,Save and Pause|Parallel Ranges,UNSAT,89500
+dimacs,syngovia,false-optional,Save and Pause|Ranges,UNSAT,89708
+dimacs,syngovia,false-optional,Save and Pause|Clip Box,UNSAT,89417
+dimacs,syngovia,false-optional,Save and Pause|Clip Plane Slab,UNSAT,89625
+dimacs,syngovia,false-optional,Save and Pause|Clip Plane,UNSAT,91125
+dimacs,syngovia,false-optional,Save and Pause|Punch,UNSAT,99791
+dimacs,syngovia,false-optional,Save and Pause|Anatomy Visualizer,UNSAT,88625
+dimacs,syngovia,false-optional,Save and Pause|Bone Opacity,UNSAT,87458
+dimacs,syngovia,false-optional,Save and Pause|Edit Bone Removal,UNSAT,87334
+dimacs,syngovia,false-optional,Save and Pause|Structure Isolation,UNSAT,87208
+dimacs,syngovia,false-optional,Save and Pause|3D Reference Point,UNSAT,87791
+dimacs,syngovia,false-optional,Save and Pause|Scroll,UNSAT,88958
+dimacs,syngovia,false-optional,Save and Pause|Movie,UNSAT,89334
+dimacs,syngovia,false-optional,Save and Pause|Windowing,UNSAT,89166
+dimacs,syngovia,false-optional,Save and Pause|Correlated Cursors,UNSAT,87458
+dimacs,syngovia,false-optional,Save and Pause|Rotate,UNSAT,96042
+dimacs,syngovia,false-optional,Save and Pause|Flip Horizontal,UNSAT,95666
+dimacs,syngovia,false-optional,Save and Pause|Flip Vertical,UNSAT,88250
+dimacs,syngovia,false-optional,Save and Pause|Zoom&Pan,UNSAT,87458
+dimacs,syngovia,false-optional,Save and Pause|Home Position,UNSAT,87417
+dimacs,syngovia,false-optional,Save and Pause|Shutters On&Off,UNSAT,87458
+dimacs,syngovia,false-optional,Save and Pause|Visual Alignment,UNSAT,98083
+dimacs,syngovia,false-optional,Save and Pause|Automatic Registration,UNSAT,87750
+dimacs,syngovia,false-optional,Save and Pause|Bone Removal Body,UNSAT,103625
+dimacs,syngovia,false-optional,Save and Pause|Bone Removal Head,UNSAT,88166
+dimacs,syngovia,false-optional,Save and Pause|Bone Removal Auto,UNSAT,87500
+dimacs,syngovia,false-optional,Save and Pause|Lock Reference Lines,UNSAT,89166
+dimacs,syngovia,false-optional,Save and Pause|Bone Removal Leg,UNSAT,87458
+dimacs,syngovia,false-optional,Save and Pause|2D,UNSAT,87834
+dimacs,syngovia,false-optional,Save and Pause|VRT&MIP,UNSAT,87583
+dimacs,syngovia,false-optional,Save and Pause|MPR,UNSAT,87416
+dimacs,syngovia,false-optional,Save and Pause|MPR Thick,UNSAT,87208
+dimacs,syngovia,false-optional,Save and Pause|MPR&MPR,UNSAT,87375
+dimacs,syngovia,false-optional,Save and Pause|DRR,UNSAT,87917
+dimacs,syngovia,false-optional,Save and Pause|MIP,UNSAT,98917
+dimacs,syngovia,false-optional,Save and Pause|MIP Thin,UNSAT,87584
+dimacs,syngovia,false-optional,Save and Pause|MinIP Thin,UNSAT,87792
+dimacs,syngovia,false-optional,Save and Pause|VRT,UNSAT,88000
+dimacs,syngovia,false-optional,Save and Pause|VRT Thin,UNSAT,87750
+dimacs,syngovia,false-optional,Save and Pause|Cinematic VRT,UNSAT,88250
+dimacs,syngovia,false-optional,Save and Pause|VRT Gallery,UNSAT,89250
+dimacs,syngovia,false-optional,Save and Pause|ROI Polygonal,UNSAT,87667
+dimacs,syngovia,false-optional,Save and Pause|ROI Freehand,UNSAT,87541
+dimacs,syngovia,false-optional,Save and Pause|VOI Sphere,UNSAT,87875
+dimacs,syngovia,false-optional,Save and Pause|VOI Freehand,UNSAT,87792
+dimacs,syngovia,false-optional,Save and Pause|ROI Circle,UNSAT,87792
+dimacs,syngovia,false-optional,Save and Pause|Pixel Lens,UNSAT,89083
+dimacs,syngovia,false-optional,Save and Pause|Angle,UNSAT,87166
+dimacs,syngovia,false-optional,Save and Pause|Distance Polyline,UNSAT,87458
+dimacs,syngovia,false-optional,Save and Pause|Marker,UNSAT,87417
+dimacs,syngovia,false-optional,Save and Pause|Arrow,UNSAT,88125
+dimacs,syngovia,false-optional,Save and Pause|Text,UNSAT,87208
+dimacs,syngovia,false-optional,Save and Pause|Distance Line,UNSAT,89500
+dimacs,syngovia,false-optional,Save and Pause|Color LUT,UNSAT,89250
+dimacs,syngovia,false-optional,Save and Pause|Reset Windowing,UNSAT,91042
+dimacs,syngovia,false-optional,Save and Pause|Presets,UNSAT,95041
+dimacs,syngovia,false-optional,Save and Pause|Autoviews,UNSAT,91000
+dimacs,syngovia,false-optional,Save and Pause|More,UNSAT,120208
+dimacs,syngovia,false-optional,Save and Pause|Synch,UNSAT,110000
+dimacs,syngovia,false-optional,Save and Pause|Align,UNSAT,99916
+dimacs,syngovia,false-optional,Save and Pause|Align Timepoints,UNSAT,99917
+dimacs,syngovia,false-optional,Save and Pause|Full text,UNSAT,104417
+dimacs,syngovia,false-optional,Save and Pause|Custom text,UNSAT,98708
+dimacs,syngovia,false-optional,Save and Pause|Hide Lines,UNSAT,105875
+dimacs,syngovia,false-optional,Save and Pause|Print Image,UNSAT,98583
+dimacs,syngovia,false-optional,Save and Pause|Hide Graphics,UNSAT,98042
+dimacs,syngovia,false-optional,Save and Pause|Print Layout,UNSAT,106417
+dimacs,syngovia,false-optional,Save and Pause|Print Stack,UNSAT,98458
+dimacs,syngovia,false-optional,Save and Pause|select an icon from Favorite Tools,UNSAT,98667
+dimacs,syngovia,false-optional,"Save and Pause|NextStudy&
+PreviousStudy",UNSAT,105292
+dimacs,syngovia,false-optional,Save and Pause|Time curve,UNSAT,99042
+dimacs,syngovia,false-optional,Save and Pause|Time ROI,UNSAT,102833
+dimacs,syngovia,false-optional,Save and Pause|Define Vessel,UNSAT,108542
+dimacs,syngovia,false-optional,Save and Pause|New Combine,UNSAT,100041
+dimacs,syngovia,false-optional,Save and Pause|Show Vessel,UNSAT,98708
+dimacs,syngovia,false-optional,Save and Pause|Coronary Tree,UNSAT,99750
+dimacs,syngovia,false-optional,Save and Pause|Heart Isolation,UNSAT,100667
+dimacs,syngovia,false-optional,Save and Pause|Subtraction,UNSAT,100208
+dimacs,syngovia,false-optional,Save and Pause|Addition,UNSAT,99209
+dimacs,syngovia,false-optional,Save and Pause|Multiplication,UNSAT,101500
+dimacs,syngovia,false-optional,Save and Pause|Division,UNSAT,99709
+dimacs,syngovia,false-optional,Save and Pause|Arithmetic Mean,UNSAT,99375
+dimacs,syngovia,false-optional,Save and Pause|Motion Correction,UNSAT,101125
+dimacs,syngovia,false-optional,Save and Pause|ADC&b-value,UNSAT,99375
+dimacs,syngovia,false-optional,Save and Pause|2D Distortion Correction,UNSAT,104209
+dimacs,syngovia,false-optional,Save and Pause|Image Filter& Smooth,UNSAT,113125
+dimacs,syngovia,false-optional,Save and Pause|New Compose,UNSAT,112291
+dimacs,syngovia,false-optional,Save and Pause|CT Lung Change,UNSAT,98708
+dimacs,syngovia,false-optional,Save and Pause|Lung CAD,UNSAT,98833
+dimacs,syngovia,false-optional,Save and Pause|Assisted Perpendicular,UNSAT,98666
+dimacs,syngovia,false-optional,Save and Pause|select a tool from Tool Gallery,UNSAT,101041
+dimacs,syngovia,core,close,UNSAT,29041
+dimacs,syngovia,false-optional,close|Save as Series,UNSAT,95750
+dimacs,syngovia,false-optional,close|Edit Result,UNSAT,92958
+dimacs,syngovia,false-optional,close|Vascular Ranges,UNSAT,97000
+dimacs,syngovia,false-optional,close|Spine Ranges,UNSAT,88917
+dimacs,syngovia,false-optional,close|Curved Ranges,UNSAT,89042
+dimacs,syngovia,false-optional,close|Radial Ranges,UNSAT,94959
+dimacs,syngovia,false-optional,close|Radial Sliced Ranges,UNSAT,103667
+dimacs,syngovia,false-optional,close|Parallel Ranges,UNSAT,95250
+dimacs,syngovia,false-optional,close|Ranges,UNSAT,89083
+dimacs,syngovia,false-optional,close|Clip Box,UNSAT,87667
+dimacs,syngovia,false-optional,close|Clip Plane Slab,UNSAT,87500
+dimacs,syngovia,false-optional,close|Clip Plane,UNSAT,88792
+dimacs,syngovia,false-optional,close|Punch,UNSAT,87750
+dimacs,syngovia,false-optional,close|Anatomy Visualizer,UNSAT,87459
+dimacs,syngovia,false-optional,close|Region Growing,UNSAT,87625
+dimacs,syngovia,false-optional,close|Table Removal,UNSAT,87416
+dimacs,syngovia,false-optional,close|Bone Opacity,UNSAT,87208
+dimacs,syngovia,false-optional,close|Edit Bone Removal,UNSAT,87333
+dimacs,syngovia,false-optional,close|Structure Isolation,UNSAT,87667
+dimacs,syngovia,false-optional,close|Bone Removal Leg,UNSAT,87250
+dimacs,syngovia,false-optional,close|Bone Removal Body,UNSAT,87334
+dimacs,syngovia,false-optional,close|Bone Removal Head,UNSAT,87125
+dimacs,syngovia,false-optional,close|Bone Removal Auto,UNSAT,87167
+dimacs,syngovia,false-optional,close|Lock Reference Lines,UNSAT,88250
+dimacs,syngovia,false-optional,close|3D Reference Point,UNSAT,89791
+dimacs,syngovia,false-optional,close|Automatic Registration,UNSAT,95625
+dimacs,syngovia,false-optional,close|Visual Alignment,UNSAT,86916
+dimacs,syngovia,false-optional,close|Shutters On&Off,UNSAT,95959
+dimacs,syngovia,false-optional,close|Home Position,UNSAT,87875
+dimacs,syngovia,false-optional,close|Fit to Acquisition Size,UNSAT,94708
+dimacs,syngovia,false-optional,close|Fit to Segment,UNSAT,95208
+dimacs,syngovia,false-optional,close|Zoom&Pan,UNSAT,94292
+dimacs,syngovia,false-optional,close|Flip Vertical,UNSAT,90708
+dimacs,syngovia,false-optional,close|Flip Horizontal,UNSAT,88041
+dimacs,syngovia,false-optional,close|Rotate,UNSAT,94167
+dimacs,syngovia,false-optional,close|Correlated Cursors,UNSAT,98084
+dimacs,syngovia,false-optional,close|Windowing,UNSAT,87625
+dimacs,syngovia,false-optional,close|Movie,UNSAT,87666
+dimacs,syngovia,false-optional,close|Scroll,UNSAT,93000
+dimacs,syngovia,false-optional,close|2D,UNSAT,100667
+dimacs,syngovia,false-optional,close|VRT&MIP,UNSAT,88417
+dimacs,syngovia,false-optional,close|MPR,UNSAT,87500
+dimacs,syngovia,false-optional,close|MPR Thick,UNSAT,87833
+dimacs,syngovia,false-optional,close|MPR&MPR,UNSAT,87541
+dimacs,syngovia,false-optional,close|DRR,UNSAT,87792
+dimacs,syngovia,false-optional,close|MIP,UNSAT,88083
+dimacs,syngovia,false-optional,close|MIP Thin,UNSAT,87584
+dimacs,syngovia,false-optional,close|MinIP Thin,UNSAT,88958
+dimacs,syngovia,false-optional,close|VRT,UNSAT,88458
+dimacs,syngovia,false-optional,close|VRT Thin,UNSAT,89375
+dimacs,syngovia,false-optional,close|Cinematic VRT,UNSAT,87292
+dimacs,syngovia,false-optional,close|VRT Gallery,UNSAT,87667
+dimacs,syngovia,false-optional,close|ROI Polygonal,UNSAT,87667
+dimacs,syngovia,false-optional,close|ROI Freehand,UNSAT,87917
+dimacs,syngovia,false-optional,close|VOI Sphere,UNSAT,87750
+dimacs,syngovia,false-optional,close|VOI Freehand,UNSAT,87458
+dimacs,syngovia,false-optional,close|ROI Circle,UNSAT,89584
+dimacs,syngovia,false-optional,close|Pixel Lens,UNSAT,87542
+dimacs,syngovia,false-optional,close|Angle,UNSAT,89375
+dimacs,syngovia,false-optional,close|Distance Polyline,UNSAT,87667
+dimacs,syngovia,false-optional,close|Marker,UNSAT,87416
+dimacs,syngovia,false-optional,close|Arrow,UNSAT,89166
+dimacs,syngovia,false-optional,close|Text,UNSAT,88209
+dimacs,syngovia,false-optional,close|Distance Line,UNSAT,87875
+dimacs,syngovia,false-optional,close|Color LUT,UNSAT,88250
+dimacs,syngovia,false-optional,close|Reset Windowing,UNSAT,90083
+dimacs,syngovia,false-optional,close|Presets,UNSAT,88125
+dimacs,syngovia,false-optional,close|Autoviews,UNSAT,89583
+dimacs,syngovia,false-optional,close|More,UNSAT,107333
+dimacs,syngovia,false-optional,close|Synch,UNSAT,100792
+dimacs,syngovia,false-optional,close|Align,UNSAT,100792
+dimacs,syngovia,false-optional,close|Align Timepoints,UNSAT,98958
+dimacs,syngovia,false-optional,close|Full text,UNSAT,101042
+dimacs,syngovia,false-optional,close|Custom text,UNSAT,98833
+dimacs,syngovia,false-optional,close|Hide Lines,UNSAT,99416
+dimacs,syngovia,false-optional,close|Print Image,UNSAT,99666
+dimacs,syngovia,false-optional,close|Hide Graphics,UNSAT,100167
+dimacs,syngovia,false-optional,close|Print Layout,UNSAT,99125
+dimacs,syngovia,false-optional,close|Print Stack,UNSAT,100208
+dimacs,syngovia,false-optional,close|select an icon from Favorite Tools,UNSAT,98959
+dimacs,syngovia,false-optional,"close|NextStudy&
+PreviousStudy",UNSAT,100583
+dimacs,syngovia,false-optional,close|Time curve,UNSAT,98625
+dimacs,syngovia,false-optional,close|Time ROI,UNSAT,100541
+dimacs,syngovia,false-optional,close|Define Vessel,UNSAT,99583
+dimacs,syngovia,false-optional,close|New Combine,UNSAT,101584
+dimacs,syngovia,false-optional,close|Show Vessel,UNSAT,99250
+dimacs,syngovia,false-optional,close|Coronary Tree,UNSAT,101583
+dimacs,syngovia,false-optional,close|Heart Isolation,UNSAT,99791
+dimacs,syngovia,false-optional,close|Subtraction,UNSAT,101417
+dimacs,syngovia,false-optional,close|Addition,UNSAT,100209
+dimacs,syngovia,false-optional,close|Multiplication,UNSAT,100167
+dimacs,syngovia,false-optional,close|Division,UNSAT,99666
+dimacs,syngovia,false-optional,close|Arithmetic Mean,UNSAT,101541
+dimacs,syngovia,false-optional,close|Motion Correction,UNSAT,99625
+dimacs,syngovia,false-optional,close|ADC&b-value,UNSAT,99167
+dimacs,syngovia,false-optional,close|2D Distortion Correction,UNSAT,99417
+dimacs,syngovia,false-optional,close|Image Filter& Smooth,UNSAT,102167
+dimacs,syngovia,false-optional,close|New Compose,UNSAT,99875
+dimacs,syngovia,false-optional,close|CT Lung Change,UNSAT,99625
+dimacs,syngovia,false-optional,close|Lung CAD,UNSAT,98833
+dimacs,syngovia,false-optional,close|Assisted Perpendicular,UNSAT,101459
+dimacs,syngovia,false-optional,close|select a tool from Tool Gallery,UNSAT,101792
+dimacs,syngovia,core,Discard Changes,UNSAT,28500
+dimacs,syngovia,reachable,close,SAT,355458
+dimacs,syngovia,false-optional,Discard Changes|close,UNSAT,64250
+dimacs,syngovia,core,Save and Send,UNSAT,27791
+dimacs,syngovia,false-optional,Save and Send|Save as Series,UNSAT,97083
+dimacs,syngovia,false-optional,Save and Send|Edit Result,UNSAT,88834
+dimacs,syngovia,false-optional,Save and Send|Vascular Ranges,UNSAT,88958
+dimacs,syngovia,false-optional,Save and Send|Spine Ranges,UNSAT,88750
+dimacs,syngovia,false-optional,Save and Send|Curved Ranges,UNSAT,90458
+dimacs,syngovia,false-optional,Save and Send|Radial Ranges,UNSAT,88042
+dimacs,syngovia,false-optional,Save and Send|Radial Sliced Ranges,UNSAT,87833
+dimacs,syngovia,false-optional,Save and Send|Parallel Ranges,UNSAT,87500
+dimacs,syngovia,false-optional,Save and Send|Ranges,UNSAT,88250
+dimacs,syngovia,false-optional,Save and Send|Clip Box,UNSAT,89042
+dimacs,syngovia,false-optional,Save and Send|Clip Plane Slab,UNSAT,88500
+dimacs,syngovia,false-optional,Save and Send|Clip Plane,UNSAT,88375
+dimacs,syngovia,false-optional,Save and Send|Punch,UNSAT,87916
+dimacs,syngovia,false-optional,Save and Send|Anatomy Visualizer,UNSAT,89166
+dimacs,syngovia,false-optional,Save and Send|Bone Opacity,UNSAT,87667
+dimacs,syngovia,false-optional,Save and Send|Edit Bone Removal,UNSAT,88750
+dimacs,syngovia,false-optional,Save and Send|Structure Isolation,UNSAT,89958
+dimacs,syngovia,false-optional,Save and Send|Bone Removal Leg,UNSAT,95083
+dimacs,syngovia,false-optional,Save and Send|3D Reference Point,UNSAT,89208
+dimacs,syngovia,false-optional,Save and Send|Scroll,UNSAT,89250
+dimacs,syngovia,false-optional,Save and Send|Movie,UNSAT,98333
+dimacs,syngovia,false-optional,Save and Send|Windowing,UNSAT,96333
+dimacs,syngovia,false-optional,Save and Send|Correlated Cursors,UNSAT,88375
+dimacs,syngovia,false-optional,Save and Send|Rotate,UNSAT,100458
+dimacs,syngovia,false-optional,Save and Send|Flip Horizontal,UNSAT,97083
+dimacs,syngovia,false-optional,Save and Send|Flip Vertical,UNSAT,88042
+dimacs,syngovia,false-optional,Save and Send|Zoom&Pan,UNSAT,88000
+dimacs,syngovia,false-optional,Save and Send|Fit to Segment,UNSAT,90042
+dimacs,syngovia,false-optional,Save and Send|Home Position,UNSAT,88667
+dimacs,syngovia,false-optional,Save and Send|Shutters On&Off,UNSAT,88500
+dimacs,syngovia,false-optional,Save and Send|Fit to Acquisition Size,UNSAT,95875
+dimacs,syngovia,false-optional,Save and Send|Visual Alignment,UNSAT,87000
+dimacs,syngovia,false-optional,Save and Send|Automatic Registration,UNSAT,86833
+dimacs,syngovia,false-optional,Save and Send|Lock Reference Lines,UNSAT,96666
+dimacs,syngovia,false-optional,Save and Send|Bone Removal Auto,UNSAT,88834
+dimacs,syngovia,false-optional,Save and Send|Bone Removal Body,UNSAT,88459
+dimacs,syngovia,false-optional,Save and Send|Bone Removal Head,UNSAT,88625
+dimacs,syngovia,false-optional,Save and Send|2D,UNSAT,90333
+dimacs,syngovia,false-optional,Save and Send|VRT&MIP,UNSAT,90084
+dimacs,syngovia,false-optional,Save and Send|MPR,UNSAT,89500
+dimacs,syngovia,false-optional,Save and Send|MPR Thick,UNSAT,90542
+dimacs,syngovia,false-optional,Save and Send|MPR&MPR,UNSAT,88667
+dimacs,syngovia,false-optional,Save and Send|DRR,UNSAT,89875
+dimacs,syngovia,false-optional,Save and Send|MIP,UNSAT,98125
+dimacs,syngovia,false-optional,Save and Send|MIP Thin,UNSAT,89833
+dimacs,syngovia,false-optional,Save and Send|MinIP Thin,UNSAT,87334
+dimacs,syngovia,false-optional,Save and Send|VRT,UNSAT,89833
+dimacs,syngovia,false-optional,Save and Send|VRT Thin,UNSAT,88459
+dimacs,syngovia,false-optional,Save and Send|Cinematic VRT,UNSAT,88208
+dimacs,syngovia,false-optional,Save and Send|VRT Gallery,UNSAT,90166
+dimacs,syngovia,false-optional,Save and Send|ROI Polygonal,UNSAT,88750
+dimacs,syngovia,false-optional,Save and Send|ROI Freehand,UNSAT,88667
+dimacs,syngovia,false-optional,Save and Send|VOI Sphere,UNSAT,88709
+dimacs,syngovia,false-optional,Save and Send|VOI Freehand,UNSAT,87875
+dimacs,syngovia,false-optional,Save and Send|ROI Circle,UNSAT,89458
+dimacs,syngovia,false-optional,Save and Send|Pixel Lens,UNSAT,89167
+dimacs,syngovia,false-optional,Save and Send|Angle,UNSAT,89417
+dimacs,syngovia,false-optional,Save and Send|Distance Polyline,UNSAT,87667
+dimacs,syngovia,false-optional,Save and Send|Marker,UNSAT,87500
+dimacs,syngovia,false-optional,Save and Send|Arrow,UNSAT,87834
+dimacs,syngovia,false-optional,Save and Send|Text,UNSAT,89000
+dimacs,syngovia,false-optional,Save and Send|Distance Line,UNSAT,88333
+dimacs,syngovia,false-optional,Save and Send|Color LUT,UNSAT,89792
+dimacs,syngovia,false-optional,Save and Send|Reset Windowing,UNSAT,88000
+dimacs,syngovia,false-optional,Save and Send|Presets,UNSAT,87417
+dimacs,syngovia,false-optional,Save and Send|Autoviews,UNSAT,87667
+dimacs,syngovia,false-optional,Save and Send|More,UNSAT,126375
+dimacs,syngovia,false-optional,Save and Send|Synch,UNSAT,101583
+dimacs,syngovia,false-optional,Save and Send|Align,UNSAT,100834
+dimacs,syngovia,false-optional,Save and Send|Align Timepoints,UNSAT,100708
+dimacs,syngovia,false-optional,Save and Send|Full text,UNSAT,100458
+dimacs,syngovia,false-optional,Save and Send|Custom text,UNSAT,98958
+dimacs,syngovia,false-optional,Save and Send|Hide Lines,UNSAT,98709
+dimacs,syngovia,false-optional,Save and Send|Print Image,UNSAT,98583
+dimacs,syngovia,false-optional,Save and Send|Hide Graphics,UNSAT,98541
+dimacs,syngovia,false-optional,Save and Send|Print Layout,UNSAT,98416
+dimacs,syngovia,false-optional,Save and Send|Print Stack,UNSAT,99042
+dimacs,syngovia,false-optional,Save and Send|select an icon from Favorite Tools,UNSAT,100167
+dimacs,syngovia,false-optional,"Save and Send|NextStudy&
+PreviousStudy",UNSAT,99458
+dimacs,syngovia,false-optional,Save and Send|Time curve,UNSAT,100375
+dimacs,syngovia,false-optional,Save and Send|Time ROI,UNSAT,99084
+dimacs,syngovia,false-optional,Save and Send|Define Vessel,UNSAT,99375
+dimacs,syngovia,false-optional,Save and Send|New Combine,UNSAT,99459
+dimacs,syngovia,false-optional,Save and Send|Show Vessel,UNSAT,98416
+dimacs,syngovia,false-optional,Save and Send|Coronary Tree,UNSAT,100666
+dimacs,syngovia,false-optional,Save and Send|Heart Isolation,UNSAT,99375
+dimacs,syngovia,false-optional,Save and Send|Subtraction,UNSAT,102042
+dimacs,syngovia,false-optional,Save and Send|Addition,UNSAT,101292
+dimacs,syngovia,false-optional,Save and Send|Multiplication,UNSAT,99458
+dimacs,syngovia,false-optional,Save and Send|Division,UNSAT,99417
+dimacs,syngovia,false-optional,Save and Send|Arithmetic Mean,UNSAT,99292
+dimacs,syngovia,false-optional,Save and Send|Motion Correction,UNSAT,99375
+dimacs,syngovia,false-optional,Save and Send|ADC&b-value,UNSAT,99625
+dimacs,syngovia,false-optional,Save and Send|2D Distortion Correction,UNSAT,99500
+dimacs,syngovia,false-optional,Save and Send|Image Filter& Smooth,UNSAT,101125
+dimacs,syngovia,false-optional,Save and Send|New Compose,UNSAT,98834
+dimacs,syngovia,false-optional,Save and Send|CT Lung Change,UNSAT,98667
+dimacs,syngovia,false-optional,Save and Send|Lung CAD,UNSAT,98292
+dimacs,syngovia,false-optional,Save and Send|Assisted Perpendicular,UNSAT,98375
+dimacs,syngovia,false-optional,Save and Send|select a tool from Tool Gallery,UNSAT,98583
+dimacs,syngovia,core,MI Reading,SAT,497417
+dimacs,syngovia,false-optional,MI Reading|select workflow,SAT,325250
+dimacs,syngovia,hidden-unreachable,Single Sign On,UNSAT,49334
+dimacs,syngovia,hidden-dead-end,Single Sign On,UNSAT,108625
+dimacs,syngovia,hidden-unreachable,Client,UNSAT,42625
+dimacs,syngovia,hidden-dead-end,Client,UNSAT,108083
+dimacs,syngovia,hidden-unreachable,Server Selection,UNSAT,29334
+dimacs,syngovia,hidden-dead-end,Server Selection,UNSAT,253250
+dimacs,syngovia,hidden-unreachable,enter user name,UNSAT,49542
+dimacs,syngovia,hidden-dead-end,enter user name,UNSAT,111125
+dimacs,syngovia,hidden-unreachable,enter password,UNSAT,43417
+dimacs,syngovia,hidden-dead-end,enter password,UNSAT,107000
+dimacs,syngovia,hidden-unreachable,select domain,UNSAT,42083
+dimacs,syngovia,hidden-dead-end,select domain,UNSAT,106083
+dimacs,syngovia,hidden-unreachable,OK,UNSAT,43709
+dimacs,syngovia,hidden-dead-end,OK,UNSAT,105792
+dimacs,syngovia,hidden-unreachable,select the server from the list,UNSAT,27792
+dimacs,syngovia,hidden-dead-end,select the server from the list,UNSAT,90209
+dimacs,syngovia,hidden-unreachable,Set as home Server,UNSAT,29917
+dimacs,syngovia,hidden-dead-end,Set as home Server,UNSAT,88417
+dimacs,syngovia,hidden-unreachable,Patient,UNSAT,34375
+dimacs,syngovia,hidden-dead-end,Patient,UNSAT,91000
+dimacs,syngovia,hidden-unreachable,connect,UNSAT,28417
+dimacs,syngovia,hidden-dead-end,connect,UNSAT,88917
+dimacs,syngovia,hidden-unreachable,Configuration Panel,UNSAT,33250
+dimacs,syngovia,hidden-dead-end,Configuration Panel,UNSAT,90417
+dimacs,syngovia,hidden-unreachable,enter a server name OR IP address OR host name,UNSAT,27250
+dimacs,syngovia,hidden-dead-end,enter a server name OR IP address OR host name,UNSAT,89625
+dimacs,syngovia,hidden-unreachable,Close,UNSAT,32667
+dimacs,syngovia,hidden-dead-end,Close,UNSAT,90709
+dimacs,syngovia,hidden-unreachable,Enter search criteria in the Quick Search field,UNSAT,33750
+dimacs,syngovia,hidden-dead-end,Enter search criteria in the Quick Search field,UNSAT,90542
+dimacs,syngovia,hidden-unreachable,select study from Results list,UNSAT,32375
+dimacs,syngovia,hidden-dead-end,select study from Results list,UNSAT,91958
+dimacs,syngovia,hidden-unreachable,login with other credentials,UNSAT,44291
+dimacs,syngovia,hidden-dead-end,login with other credentials,UNSAT,104208
+dimacs,syngovia,hidden-unreachable,login with OS credentials,UNSAT,42958
+dimacs,syngovia,hidden-dead-end,login with OS credentials,UNSAT,104000
+dimacs,syngovia,hidden-unreachable,Online Help,UNSAT,33458
+dimacs,syngovia,hidden-dead-end,Online Help,UNSAT,95792
+dimacs,syngovia,hidden-unreachable,Minimize,UNSAT,40834
+dimacs,syngovia,hidden-dead-end,Minimize,UNSAT,95083
+dimacs,syngovia,hidden-unreachable,Save Work List,UNSAT,31875
+dimacs,syngovia,hidden-dead-end,Save Work List,UNSAT,91375
+dimacs,syngovia,hidden-unreachable,Create new Work List,UNSAT,32708
+dimacs,syngovia,hidden-dead-end,Create new Work List,UNSAT,91084
+dimacs,syngovia,hidden-unreachable,"More
+Filters",UNSAT,31833
+dimacs,syngovia,hidden-dead-end,"More
+Filters",UNSAT,90750
+dimacs,syngovia,hidden-unreachable,Create a Work List using the current filters,UNSAT,31833
+dimacs,syngovia,hidden-dead-end,Create a Work List using the current filters,UNSAT,89542
+dimacs,syngovia,hidden-unreachable,Available for all users,UNSAT,31792
+dimacs,syngovia,hidden-dead-end,Available for all users,UNSAT,89750
+dimacs,syngovia,hidden-unreachable,enter name of work list,UNSAT,32042
+dimacs,syngovia,hidden-dead-end,enter name of work list,UNSAT,90000
+dimacs,syngovia,hidden-unreachable,confirm,UNSAT,32458
+dimacs,syngovia,hidden-dead-end,confirm,UNSAT,91500
+dimacs,syngovia,hidden-unreachable,Search,UNSAT,32250
+dimacs,syngovia,hidden-dead-end,Search,UNSAT,91959
+dimacs,syngovia,hidden-unreachable,select series from Series list,UNSAT,32833
+dimacs,syngovia,hidden-dead-end,select series from Series list,UNSAT,91250
+dimacs,syngovia,hidden-unreachable,select instance from Instances list,UNSAT,32417
+dimacs,syngovia,hidden-dead-end,select instance from Instances list,UNSAT,89833
+dimacs,syngovia,hidden-unreachable,Open,UNSAT,32333
+dimacs,syngovia,hidden-dead-end,Open,UNSAT,92166
+dimacs,syngovia,hidden-unreachable,Open with,UNSAT,32292
+dimacs,syngovia,hidden-dead-end,Open with,UNSAT,89875
+dimacs,syngovia,hidden-unreachable,select workflow,UNSAT,32916
+dimacs,syngovia,hidden-dead-end,select workflow,UNSAT,90583
+dimacs,syngovia,hidden-unreachable,Print,UNSAT,33792
+dimacs,syngovia,hidden-dead-end,Print,UNSAT,90584
+dimacs,syngovia,hidden-unreachable,Import,UNSAT,31875
+dimacs,syngovia,hidden-dead-end,Import,UNSAT,91416
+dimacs,syngovia,hidden-unreachable,Export,UNSAT,33750
+dimacs,syngovia,hidden-dead-end,Export,UNSAT,91666
+dimacs,syngovia,hidden-unreachable,Correct,UNSAT,33042
+dimacs,syngovia,hidden-dead-end,Correct,UNSAT,91333
+dimacs,syngovia,hidden-unreachable,Delete,UNSAT,32208
+dimacs,syngovia,hidden-dead-end,Delete,UNSAT,90208
+dimacs,syngovia,hidden-unreachable,Enter search criteria in the search condition fields,UNSAT,34084
+dimacs,syngovia,hidden-dead-end,Enter search criteria in the search condition fields,UNSAT,91792
+dimacs,syngovia,hidden-unreachable,Add search condition field,UNSAT,32833
+dimacs,syngovia,hidden-dead-end,Add search condition field,UNSAT,91209
+dimacs,syngovia,hidden-unreachable,Remove search condition field,UNSAT,31833
+dimacs,syngovia,hidden-dead-end,Remove search condition field,UNSAT,90667
+dimacs,syngovia,hidden-unreachable,Abort search,UNSAT,32125
+dimacs,syngovia,hidden-dead-end,Abort search,UNSAT,90667
+dimacs,syngovia,hidden-unreachable,More Work Lists,UNSAT,31583
+dimacs,syngovia,hidden-dead-end,More Work Lists,UNSAT,90583
+dimacs,syngovia,hidden-unreachable,select a work list from work list bar,UNSAT,31625
+dimacs,syngovia,hidden-dead-end,select a work list from work list bar,UNSAT,92042
+dimacs,syngovia,hidden-unreachable,drag&drop from More work list menu,UNSAT,32375
+dimacs,syngovia,hidden-dead-end,drag&drop from More work list menu,UNSAT,91041
+dimacs,syngovia,hidden-unreachable,drag&drop to More work list menu,UNSAT,33000
+dimacs,syngovia,hidden-dead-end,drag&drop to More work list menu,UNSAT,90875
+dimacs,syngovia,hidden-unreachable,select a work list from More work list menu,UNSAT,31625
+dimacs,syngovia,hidden-dead-end,select a work list from More work list menu,UNSAT,90792
+dimacs,syngovia,hidden-unreachable,Delete the search criteria in the Quick Search field,UNSAT,31583
+dimacs,syngovia,hidden-dead-end,Delete the search criteria in the Quick Search field,UNSAT,90583
+dimacs,syngovia,hidden-unreachable,double-click to assign default workflow,UNSAT,32500
+dimacs,syngovia,hidden-dead-end,double-click to assign default workflow,UNSAT,90416
+dimacs,syngovia,hidden-unreachable,Asterisk to add to favorite workflows,UNSAT,33208
+dimacs,syngovia,hidden-dead-end,Asterisk to add to favorite workflows,UNSAT,94750
+dimacs,syngovia,hidden-unreachable,right click on the study,UNSAT,32416
+dimacs,syngovia,hidden-dead-end,right click on the study,UNSAT,95333
+dimacs,syngovia,hidden-unreachable,Assign Workflow,UNSAT,32375
+dimacs,syngovia,hidden-dead-end,Assign Workflow,UNSAT,92250
+dimacs,syngovia,hidden-unreachable,CT Reading,UNSAT,69542
+dimacs,syngovia,hidden-dead-end,CT Reading,UNSAT,115666
+dimacs,syngovia,hidden-unreachable,MR Reading,UNSAT,64667
+dimacs,syngovia,hidden-dead-end,MR Reading,UNSAT,111584
+dimacs,syngovia,hidden-unreachable,SPECT Reading,UNSAT,64875
+dimacs,syngovia,hidden-dead-end,SPECT Reading,UNSAT,110125
+dimacs,syngovia,hidden-unreachable,PET Reading,UNSAT,63917
+dimacs,syngovia,hidden-dead-end,PET Reading,UNSAT,109625
+dimacs,syngovia,hidden-unreachable,CR Reading,UNSAT,63916
+dimacs,syngovia,hidden-dead-end,CR Reading,UNSAT,110834
+dimacs,syngovia,hidden-unreachable,RF&XA Reading,UNSAT,63666
+dimacs,syngovia,hidden-dead-end,RF&XA Reading,UNSAT,109291
+dimacs,syngovia,hidden-unreachable,Ultrasound Reading,UNSAT,63500
+dimacs,syngovia,hidden-dead-end,Ultrasound Reading,UNSAT,108959
+dimacs,syngovia,hidden-unreachable,MG Reading,UNSAT,63209
+dimacs,syngovia,hidden-dead-end,MG Reading,UNSAT,110834
+dimacs,syngovia,hidden-unreachable,MM Reading,UNSAT,50000
+dimacs,syngovia,hidden-dead-end,MM Reading,UNSAT,117250
+dimacs,syngovia,hidden-unreachable,Batch Assign Workflow,UNSAT,32167
+dimacs,syngovia,hidden-dead-end,Batch Assign Workflow,UNSAT,94542
+dimacs,syngovia,hidden-unreachable,Switch Workflow,UNSAT,31917
+dimacs,syngovia,hidden-dead-end,Switch Workflow,UNSAT,91334
+dimacs,syngovia,hidden-unreachable,Patient Browser,UNSAT,31583
+dimacs,syngovia,hidden-dead-end,Patient Browser,UNSAT,90167
+dimacs,syngovia,hidden-unreachable,Drag data into Patient tab,UNSAT,34084
+dimacs,syngovia,hidden-dead-end,Drag data into Patient tab,UNSAT,90042
+dimacs,syngovia,hidden-unreachable,Add into Demo List,UNSAT,32792
+dimacs,syngovia,hidden-dead-end,Add into Demo List,UNSAT,92334
+dimacs,syngovia,hidden-unreachable,Information,UNSAT,62375
+dimacs,syngovia,hidden-dead-end,Information,UNSAT,111541
+dimacs,syngovia,hidden-unreachable,confirm info,UNSAT,58959
+dimacs,syngovia,hidden-dead-end,confirm info,UNSAT,103250
+dimacs,syngovia,hidden-unreachable,Layout Gallery,UNSAT,47875
+dimacs,syngovia,hidden-dead-end,Layout Gallery,UNSAT,101333
+dimacs,syngovia,hidden-unreachable,select a layout,UNSAT,32458
+dimacs,syngovia,hidden-dead-end,select a layout,UNSAT,99208
+dimacs,syngovia,hidden-unreachable,New Layout,UNSAT,62250
+dimacs,syngovia,hidden-dead-end,New Layout,UNSAT,109875
+dimacs,syngovia,hidden-unreachable,Save,UNSAT,54458
+dimacs,syngovia,hidden-dead-end,Save,UNSAT,110666
+dimacs,syngovia,hidden-unreachable,Edit Layout,UNSAT,58375
+dimacs,syngovia,hidden-dead-end,Edit Layout,UNSAT,108250
+dimacs,syngovia,hidden-unreachable,Save As,UNSAT,58875
+dimacs,syngovia,hidden-dead-end,Save As,UNSAT,108708
+dimacs,syngovia,hidden-unreachable,right click on layout,UNSAT,32500
+dimacs,syngovia,hidden-dead-end,right click on layout,UNSAT,93750
+dimacs,syngovia,hidden-unreachable,Rename Layout,UNSAT,34375
+dimacs,syngovia,hidden-dead-end,Rename Layout,UNSAT,92250
+dimacs,syngovia,hidden-unreachable,Series Panel,UNSAT,31917
+dimacs,syngovia,hidden-dead-end,Series Panel,UNSAT,95500
+dimacs,syngovia,hidden-unreachable,"Expand&Collapse
+Hierarchy",UNSAT,32000
+dimacs,syngovia,hidden-dead-end,"Expand&Collapse
+Hierarchy",UNSAT,90458
+dimacs,syngovia,hidden-unreachable,Change View,UNSAT,34041
+dimacs,syngovia,hidden-dead-end,Change View,UNSAT,88042
+dimacs,syngovia,hidden-unreachable,Expand&Collapse Series Panel,UNSAT,32292
+dimacs,syngovia,hidden-dead-end,Expand&Collapse Series Panel,UNSAT,87708
+dimacs,syngovia,hidden-unreachable,Add Study,UNSAT,31875
+dimacs,syngovia,hidden-dead-end,Add Study,UNSAT,89417
+dimacs,syngovia,hidden-unreachable,Search Study,UNSAT,32083
+dimacs,syngovia,hidden-dead-end,Search Study,UNSAT,87583
+dimacs,syngovia,hidden-unreachable,Select Study,UNSAT,31917
+dimacs,syngovia,hidden-dead-end,Select Study,UNSAT,88417
+dimacs,syngovia,hidden-unreachable,Load Data,UNSAT,34833
+dimacs,syngovia,hidden-dead-end,Load Data,UNSAT,86958
+dimacs,syngovia,hidden-unreachable,Select Series,UNSAT,37375
+dimacs,syngovia,hidden-dead-end,Select Series,UNSAT,90208
+dimacs,syngovia,hidden-unreachable,Drag the series into a segment,UNSAT,32833
+dimacs,syngovia,hidden-dead-end,Drag the series into a segment,UNSAT,87292
+dimacs,syngovia,hidden-unreachable,Right-click on Series Panel,UNSAT,39916
+dimacs,syngovia,hidden-dead-end,Right-click on Series Panel,UNSAT,86750
+dimacs,syngovia,hidden-unreachable,Insert before,UNSAT,33833
+dimacs,syngovia,hidden-dead-end,Insert before,UNSAT,87291
+dimacs,syngovia,hidden-unreachable,Replace,UNSAT,44709
+dimacs,syngovia,hidden-dead-end,Replace,UNSAT,88792
+dimacs,syngovia,hidden-unreachable,Favorite Tools Panel,UNSAT,49583
+dimacs,syngovia,hidden-dead-end,Favorite Tools Panel,UNSAT,107084
+dimacs,syngovia,hidden-unreachable,More,UNSAT,53750
+dimacs,syngovia,hidden-dead-end,More,UNSAT,101250
+dimacs,syngovia,hidden-unreachable,drag icon to the Favorite Tools Panel,UNSAT,48500
+dimacs,syngovia,hidden-dead-end,drag icon to the Favorite Tools Panel,UNSAT,102000
+dimacs,syngovia,hidden-unreachable,right-click on icon,UNSAT,54083
+dimacs,syngovia,hidden-dead-end,right-click on icon,UNSAT,99750
+dimacs,syngovia,hidden-unreachable,Add to Favorites,UNSAT,52750
+dimacs,syngovia,hidden-dead-end,Add to Favorites,UNSAT,98959
+dimacs,syngovia,hidden-unreachable,right-click on favorite icon,UNSAT,45792
+dimacs,syngovia,hidden-dead-end,right-click on favorite icon,UNSAT,101208
+dimacs,syngovia,hidden-unreachable,Remove from Favorites,UNSAT,53041
+dimacs,syngovia,hidden-dead-end,Remove from Favorites,UNSAT,99209
+dimacs,syngovia,hidden-unreachable,select image segment(s),UNSAT,32167
+dimacs,syngovia,hidden-dead-end,select image segment(s),UNSAT,95583
+dimacs,syngovia,hidden-unreachable,top right corner menu,UNSAT,35958
+dimacs,syngovia,hidden-dead-end,top right corner menu,UNSAT,94625
+dimacs,syngovia,hidden-unreachable,Tool Gallery,UNSAT,46125
+dimacs,syngovia,hidden-dead-end,Tool Gallery,UNSAT,107084
+dimacs,syngovia,hidden-unreachable,"NextStudy&
+PreviousStudy",UNSAT,46375
+dimacs,syngovia,hidden-dead-end,"NextStudy&
+PreviousStudy",UNSAT,101166
+dimacs,syngovia,hidden-unreachable,Synch,UNSAT,45125
+dimacs,syngovia,hidden-dead-end,Synch,UNSAT,100875
+dimacs,syngovia,hidden-unreachable,Align,UNSAT,45417
+dimacs,syngovia,hidden-dead-end,Align,UNSAT,99167
+dimacs,syngovia,hidden-unreachable,Align Timepoints,UNSAT,45375
+dimacs,syngovia,hidden-dead-end,Align Timepoints,UNSAT,98625
+dimacs,syngovia,hidden-unreachable,VOI Freehand,UNSAT,33916
+dimacs,syngovia,hidden-dead-end,VOI Freehand,UNSAT,94250
+dimacs,syngovia,hidden-unreachable,VOI Sphere,UNSAT,32416
+dimacs,syngovia,hidden-dead-end,VOI Sphere,UNSAT,90375
+dimacs,syngovia,hidden-unreachable,Distance Line,UNSAT,32041
+dimacs,syngovia,hidden-dead-end,Distance Line,UNSAT,88333
+dimacs,syngovia,hidden-unreachable,ROI Circle,UNSAT,34458
+dimacs,syngovia,hidden-dead-end,ROI Circle,UNSAT,87583
+dimacs,syngovia,hidden-unreachable,Pixel Lens,UNSAT,31875
+dimacs,syngovia,hidden-dead-end,Pixel Lens,UNSAT,87542
+dimacs,syngovia,hidden-unreachable,Text,UNSAT,32250
+dimacs,syngovia,hidden-dead-end,Text,UNSAT,87708
+dimacs,syngovia,hidden-unreachable,Marker,UNSAT,32000
+dimacs,syngovia,hidden-dead-end,Marker,UNSAT,87375
+dimacs,syngovia,hidden-unreachable,Angle,UNSAT,32542
+dimacs,syngovia,hidden-dead-end,Angle,UNSAT,90583
+dimacs,syngovia,hidden-unreachable,Arrow,UNSAT,32250
+dimacs,syngovia,hidden-dead-end,Arrow,UNSAT,89250
+dimacs,syngovia,hidden-unreachable,Distance Polyline,UNSAT,32000
+dimacs,syngovia,hidden-dead-end,Distance Polyline,UNSAT,87584
+dimacs,syngovia,hidden-unreachable,ROI Freehand,UNSAT,31792
+dimacs,syngovia,hidden-dead-end,ROI Freehand,UNSAT,99583
+dimacs,syngovia,hidden-unreachable,ROI Polygonal,UNSAT,32125
+dimacs,syngovia,hidden-dead-end,ROI Polygonal,UNSAT,87042
+dimacs,syngovia,hidden-unreachable,top left corner menu,UNSAT,32250
+dimacs,syngovia,hidden-dead-end,top left corner menu,UNSAT,91542
+dimacs,syngovia,hidden-unreachable,Movie,UNSAT,33833
+dimacs,syngovia,hidden-dead-end,Movie,UNSAT,89959
+dimacs,syngovia,hidden-unreachable,Zoom&Pan,UNSAT,32500
+dimacs,syngovia,hidden-dead-end,Zoom&Pan,UNSAT,87583
+dimacs,syngovia,hidden-unreachable,Windowing,UNSAT,34083
+dimacs,syngovia,hidden-dead-end,Windowing,UNSAT,87417
+dimacs,syngovia,hidden-unreachable,Fit to Segment,UNSAT,31625
+dimacs,syngovia,hidden-dead-end,Fit to Segment,UNSAT,89250
+dimacs,syngovia,hidden-unreachable,3D Reference Point,UNSAT,32250
+dimacs,syngovia,hidden-dead-end,3D Reference Point,UNSAT,87542
+dimacs,syngovia,hidden-unreachable,Bone Removal Leg,UNSAT,31959
+dimacs,syngovia,hidden-dead-end,Bone Removal Leg,UNSAT,88958
+dimacs,syngovia,hidden-unreachable,Lock Reference Lines,UNSAT,32542
+dimacs,syngovia,hidden-dead-end,Lock Reference Lines,UNSAT,87417
+dimacs,syngovia,hidden-unreachable,Bone Removal Auto,UNSAT,32459
+dimacs,syngovia,hidden-dead-end,Bone Removal Auto,UNSAT,87375
+dimacs,syngovia,hidden-unreachable,Structure Isolation,UNSAT,44000
+dimacs,syngovia,hidden-dead-end,Structure Isolation,UNSAT,87125
+dimacs,syngovia,hidden-unreachable,Scroll,UNSAT,32000
+dimacs,syngovia,hidden-dead-end,Scroll,UNSAT,87417
+dimacs,syngovia,hidden-unreachable,Edit Bone Removal,UNSAT,32625
+dimacs,syngovia,hidden-dead-end,Edit Bone Removal,UNSAT,91792
+dimacs,syngovia,hidden-unreachable,Bone Removal Head,UNSAT,34416
+dimacs,syngovia,hidden-dead-end,Bone Removal Head,UNSAT,87375
+dimacs,syngovia,hidden-unreachable,Bone Opacity,UNSAT,32334
+dimacs,syngovia,hidden-dead-end,Bone Opacity,UNSAT,86958
+dimacs,syngovia,hidden-unreachable,Bone Removal Body,UNSAT,40750
+dimacs,syngovia,hidden-dead-end,Bone Removal Body,UNSAT,87166
+dimacs,syngovia,hidden-unreachable,Fit to Acquisition Size,UNSAT,32542
+dimacs,syngovia,hidden-dead-end,Fit to Acquisition Size,UNSAT,96958
+dimacs,syngovia,hidden-unreachable,Rotate,UNSAT,32791
+dimacs,syngovia,hidden-dead-end,Rotate,UNSAT,86291
+dimacs,syngovia,hidden-unreachable,Correlated Cursors,UNSAT,43375
+dimacs,syngovia,hidden-dead-end,Correlated Cursors,UNSAT,96875
+dimacs,syngovia,hidden-unreachable,Flip Vertical,UNSAT,43042
+dimacs,syngovia,hidden-dead-end,Flip Vertical,UNSAT,87959
+dimacs,syngovia,hidden-unreachable,Flip Horizontal,UNSAT,33750
+dimacs,syngovia,hidden-dead-end,Flip Horizontal,UNSAT,87792
+dimacs,syngovia,hidden-unreachable,bottom left corner menu,UNSAT,32209
+dimacs,syngovia,hidden-dead-end,bottom left corner menu,UNSAT,90500
+dimacs,syngovia,hidden-unreachable,Cinematic VRT,UNSAT,32750
+dimacs,syngovia,hidden-dead-end,Cinematic VRT,UNSAT,88542
+dimacs,syngovia,hidden-unreachable,VRT&MIP,UNSAT,32208
+dimacs,syngovia,hidden-dead-end,VRT&MIP,UNSAT,87417
+dimacs,syngovia,hidden-unreachable,MPR&MPR,UNSAT,32542
+dimacs,syngovia,hidden-dead-end,MPR&MPR,UNSAT,87792
+dimacs,syngovia,hidden-unreachable,MinIP Thin,UNSAT,32625
+dimacs,syngovia,hidden-dead-end,MinIP Thin,UNSAT,87292
+dimacs,syngovia,hidden-unreachable,MIP Thin,UNSAT,32375
+dimacs,syngovia,hidden-dead-end,MIP Thin,UNSAT,87792
+dimacs,syngovia,hidden-unreachable,MPR Thick,UNSAT,32375
+dimacs,syngovia,hidden-dead-end,MPR Thick,UNSAT,89333
+dimacs,syngovia,hidden-unreachable,MPR,UNSAT,32666
+dimacs,syngovia,hidden-dead-end,MPR,UNSAT,90500
+dimacs,syngovia,hidden-unreachable,MIP,UNSAT,31958
+dimacs,syngovia,hidden-dead-end,MIP,UNSAT,87292
+dimacs,syngovia,hidden-unreachable,2D,UNSAT,32250
+dimacs,syngovia,hidden-dead-end,2D,UNSAT,87458
+dimacs,syngovia,hidden-unreachable,DRR,UNSAT,32333
+dimacs,syngovia,hidden-dead-end,DRR,UNSAT,89000
+dimacs,syngovia,hidden-unreachable,VRT,UNSAT,34333
+dimacs,syngovia,hidden-dead-end,VRT,UNSAT,87459
+dimacs,syngovia,hidden-unreachable,VRT Thin,UNSAT,32333
+dimacs,syngovia,hidden-dead-end,VRT Thin,UNSAT,89833
+dimacs,syngovia,hidden-unreachable,VRT Gallery,UNSAT,33958
+dimacs,syngovia,hidden-dead-end,VRT Gallery,UNSAT,87083
+dimacs,syngovia,hidden-unreachable,bottom right corner menu,UNSAT,32334
+dimacs,syngovia,hidden-dead-end,bottom right corner menu,UNSAT,88000
+dimacs,syngovia,hidden-unreachable,Autoviews,UNSAT,42291
+dimacs,syngovia,hidden-dead-end,Autoviews,UNSAT,88417
+dimacs,syngovia,hidden-unreachable,Presets,UNSAT,41583
+dimacs,syngovia,hidden-dead-end,Presets,UNSAT,87833
+dimacs,syngovia,hidden-unreachable,Color LUT,UNSAT,32500
+dimacs,syngovia,hidden-dead-end,Color LUT,UNSAT,87250
+dimacs,syngovia,hidden-unreachable,Reset Windowing,UNSAT,37458
+dimacs,syngovia,hidden-dead-end,Reset Windowing,UNSAT,88917
+dimacs,syngovia,hidden-unreachable,Home Position,UNSAT,51125
+dimacs,syngovia,hidden-dead-end,Home Position,UNSAT,87667
+dimacs,syngovia,hidden-unreachable,Shutters On&Off,UNSAT,31833
+dimacs,syngovia,hidden-dead-end,Shutters On&Off,UNSAT,92875
+dimacs,syngovia,hidden-unreachable,Visual Alignment,UNSAT,33167
+dimacs,syngovia,hidden-dead-end,Visual Alignment,UNSAT,94958
+dimacs,syngovia,hidden-unreachable,Automatic Registration,UNSAT,32458
+dimacs,syngovia,hidden-dead-end,Automatic Registration,UNSAT,87792
+dimacs,syngovia,hidden-unreachable,Table Removal,UNSAT,34125
+dimacs,syngovia,hidden-dead-end,Table Removal,UNSAT,98000
+dimacs,syngovia,hidden-unreachable,Region Growing,UNSAT,47375
+dimacs,syngovia,hidden-dead-end,Region Growing,UNSAT,88208
+dimacs,syngovia,hidden-unreachable,Anatomy Visualizer,UNSAT,32625
+dimacs,syngovia,hidden-dead-end,Anatomy Visualizer,UNSAT,87333
+dimacs,syngovia,hidden-unreachable,Punch,UNSAT,41500
+dimacs,syngovia,hidden-dead-end,Punch,UNSAT,89125
+dimacs,syngovia,hidden-unreachable,Clip Plane,UNSAT,34167
+dimacs,syngovia,hidden-dead-end,Clip Plane,UNSAT,87625
+dimacs,syngovia,hidden-unreachable,Clip Plane Slab,UNSAT,41584
+dimacs,syngovia,hidden-dead-end,Clip Plane Slab,UNSAT,89000
+dimacs,syngovia,hidden-unreachable,Clip Box,UNSAT,32541
+dimacs,syngovia,hidden-dead-end,Clip Box,UNSAT,87333
+dimacs,syngovia,hidden-unreachable,Ranges,UNSAT,32083
+dimacs,syngovia,hidden-dead-end,Ranges,UNSAT,86917
+dimacs,syngovia,hidden-unreachable,Parallel Ranges,UNSAT,34292
+dimacs,syngovia,hidden-dead-end,Parallel Ranges,UNSAT,87167
+dimacs,syngovia,hidden-unreachable,Radial Sliced Ranges,UNSAT,42250
+dimacs,syngovia,hidden-dead-end,Radial Sliced Ranges,UNSAT,89208
+dimacs,syngovia,hidden-unreachable,Radial Ranges,UNSAT,32542
+dimacs,syngovia,hidden-dead-end,Radial Ranges,UNSAT,88000
+dimacs,syngovia,hidden-unreachable,Curved Ranges,UNSAT,41709
+dimacs,syngovia,hidden-dead-end,Curved Ranges,UNSAT,87083
+dimacs,syngovia,hidden-unreachable,Spine Ranges,UNSAT,32083
+dimacs,syngovia,hidden-dead-end,Spine Ranges,UNSAT,87500
+dimacs,syngovia,hidden-unreachable,Vascular Ranges,UNSAT,32292
+dimacs,syngovia,hidden-dead-end,Vascular Ranges,UNSAT,87459
+dimacs,syngovia,hidden-unreachable,Edit Result,UNSAT,32167
+dimacs,syngovia,hidden-dead-end,Edit Result,UNSAT,87083
+dimacs,syngovia,hidden-unreachable,Save as Series,UNSAT,44167
+dimacs,syngovia,hidden-dead-end,Save as Series,UNSAT,87542
+dimacs,syngovia,hidden-unreachable,Custom text,UNSAT,47333
+dimacs,syngovia,hidden-dead-end,Custom text,UNSAT,105250
+dimacs,syngovia,hidden-unreachable,Full text,UNSAT,57375
+dimacs,syngovia,hidden-dead-end,Full text,UNSAT,101208
+dimacs,syngovia,hidden-unreachable,Hide Lines,UNSAT,49083
+dimacs,syngovia,hidden-dead-end,Hide Lines,UNSAT,99334
+dimacs,syngovia,hidden-unreachable,Time curve,UNSAT,52083
+dimacs,syngovia,hidden-dead-end,Time curve,UNSAT,101083
+dimacs,syngovia,hidden-unreachable,Time ROI,UNSAT,46000
+dimacs,syngovia,hidden-dead-end,Time ROI,UNSAT,101417
+dimacs,syngovia,hidden-unreachable,Define Vessel,UNSAT,54333
+dimacs,syngovia,hidden-dead-end,Define Vessel,UNSAT,99959
+dimacs,syngovia,hidden-unreachable,Show Vessel,UNSAT,46292
+dimacs,syngovia,hidden-dead-end,Show Vessel,UNSAT,98209
+dimacs,syngovia,hidden-unreachable,Heart Isolation,UNSAT,54875
+dimacs,syngovia,hidden-dead-end,Heart Isolation,UNSAT,99541
+dimacs,syngovia,hidden-unreachable,Coronary Tree,UNSAT,46541
+dimacs,syngovia,hidden-dead-end,Coronary Tree,UNSAT,99250
+dimacs,syngovia,hidden-unreachable,Assisted Perpendicular,UNSAT,47542
+dimacs,syngovia,hidden-dead-end,Assisted Perpendicular,UNSAT,98625
+dimacs,syngovia,hidden-unreachable,Division,UNSAT,50666
+dimacs,syngovia,hidden-dead-end,Division,UNSAT,99667
+dimacs,syngovia,hidden-unreachable,Subtraction,UNSAT,46542
+dimacs,syngovia,hidden-dead-end,Subtraction,UNSAT,100000
+dimacs,syngovia,hidden-unreachable,Addition,UNSAT,58792
+dimacs,syngovia,hidden-dead-end,Addition,UNSAT,99958
+dimacs,syngovia,hidden-unreachable,Multiplication,UNSAT,50375
+dimacs,syngovia,hidden-dead-end,Multiplication,UNSAT,99583
+dimacs,syngovia,hidden-unreachable,2D Distortion Correction,UNSAT,55125
+dimacs,syngovia,hidden-dead-end,2D Distortion Correction,UNSAT,99166
+dimacs,syngovia,hidden-unreachable,Arithmetic Mean,UNSAT,47083
+dimacs,syngovia,hidden-dead-end,Arithmetic Mean,UNSAT,99667
+dimacs,syngovia,hidden-unreachable,Motion Correction,UNSAT,48458
+dimacs,syngovia,hidden-dead-end,Motion Correction,UNSAT,99375
+dimacs,syngovia,hidden-unreachable,ADC&b-value,UNSAT,56167
+dimacs,syngovia,hidden-dead-end,ADC&b-value,UNSAT,100750
+dimacs,syngovia,hidden-unreachable,Lung CAD,UNSAT,46083
+dimacs,syngovia,hidden-dead-end,Lung CAD,UNSAT,99500
+dimacs,syngovia,hidden-unreachable,Image Filter& Smooth,UNSAT,54459
+dimacs,syngovia,hidden-dead-end,Image Filter& Smooth,UNSAT,101292
+dimacs,syngovia,hidden-unreachable,New Compose,UNSAT,47667
+dimacs,syngovia,hidden-dead-end,New Compose,UNSAT,101875
+dimacs,syngovia,hidden-unreachable,CT Lung Change,UNSAT,48375
+dimacs,syngovia,hidden-dead-end,CT Lung Change,UNSAT,98917
+dimacs,syngovia,hidden-unreachable,New Combine,UNSAT,46584
+dimacs,syngovia,hidden-dead-end,New Combine,UNSAT,99000
+dimacs,syngovia,hidden-unreachable,Print Image,UNSAT,61541
+dimacs,syngovia,hidden-dead-end,Print Image,UNSAT,99375
+dimacs,syngovia,hidden-unreachable,Print Layout,UNSAT,54625
+dimacs,syngovia,hidden-dead-end,Print Layout,UNSAT,99084
+dimacs,syngovia,hidden-unreachable,Print Stack,UNSAT,45333
+dimacs,syngovia,hidden-dead-end,Print Stack,UNSAT,98667
+dimacs,syngovia,hidden-unreachable,Hide Graphics,UNSAT,45834
+dimacs,syngovia,hidden-dead-end,Hide Graphics,UNSAT,98875
+dimacs,syngovia,hidden-unreachable,select an icon from Favorite Tools,UNSAT,56375
+dimacs,syngovia,hidden-dead-end,select an icon from Favorite Tools,UNSAT,100583
+dimacs,syngovia,hidden-unreachable,select a tool from Tool Gallery,UNSAT,54916
+dimacs,syngovia,hidden-dead-end,select a tool from Tool Gallery,UNSAT,99375
+dimacs,syngovia,hidden-unreachable,LayoutGallery icon,UNSAT,32584
+dimacs,syngovia,hidden-dead-end,LayoutGallery icon,UNSAT,96292
+dimacs,syngovia,hidden-unreachable,Findings Panel,UNSAT,48750
+dimacs,syngovia,hidden-dead-end,Findings Panel,UNSAT,105833
+dimacs,syngovia,hidden-unreachable,create a non-measurement finding,UNSAT,45583
+dimacs,syngovia,hidden-dead-end,create a non-measurement finding,UNSAT,106792
+dimacs,syngovia,hidden-unreachable,select finding type,UNSAT,57791
+dimacs,syngovia,hidden-dead-end,select finding type,UNSAT,116250
+dimacs,syngovia,hidden-unreachable,draw the measurements,UNSAT,45667
+dimacs,syngovia,hidden-dead-end,draw the measurements,UNSAT,99458
+dimacs,syngovia,hidden-unreachable,create measurements,UNSAT,47083
+dimacs,syngovia,hidden-dead-end,create measurements,UNSAT,99000
+dimacs,syngovia,hidden-unreachable,create a finding,UNSAT,45875
+dimacs,syngovia,hidden-dead-end,create a finding,UNSAT,98708
+dimacs,syngovia,hidden-unreachable,assign finding type,UNSAT,47417
+dimacs,syngovia,hidden-dead-end,assign finding type,UNSAT,98208
+dimacs,syngovia,hidden-unreachable,specify the findings attributes,UNSAT,46042
+dimacs,syngovia,hidden-dead-end,specify the findings attributes,UNSAT,109750
+dimacs,syngovia,hidden-unreachable,"export
+findings",UNSAT,63208
+dimacs,syngovia,hidden-dead-end,"export
+findings",UNSAT,101625
+dimacs,syngovia,hidden-unreachable,Findings Navigator,UNSAT,69125
+dimacs,syngovia,hidden-dead-end,Findings Navigator,UNSAT,109667
+dimacs,syngovia,hidden-unreachable,review findings,UNSAT,59375
+dimacs,syngovia,hidden-dead-end,review findings,UNSAT,113167
+dimacs,syngovia,hidden-unreachable,modify findings,UNSAT,59042
+dimacs,syngovia,hidden-dead-end,modify findings,UNSAT,102459
+dimacs,syngovia,hidden-unreachable,include findings in the report,UNSAT,58791
+dimacs,syngovia,hidden-dead-end,include findings in the report,UNSAT,102916
+dimacs,syngovia,hidden-unreachable,Save and Pause,UNSAT,51625
+dimacs,syngovia,hidden-dead-end,Save and Pause,UNSAT,71750
+dimacs,syngovia,hidden-unreachable,close,UNSAT,39916
+dimacs,syngovia,hidden-dead-end,close,UNSAT,69250
+dimacs,syngovia,hidden-unreachable,Discard Changes,UNSAT,39250
+dimacs,syngovia,hidden-dead-end,Discard Changes,UNSAT,56292
+dimacs,syngovia,hidden-unreachable,Save and Send,UNSAT,39084
+dimacs,syngovia,hidden-dead-end,Save and Send,UNSAT,64083
+dimacs,syngovia,hidden-unreachable,MI Reading,UNSAT,68167
+dimacs,syngovia,hidden-dead-end,MI Reading,UNSAT,120500
+dimacs,syngovia,no-complete-sequence,[,UNSAT,30083

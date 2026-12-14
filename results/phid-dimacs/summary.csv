@@ -1,0 +1,9 @@
+phid_source,model,vertices,edges,phid_variables,concrete_variables,phid_clauses,solver_variables,solver_clauses,cardinality_constraints,configurations,products,dead_events,dead_edges,false_optional,false_optional_core,hidden_unreachable,hidden_dead_end,no_complete_sequence,contained,core,witnesses_verified,questions,load_ms,build_ms,analysis_ms,repetitions
+dimacs,SVM,15,21,6,4,8,138,241,22,12,12,0,0,6,0,0,0,0,0,0,0,97,64.0,0.226,4.860,11
+dimacs,eMail,19,35,8,6,9,192,364,28,60,24,0,0,10,7,0,0,0,0,7,0,146,17.3,0.235,5.693,11
+dimacs,Elevator,21,80,12,9,24,298,706,64,42,42,0,0,9,7,0,0,0,0,7,0,207,12.2,0.242,9.954,11
+dimacs,BankAccount,44,62,18,15,33,406,727,30,504,504,0,0,27,9,0,0,0,0,9,0,300,6.6,0.267,15.400,11
+dimacs,StudentAttendance,50,96,27,20,65,519,1033,102,2664,2664,0,0,26,6,0,0,0,0,6,0,405,7.8,0.306,24.735,11
+dimacs,syngovia,224,642,64,48,196,2692,6030,388,47970,219,0,0,185,143,0,0,0,0,143,0,2199,16.2,1.447,440.431,11
+dimacs,Tesla,69,274,65,53,217,1027,2545,182,428544,428544,0,1,17,17,0,0,0,0,17,0,664,9.8,0.602,86.085,11
+dimacs,HockertyShirts,275,644,255,236,14011,3193,20165,238,,,0,1,42,42,51,185,1,0,42,237,2254,35.2,2.141,856.522,11

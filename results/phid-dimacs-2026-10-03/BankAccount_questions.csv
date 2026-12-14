@@ -1,0 +1,301 @@
+phid_source,model,kind,element,answer,nanos
+dimacs,BankAccount,dead-event,get balance,SAT,79584
+dimacs,BankAccount,dead-event,select deposit,SAT,84375
+dimacs,BankAccount,dead-event,put money,SAT,80708
+dimacs,BankAccount,dead-event,enter deposit amount,SAT,80666
+dimacs,BankAccount,dead-event,select withdraw,SAT,83792
+dimacs,BankAccount,dead-event,take money,SAT,81709
+dimacs,BankAccount,dead-event,enter withdraw amount,SAT,84125
+dimacs,BankAccount,dead-event,cancel withdraw,SAT,81792
+dimacs,BankAccount,dead-event,confirm daily limit excess,SAT,84125
+dimacs,BankAccount,dead-event,enter daily withdraw limit,SAT,85959
+dimacs,BankAccount,dead-event,confirm overdraft limit excess,SAT,70125
+dimacs,BankAccount,dead-event,enter overdraft limit,SAT,86292
+dimacs,BankAccount,dead-event,cancel deposit,SAT,83916
+dimacs,BankAccount,dead-event,enter a credit amount,SAT,77750
+dimacs,BankAccount,dead-event,confirm credit amount,SAT,80042
+dimacs,BankAccount,dead-event,request an interest rate,SAT,82792
+dimacs,BankAccount,dead-event,confirm interest rate,SAT,77834
+dimacs,BankAccount,dead-event,enter days left,SAT,75958
+dimacs,BankAccount,dead-event,get estimated interest for days left,SAT,76000
+dimacs,BankAccount,dead-event,open account,SAT,78125
+dimacs,BankAccount,dead-event,select currency,SAT,78916
+dimacs,BankAccount,dead-event,TL,SAT,79750
+dimacs,BankAccount,dead-event,EUR,SAT,82208
+dimacs,BankAccount,dead-event,USD,SAT,79584
+dimacs,BankAccount,dead-event,update profile,SAT,83125
+dimacs,BankAccount,dead-event,update contact information,SAT,75333
+dimacs,BankAccount,dead-event,update preferences,SAT,78917
+dimacs,BankAccount,dead-event,save contact information changes,SAT,75250
+dimacs,BankAccount,dead-event,transfer money,SAT,79916
+dimacs,BankAccount,dead-event,enter receiver's IBAN,SAT,74917
+dimacs,BankAccount,dead-event,enter amount,SAT,76333
+dimacs,BankAccount,dead-event,select transfer type,SAT,75000
+dimacs,BankAccount,dead-event,view transfer details,SAT,74458
+dimacs,BankAccount,dead-event,confirm transfer,SAT,75125
+dimacs,BankAccount,dead-event,save preference changes,SAT,80791
+dimacs,BankAccount,dead-event,confirm daily withdraw limit,SAT,76042
+dimacs,BankAccount,dead-event,confirm overdraft limit,SAT,78292
+dimacs,BankAccount,dead-event,confirm TL account openning,SAT,78833
+dimacs,BankAccount,dead-event,confirm EUR account openning,SAT,76333
+dimacs,BankAccount,dead-event,confirm USD account openning,SAT,74792
+dimacs,BankAccount,dead-event,cancel transfer,SAT,75625
+dimacs,BankAccount,dead-event,revoke,SAT,78666
+dimacs,BankAccount,dead-edge,[->get balance,SAT,76959
+dimacs,BankAccount,dead-edge,select deposit->enter deposit amount,SAT,79500
+dimacs,BankAccount,dead-edge,enter deposit amount->put money,SAT,76917
+dimacs,BankAccount,dead-edge,get balance->select deposit,SAT,87750
+dimacs,BankAccount,dead-edge,select withdraw->enter withdraw amount,SAT,80083
+dimacs,BankAccount,dead-edge,enter withdraw amount->take money,SAT,83209
+dimacs,BankAccount,dead-edge,get balance->select withdraw,SAT,74083
+dimacs,BankAccount,dead-edge,put money->],SAT,75542
+dimacs,BankAccount,dead-edge,take money->],SAT,75292
+dimacs,BankAccount,dead-edge,select withdraw->cancel withdraw,SAT,76542
+dimacs,BankAccount,dead-edge,enter withdraw amount->confirm daily limit excess,SAT,77167
+dimacs,BankAccount,dead-edge,[->enter daily withdraw limit,SAT,72917
+dimacs,BankAccount,dead-edge,confirm daily limit excess->confirm overdraft limit excess,SAT,77291
+dimacs,BankAccount,dead-edge,confirm overdraft limit excess->cancel withdraw,SAT,77792
+dimacs,BankAccount,dead-edge,[->enter overdraft limit,SAT,77833
+dimacs,BankAccount,dead-edge,select deposit->cancel deposit,SAT,78292
+dimacs,BankAccount,dead-edge,[->enter a credit amount,SAT,75791
+dimacs,BankAccount,dead-edge,enter a credit amount->confirm credit amount,SAT,76875
+dimacs,BankAccount,dead-edge,confirm credit amount->],SAT,81625
+dimacs,BankAccount,dead-edge,[->request an interest rate,SAT,78917
+dimacs,BankAccount,dead-edge,request an interest rate->confirm interest rate,SAT,73166
+dimacs,BankAccount,dead-edge,request an interest rate->enter days left,SAT,75709
+dimacs,BankAccount,dead-edge,enter days left->get estimated interest for days left,SAT,76000
+dimacs,BankAccount,dead-edge,get estimated interest for days left->],SAT,76625
+dimacs,BankAccount,dead-edge,cancel deposit->],SAT,76916
+dimacs,BankAccount,dead-edge,cancel withdraw->],SAT,73625
+dimacs,BankAccount,dead-edge,enter daily withdraw limit->confirm daily withdraw limit,SAT,76542
+dimacs,BankAccount,dead-edge,confirm interest rate->],SAT,66417
+dimacs,BankAccount,dead-edge,open account->select currency,SAT,78834
+dimacs,BankAccount,dead-edge,select currency->TL,SAT,73875
+dimacs,BankAccount,dead-edge,select currency->EUR,SAT,78125
+dimacs,BankAccount,dead-edge,select currency->USD,SAT,76833
+dimacs,BankAccount,dead-edge,[->open account,SAT,78208
+dimacs,BankAccount,dead-edge,update profile->update contact information,SAT,77291
+dimacs,BankAccount,dead-edge,update profile->update preferences,SAT,73541
+dimacs,BankAccount,dead-edge,update contact information->save contact information changes,SAT,76542
+dimacs,BankAccount,dead-edge,[->update profile,SAT,77708
+dimacs,BankAccount,dead-edge,save contact information changes->],SAT,76833
+dimacs,BankAccount,dead-edge,transfer money->enter receiver's IBAN,SAT,79084
+dimacs,BankAccount,dead-edge,enter receiver's IBAN->enter amount,SAT,72458
+dimacs,BankAccount,dead-edge,enter amount->select transfer type,SAT,72917
+dimacs,BankAccount,dead-edge,select transfer type->view transfer details,SAT,73667
+dimacs,BankAccount,dead-edge,view transfer details->confirm transfer,SAT,82625
+dimacs,BankAccount,dead-edge,[->transfer money,SAT,76542
+dimacs,BankAccount,dead-edge,confirm transfer->],SAT,74375
+dimacs,BankAccount,dead-edge,update preferences->save preference changes,SAT,81833
+dimacs,BankAccount,dead-edge,save preference changes->],SAT,78084
+dimacs,BankAccount,dead-edge,confirm daily withdraw limit->],SAT,79708
+dimacs,BankAccount,dead-edge,enter overdraft limit->confirm overdraft limit,SAT,76625
+dimacs,BankAccount,dead-edge,confirm overdraft limit->],SAT,76917
+dimacs,BankAccount,dead-edge,TL->confirm TL account openning,SAT,79791
+dimacs,BankAccount,dead-edge,USD->confirm USD account openning,SAT,73583
+dimacs,BankAccount,dead-edge,EUR->confirm EUR account openning,SAT,75416
+dimacs,BankAccount,dead-edge,confirm TL account openning->],SAT,78042
+dimacs,BankAccount,dead-edge,confirm EUR account openning->],SAT,77708
+dimacs,BankAccount,dead-edge,confirm USD account openning->],SAT,78750
+dimacs,BankAccount,dead-edge,confirm overdraft limit excess->enter withdraw amount,SAT,79834
+dimacs,BankAccount,dead-edge,view transfer details->cancel transfer,SAT,80042
+dimacs,BankAccount,dead-edge,cancel transfer->],SAT,77209
+dimacs,BankAccount,dead-edge,confirm daily limit excess->cancel withdraw,SAT,78334
+dimacs,BankAccount,dead-edge,get balance->revoke,SAT,80292
+dimacs,BankAccount,dead-edge,revoke->select deposit,SAT,80083
+dimacs,BankAccount,core,get balance,UNSAT,5250
+dimacs,BankAccount,reachable,[,SAT,81375
+dimacs,BankAccount,false-optional,get balance|[,UNSAT,18958
+dimacs,BankAccount,core,select deposit,UNSAT,3917
+dimacs,BankAccount,reachable,get balance,SAT,71250
+dimacs,BankAccount,false-optional,select deposit|get balance,UNSAT,20875
+dimacs,BankAccount,false-optional,select deposit|revoke,UNSAT,15833
+dimacs,BankAccount,core,put money,UNSAT,3708
+dimacs,BankAccount,reachable,enter deposit amount,SAT,70125
+dimacs,BankAccount,false-optional,put money|enter deposit amount,UNSAT,19833
+dimacs,BankAccount,core,enter deposit amount,UNSAT,4291
+dimacs,BankAccount,reachable,select deposit,SAT,76709
+dimacs,BankAccount,false-optional,enter deposit amount|select deposit,UNSAT,21875
+dimacs,BankAccount,core,select withdraw,UNSAT,3917
+dimacs,BankAccount,false-optional,select withdraw|get balance,UNSAT,15167
+dimacs,BankAccount,core,take money,UNSAT,3667
+dimacs,BankAccount,reachable,enter withdraw amount,SAT,378458
+dimacs,BankAccount,false-optional,take money|enter withdraw amount,UNSAT,20792
+dimacs,BankAccount,core,enter withdraw amount,UNSAT,4333
+dimacs,BankAccount,reachable,select withdraw,SAT,125292
+dimacs,BankAccount,false-optional,enter withdraw amount|select withdraw,UNSAT,16167
+dimacs,BankAccount,false-optional,enter withdraw amount|confirm overdraft limit excess,UNSAT,21333
+dimacs,BankAccount,core,cancel withdraw,SAT,327500
+dimacs,BankAccount,false-optional,cancel withdraw|select withdraw,SAT,657416
+dimacs,BankAccount,core,confirm daily limit excess,SAT,23168041
+dimacs,BankAccount,false-optional,confirm daily limit excess|enter withdraw amount,SAT,267916
+dimacs,BankAccount,core,enter daily withdraw limit,SAT,100458
+dimacs,BankAccount,false-optional,enter daily withdraw limit|[,SAT,101292
+dimacs,BankAccount,core,confirm overdraft limit excess,SAT,129750
+dimacs,BankAccount,reachable,confirm daily limit excess,SAT,1125166
+dimacs,BankAccount,false-optional,confirm overdraft limit excess|confirm daily limit excess,SAT,9826083
+dimacs,BankAccount,core,enter overdraft limit,SAT,412667
+dimacs,BankAccount,false-optional,enter overdraft limit|[,SAT,141958
+dimacs,BankAccount,core,cancel deposit,SAT,688083
+dimacs,BankAccount,false-optional,cancel deposit|select deposit,SAT,772459
+dimacs,BankAccount,core,enter a credit amount,SAT,229875
+dimacs,BankAccount,false-optional,enter a credit amount|[,SAT,240625
+dimacs,BankAccount,core,confirm credit amount,SAT,124417
+dimacs,BankAccount,reachable,enter a credit amount,SAT,83750
+dimacs,BankAccount,false-optional,confirm credit amount|enter a credit amount,UNSAT,33125
+dimacs,BankAccount,core,request an interest rate,SAT,79583
+dimacs,BankAccount,false-optional,request an interest rate|[,SAT,112167
+dimacs,BankAccount,core,confirm interest rate,SAT,99291
+dimacs,BankAccount,reachable,request an interest rate,SAT,172667
+dimacs,BankAccount,false-optional,confirm interest rate|request an interest rate,UNSAT,121125
+dimacs,BankAccount,core,enter days left,SAT,82875
+dimacs,BankAccount,false-optional,enter days left|request an interest rate,SAT,214375
+dimacs,BankAccount,core,get estimated interest for days left,SAT,193292
+dimacs,BankAccount,reachable,enter days left,SAT,292417
+dimacs,BankAccount,false-optional,get estimated interest for days left|enter days left,UNSAT,77208
+dimacs,BankAccount,core,open account,UNSAT,18833
+dimacs,BankAccount,false-optional,open account|[,UNSAT,49458
+dimacs,BankAccount,core,select currency,UNSAT,12458
+dimacs,BankAccount,reachable,open account,SAT,382833
+dimacs,BankAccount,false-optional,select currency|open account,UNSAT,92250
+dimacs,BankAccount,core,TL,SAT,357000
+dimacs,BankAccount,reachable,select currency,SAT,129542
+dimacs,BankAccount,false-optional,TL|select currency,SAT,154083
+dimacs,BankAccount,core,EUR,SAT,209708
+dimacs,BankAccount,false-optional,EUR|select currency,SAT,230041
+dimacs,BankAccount,core,USD,SAT,114875
+dimacs,BankAccount,false-optional,USD|select currency,SAT,93000
+dimacs,BankAccount,core,update profile,SAT,130667
+dimacs,BankAccount,false-optional,update profile|[,SAT,172958
+dimacs,BankAccount,core,update contact information,SAT,79458
+dimacs,BankAccount,reachable,update profile,SAT,111458
+dimacs,BankAccount,false-optional,update contact information|update profile,UNSAT,22458
+dimacs,BankAccount,core,update preferences,SAT,106875
+dimacs,BankAccount,false-optional,update preferences|update profile,UNSAT,22625
+dimacs,BankAccount,core,save contact information changes,SAT,101458
+dimacs,BankAccount,reachable,update contact information,SAT,70250
+dimacs,BankAccount,false-optional,save contact information changes|update contact information,UNSAT,23708
+dimacs,BankAccount,core,transfer money,SAT,81875
+dimacs,BankAccount,false-optional,transfer money|[,SAT,95250
+dimacs,BankAccount,core,enter receiver's IBAN,SAT,76375
+dimacs,BankAccount,reachable,transfer money,SAT,102625
+dimacs,BankAccount,false-optional,enter receiver's IBAN|transfer money,UNSAT,32542
+dimacs,BankAccount,core,enter amount,SAT,365208
+dimacs,BankAccount,reachable,enter receiver's IBAN,SAT,266000
+dimacs,BankAccount,false-optional,enter amount|enter receiver's IBAN,UNSAT,21000
+dimacs,BankAccount,core,select transfer type,SAT,74125
+dimacs,BankAccount,reachable,enter amount,SAT,74375
+dimacs,BankAccount,false-optional,select transfer type|enter amount,UNSAT,19667
+dimacs,BankAccount,core,view transfer details,SAT,73000
+dimacs,BankAccount,reachable,select transfer type,SAT,108583
+dimacs,BankAccount,false-optional,view transfer details|select transfer type,UNSAT,20000
+dimacs,BankAccount,core,confirm transfer,SAT,77875
+dimacs,BankAccount,reachable,view transfer details,SAT,67667
+dimacs,BankAccount,false-optional,confirm transfer|view transfer details,UNSAT,18917
+dimacs,BankAccount,core,save preference changes,SAT,71166
+dimacs,BankAccount,reachable,update preferences,SAT,133375
+dimacs,BankAccount,false-optional,save preference changes|update preferences,UNSAT,17875
+dimacs,BankAccount,core,confirm daily withdraw limit,SAT,95500
+dimacs,BankAccount,reachable,enter daily withdraw limit,SAT,68708
+dimacs,BankAccount,false-optional,confirm daily withdraw limit|enter daily withdraw limit,UNSAT,18584
+dimacs,BankAccount,core,confirm overdraft limit,SAT,67834
+dimacs,BankAccount,reachable,enter overdraft limit,SAT,73083
+dimacs,BankAccount,false-optional,confirm overdraft limit|enter overdraft limit,UNSAT,21291
+dimacs,BankAccount,core,confirm TL account openning,SAT,211875
+dimacs,BankAccount,reachable,TL,SAT,690375
+dimacs,BankAccount,false-optional,confirm TL account openning|TL,UNSAT,348708
+dimacs,BankAccount,core,confirm EUR account openning,SAT,139000
+dimacs,BankAccount,reachable,EUR,SAT,86416
+dimacs,BankAccount,false-optional,confirm EUR account openning|EUR,UNSAT,20250
+dimacs,BankAccount,core,confirm USD account openning,SAT,76958
+dimacs,BankAccount,reachable,USD,SAT,744125
+dimacs,BankAccount,false-optional,confirm USD account openning|USD,UNSAT,92416
+dimacs,BankAccount,core,cancel transfer,SAT,427833
+dimacs,BankAccount,false-optional,cancel transfer|view transfer details,UNSAT,538458
+dimacs,BankAccount,core,revoke,SAT,319792
+dimacs,BankAccount,false-optional,revoke|get balance,SAT,221083
+dimacs,BankAccount,hidden-unreachable,get balance,UNSAT,6250
+dimacs,BankAccount,hidden-dead-end,get balance,UNSAT,19667
+dimacs,BankAccount,hidden-unreachable,select deposit,UNSAT,25541
+dimacs,BankAccount,hidden-dead-end,select deposit,UNSAT,17125
+dimacs,BankAccount,hidden-unreachable,put money,UNSAT,6583
+dimacs,BankAccount,hidden-dead-end,put money,UNSAT,17500
+dimacs,BankAccount,hidden-unreachable,enter deposit amount,UNSAT,4292
+dimacs,BankAccount,hidden-dead-end,enter deposit amount,UNSAT,16375
+dimacs,BankAccount,hidden-unreachable,select withdraw,UNSAT,5208
+dimacs,BankAccount,hidden-dead-end,select withdraw,UNSAT,17958
+dimacs,BankAccount,hidden-unreachable,take money,UNSAT,4375
+dimacs,BankAccount,hidden-dead-end,take money,UNSAT,18041
+dimacs,BankAccount,hidden-unreachable,enter withdraw amount,UNSAT,5250
+dimacs,BankAccount,hidden-dead-end,enter withdraw amount,UNSAT,20167
+dimacs,BankAccount,hidden-unreachable,cancel withdraw,UNSAT,6458
+dimacs,BankAccount,hidden-dead-end,cancel withdraw,UNSAT,17875
+dimacs,BankAccount,hidden-unreachable,confirm daily limit excess,UNSAT,7166
+dimacs,BankAccount,hidden-dead-end,confirm daily limit excess,UNSAT,19000
+dimacs,BankAccount,hidden-unreachable,enter daily withdraw limit,UNSAT,7167
+dimacs,BankAccount,hidden-dead-end,enter daily withdraw limit,UNSAT,19542
+dimacs,BankAccount,hidden-unreachable,confirm overdraft limit excess,UNSAT,8000
+dimacs,BankAccount,hidden-dead-end,confirm overdraft limit excess,UNSAT,22083
+dimacs,BankAccount,hidden-unreachable,enter overdraft limit,UNSAT,7958
+dimacs,BankAccount,hidden-dead-end,enter overdraft limit,UNSAT,20083
+dimacs,BankAccount,hidden-unreachable,cancel deposit,UNSAT,4834
+dimacs,BankAccount,hidden-dead-end,cancel deposit,UNSAT,18584
+dimacs,BankAccount,hidden-unreachable,enter a credit amount,UNSAT,7375
+dimacs,BankAccount,hidden-dead-end,enter a credit amount,UNSAT,20208
+dimacs,BankAccount,hidden-unreachable,confirm credit amount,UNSAT,6792
+dimacs,BankAccount,hidden-dead-end,confirm credit amount,UNSAT,19291
+dimacs,BankAccount,hidden-unreachable,request an interest rate,UNSAT,5916
+dimacs,BankAccount,hidden-dead-end,request an interest rate,UNSAT,18708
+dimacs,BankAccount,hidden-unreachable,confirm interest rate,UNSAT,5375
+dimacs,BankAccount,hidden-dead-end,confirm interest rate,UNSAT,17125
+dimacs,BankAccount,hidden-unreachable,enter days left,UNSAT,6709
+dimacs,BankAccount,hidden-dead-end,enter days left,UNSAT,16625
+dimacs,BankAccount,hidden-unreachable,get estimated interest for days left,UNSAT,6500
+dimacs,BankAccount,hidden-dead-end,get estimated interest for days left,UNSAT,18333
+dimacs,BankAccount,hidden-unreachable,open account,UNSAT,6292
+dimacs,BankAccount,hidden-dead-end,open account,UNSAT,113291
+dimacs,BankAccount,hidden-unreachable,select currency,UNSAT,6250
+dimacs,BankAccount,hidden-dead-end,select currency,UNSAT,18292
+dimacs,BankAccount,hidden-unreachable,TL,UNSAT,9792
+dimacs,BankAccount,hidden-dead-end,TL,UNSAT,29542
+dimacs,BankAccount,hidden-unreachable,EUR,UNSAT,7167
+dimacs,BankAccount,hidden-dead-end,EUR,UNSAT,42250
+dimacs,BankAccount,hidden-unreachable,USD,UNSAT,132667
+dimacs,BankAccount,hidden-dead-end,USD,UNSAT,68042
+dimacs,BankAccount,hidden-unreachable,update profile,UNSAT,6334
+dimacs,BankAccount,hidden-dead-end,update profile,UNSAT,218958
+dimacs,BankAccount,hidden-unreachable,update contact information,UNSAT,6250
+dimacs,BankAccount,hidden-dead-end,update contact information,UNSAT,18042
+dimacs,BankAccount,hidden-unreachable,update preferences,UNSAT,5334
+dimacs,BankAccount,hidden-dead-end,update preferences,UNSAT,16500
+dimacs,BankAccount,hidden-unreachable,save contact information changes,UNSAT,5250
+dimacs,BankAccount,hidden-dead-end,save contact information changes,UNSAT,16542
+dimacs,BankAccount,hidden-unreachable,transfer money,UNSAT,6333
+dimacs,BankAccount,hidden-dead-end,transfer money,UNSAT,128708
+dimacs,BankAccount,hidden-unreachable,enter receiver's IBAN,UNSAT,5958
+dimacs,BankAccount,hidden-dead-end,enter receiver's IBAN,UNSAT,18167
+dimacs,BankAccount,hidden-unreachable,enter amount,UNSAT,6083
+dimacs,BankAccount,hidden-dead-end,enter amount,UNSAT,61291
+dimacs,BankAccount,hidden-unreachable,select transfer type,UNSAT,5917
+dimacs,BankAccount,hidden-dead-end,select transfer type,UNSAT,25834
+dimacs,BankAccount,hidden-unreachable,view transfer details,UNSAT,5750
+dimacs,BankAccount,hidden-dead-end,view transfer details,UNSAT,16625
+dimacs,BankAccount,hidden-unreachable,confirm transfer,UNSAT,5584
+dimacs,BankAccount,hidden-dead-end,confirm transfer,UNSAT,43750
+dimacs,BankAccount,hidden-unreachable,save preference changes,UNSAT,27333
+dimacs,BankAccount,hidden-dead-end,save preference changes,UNSAT,73875
+dimacs,BankAccount,hidden-unreachable,confirm daily withdraw limit,UNSAT,24125
+dimacs,BankAccount,hidden-dead-end,confirm daily withdraw limit,UNSAT,17708
+dimacs,BankAccount,hidden-unreachable,confirm overdraft limit,UNSAT,7708
+dimacs,BankAccount,hidden-dead-end,confirm overdraft limit,UNSAT,17958
+dimacs,BankAccount,hidden-unreachable,confirm TL account openning,UNSAT,7709
+dimacs,BankAccount,hidden-dead-end,confirm TL account openning,UNSAT,19291
+dimacs,BankAccount,hidden-unreachable,confirm EUR account openning,UNSAT,7416
+dimacs,BankAccount,hidden-dead-end,confirm EUR account openning,UNSAT,17625
+dimacs,BankAccount,hidden-unreachable,confirm USD account openning,UNSAT,7084
+dimacs,BankAccount,hidden-dead-end,confirm USD account openning,UNSAT,16750
+dimacs,BankAccount,hidden-unreachable,cancel transfer,UNSAT,5792
+dimacs,BankAccount,hidden-dead-end,cancel transfer,UNSAT,16792
+dimacs,BankAccount,hidden-unreachable,revoke,UNSAT,4459
+dimacs,BankAccount,hidden-dead-end,revoke,UNSAT,17292
+dimacs,BankAccount,no-complete-sequence,[,UNSAT,4167

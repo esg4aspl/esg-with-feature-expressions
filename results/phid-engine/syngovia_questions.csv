@@ -1,0 +1,2251 @@
+phid_source,model,kind,element,answer,nanos
+engine,syngovia,dead-event,Single Sign On,SAT,758625
+engine,syngovia,dead-event,Client,SAT,530792
+engine,syngovia,dead-event,Server Selection,SAT,422458
+engine,syngovia,dead-event,enter user name,SAT,327042
+engine,syngovia,dead-event,enter password,SAT,321083
+engine,syngovia,dead-event,select domain,SAT,301333
+engine,syngovia,dead-event,OK,SAT,304833
+engine,syngovia,dead-event,select the server from the list,SAT,375000
+engine,syngovia,dead-event,Set as home Server,SAT,320750
+engine,syngovia,dead-event,Patient,SAT,425250
+engine,syngovia,dead-event,connect,SAT,320458
+engine,syngovia,dead-event,Configuration Panel,SAT,323375
+engine,syngovia,dead-event,enter a server name OR IP address OR host name,SAT,388416
+engine,syngovia,dead-event,Close,SAT,342458
+engine,syngovia,dead-event,Enter search criteria in the Quick Search field,SAT,381375
+engine,syngovia,dead-event,select study from Results list,SAT,420292
+engine,syngovia,dead-event,login with other credentials,SAT,311041
+engine,syngovia,dead-event,login with OS credentials,SAT,337125
+engine,syngovia,dead-event,Online Help,SAT,343708
+engine,syngovia,dead-event,Minimize,SAT,306542
+engine,syngovia,dead-event,Save Work List,SAT,417500
+engine,syngovia,dead-event,Create new Work List,SAT,322125
+engine,syngovia,dead-event,"More
+Filters",SAT,330041
+engine,syngovia,dead-event,Create a Work List using the current filters,SAT,327083
+engine,syngovia,dead-event,Available for all users,SAT,304583
+engine,syngovia,dead-event,enter name of work list,SAT,350625
+engine,syngovia,dead-event,confirm,SAT,298041
+engine,syngovia,dead-event,Search,SAT,327875
+engine,syngovia,dead-event,select series from Series list,SAT,478291
+engine,syngovia,dead-event,select instance from Instances list,SAT,394500
+engine,syngovia,dead-event,Open,SAT,370458
+engine,syngovia,dead-event,Open with,SAT,355958
+engine,syngovia,dead-event,select workflow,SAT,314500
+engine,syngovia,dead-event,Print,SAT,327833
+engine,syngovia,dead-event,Import,SAT,318500
+engine,syngovia,dead-event,Export,SAT,310042
+engine,syngovia,dead-event,Correct,SAT,298875
+engine,syngovia,dead-event,Delete,SAT,296041
+engine,syngovia,dead-event,Enter search criteria in the search condition fields,SAT,432000
+engine,syngovia,dead-event,Add search condition field,SAT,459666
+engine,syngovia,dead-event,Remove search condition field,SAT,412292
+engine,syngovia,dead-event,Abort search,SAT,318084
+engine,syngovia,dead-event,More Work Lists,SAT,395375
+engine,syngovia,dead-event,select a work list from work list bar,SAT,375458
+engine,syngovia,dead-event,drag&drop from More work list menu,SAT,328208
+engine,syngovia,dead-event,drag&drop to More work list menu,SAT,322417
+engine,syngovia,dead-event,select a work list from More work list menu,SAT,314417
+engine,syngovia,dead-event,Delete the search criteria in the Quick Search field,SAT,405959
+engine,syngovia,dead-event,double-click to assign default workflow,SAT,324083
+engine,syngovia,dead-event,Asterisk to add to favorite workflows,SAT,321250
+engine,syngovia,dead-event,right click on the study,SAT,434875
+engine,syngovia,dead-event,Assign Workflow,SAT,320708
+engine,syngovia,dead-event,CT Reading,SAT,400583
+engine,syngovia,dead-event,MR Reading,SAT,327917
+engine,syngovia,dead-event,SPECT Reading,SAT,312500
+engine,syngovia,dead-event,PET Reading,SAT,310083
+engine,syngovia,dead-event,CR Reading,SAT,315125
+engine,syngovia,dead-event,RF&XA Reading,SAT,307542
+engine,syngovia,dead-event,Ultrasound Reading,SAT,292834
+engine,syngovia,dead-event,MG Reading,SAT,306958
+engine,syngovia,dead-event,MM Reading,SAT,310416
+engine,syngovia,dead-event,Batch Assign Workflow,SAT,325208
+engine,syngovia,dead-event,Switch Workflow,SAT,313416
+engine,syngovia,dead-event,Patient Browser,SAT,335458
+engine,syngovia,dead-event,Drag data into Patient tab,SAT,332208
+engine,syngovia,dead-event,Add into Demo List,SAT,315666
+engine,syngovia,dead-event,Information,SAT,370584
+engine,syngovia,dead-event,confirm info,SAT,320584
+engine,syngovia,dead-event,Layout Gallery,SAT,331042
+engine,syngovia,dead-event,select a layout,SAT,339000
+engine,syngovia,dead-event,New Layout,SAT,313041
+engine,syngovia,dead-event,Save,SAT,334250
+engine,syngovia,dead-event,Edit Layout,SAT,326500
+engine,syngovia,dead-event,Save As,SAT,326958
+engine,syngovia,dead-event,right click on layout,SAT,330875
+engine,syngovia,dead-event,Rename Layout,SAT,317708
+engine,syngovia,dead-event,Series Panel,SAT,335792
+engine,syngovia,dead-event,"Expand&Collapse
+Hierarchy",SAT,317584
+engine,syngovia,dead-event,Change View,SAT,306833
+engine,syngovia,dead-event,Expand&Collapse Series Panel,SAT,322625
+engine,syngovia,dead-event,Add Study,SAT,314541
+engine,syngovia,dead-event,Search Study,SAT,330625
+engine,syngovia,dead-event,Select Study,SAT,314125
+engine,syngovia,dead-event,Load Data,SAT,316833
+engine,syngovia,dead-event,Select Series,SAT,326167
+engine,syngovia,dead-event,Drag the series into a segment,SAT,311459
+engine,syngovia,dead-event,Right-click on Series Panel,SAT,300000
+engine,syngovia,dead-event,Insert before,SAT,313625
+engine,syngovia,dead-event,Replace,SAT,315833
+engine,syngovia,dead-event,Favorite Tools Panel,SAT,340125
+engine,syngovia,dead-event,More,SAT,320000
+engine,syngovia,dead-event,drag icon to the Favorite Tools Panel,SAT,319292
+engine,syngovia,dead-event,right-click on icon,SAT,319083
+engine,syngovia,dead-event,Add to Favorites,SAT,317125
+engine,syngovia,dead-event,right-click on favorite icon,SAT,319125
+engine,syngovia,dead-event,Remove from Favorites,SAT,300834
+engine,syngovia,dead-event,select image segment(s),SAT,330042
+engine,syngovia,dead-event,top right corner menu,SAT,361083
+engine,syngovia,dead-event,Tool Gallery,SAT,314334
+engine,syngovia,dead-event,"NextStudy&
+PreviousStudy",SAT,312583
+engine,syngovia,dead-event,Synch,SAT,302208
+engine,syngovia,dead-event,Align,SAT,308666
+engine,syngovia,dead-event,Align Timepoints,SAT,331584
+engine,syngovia,dead-event,VOI Freehand,SAT,325000
+engine,syngovia,dead-event,VOI Sphere,SAT,310459
+engine,syngovia,dead-event,Distance Line,SAT,301834
+engine,syngovia,dead-event,ROI Circle,SAT,308292
+engine,syngovia,dead-event,Pixel Lens,SAT,315625
+engine,syngovia,dead-event,Text,SAT,308416
+engine,syngovia,dead-event,Marker,SAT,306375
+engine,syngovia,dead-event,Angle,SAT,309834
+engine,syngovia,dead-event,Arrow,SAT,304166
+engine,syngovia,dead-event,Distance Polyline,SAT,300125
+engine,syngovia,dead-event,ROI Freehand,SAT,298666
+engine,syngovia,dead-event,ROI Polygonal,SAT,298125
+engine,syngovia,dead-event,top left corner menu,SAT,375125
+engine,syngovia,dead-event,Movie,SAT,336333
+engine,syngovia,dead-event,Zoom&Pan,SAT,305041
+engine,syngovia,dead-event,Windowing,SAT,309500
+engine,syngovia,dead-event,Fit to Segment,SAT,299625
+engine,syngovia,dead-event,3D Reference Point,SAT,317375
+engine,syngovia,dead-event,Bone Removal Leg,SAT,307042
+engine,syngovia,dead-event,Lock Reference Lines,SAT,305750
+engine,syngovia,dead-event,Bone Removal Auto,SAT,308500
+engine,syngovia,dead-event,Structure Isolation,SAT,298333
+engine,syngovia,dead-event,Scroll,SAT,306208
+engine,syngovia,dead-event,Edit Bone Removal,SAT,292417
+engine,syngovia,dead-event,Bone Removal Head,SAT,306958
+engine,syngovia,dead-event,Bone Opacity,SAT,303208
+engine,syngovia,dead-event,Bone Removal Body,SAT,309333
+engine,syngovia,dead-event,Fit to Acquisition Size,SAT,305584
+engine,syngovia,dead-event,Rotate,SAT,297959
+engine,syngovia,dead-event,Correlated Cursors,SAT,307333
+engine,syngovia,dead-event,Flip Vertical,SAT,323458
+engine,syngovia,dead-event,Flip Horizontal,SAT,312000
+engine,syngovia,dead-event,bottom left corner menu,SAT,360125
+engine,syngovia,dead-event,Cinematic VRT,SAT,312833
+engine,syngovia,dead-event,VRT&MIP,SAT,309333
+engine,syngovia,dead-event,MPR&MPR,SAT,308208
+engine,syngovia,dead-event,MinIP Thin,SAT,291750
+engine,syngovia,dead-event,MIP Thin,SAT,298959
+engine,syngovia,dead-event,MPR Thick,SAT,296375
+engine,syngovia,dead-event,MPR,SAT,306209
+engine,syngovia,dead-event,MIP,SAT,300250
+engine,syngovia,dead-event,2D,SAT,300458
+engine,syngovia,dead-event,DRR,SAT,299167
+engine,syngovia,dead-event,VRT,SAT,304417
+engine,syngovia,dead-event,VRT Thin,SAT,304500
+engine,syngovia,dead-event,VRT Gallery,SAT,305625
+engine,syngovia,dead-event,bottom right corner menu,SAT,338875
+engine,syngovia,dead-event,Autoviews,SAT,299083
+engine,syngovia,dead-event,Presets,SAT,297167
+engine,syngovia,dead-event,Color LUT,SAT,305250
+engine,syngovia,dead-event,Reset Windowing,SAT,307791
+engine,syngovia,dead-event,Home Position,SAT,306542
+engine,syngovia,dead-event,Shutters On&Off,SAT,307292
+engine,syngovia,dead-event,Visual Alignment,SAT,314916
+engine,syngovia,dead-event,Automatic Registration,SAT,297084
+engine,syngovia,dead-event,Table Removal,SAT,315333
+engine,syngovia,dead-event,Region Growing,SAT,302209
+engine,syngovia,dead-event,Anatomy Visualizer,SAT,307917
+engine,syngovia,dead-event,Punch,SAT,305500
+engine,syngovia,dead-event,Clip Plane,SAT,299750
+engine,syngovia,dead-event,Clip Plane Slab,SAT,304166
+engine,syngovia,dead-event,Clip Box,SAT,300125
+engine,syngovia,dead-event,Ranges,SAT,308042
+engine,syngovia,dead-event,Parallel Ranges,SAT,305375
+engine,syngovia,dead-event,Radial Sliced Ranges,SAT,303917
+engine,syngovia,dead-event,Radial Ranges,SAT,307084
+engine,syngovia,dead-event,Curved Ranges,SAT,336125
+engine,syngovia,dead-event,Spine Ranges,SAT,314083
+engine,syngovia,dead-event,Vascular Ranges,SAT,295542
+engine,syngovia,dead-event,Edit Result,SAT,300750
+engine,syngovia,dead-event,Save as Series,SAT,297000
+engine,syngovia,dead-event,Custom text,SAT,315792
+engine,syngovia,dead-event,Full text,SAT,323500
+engine,syngovia,dead-event,Hide Lines,SAT,306209
+engine,syngovia,dead-event,Time curve,SAT,297625
+engine,syngovia,dead-event,Time ROI,SAT,298667
+engine,syngovia,dead-event,Define Vessel,SAT,299208
+engine,syngovia,dead-event,Show Vessel,SAT,297166
+engine,syngovia,dead-event,Heart Isolation,SAT,307833
+engine,syngovia,dead-event,Coronary Tree,SAT,298959
+engine,syngovia,dead-event,Assisted Perpendicular,SAT,299083
+engine,syngovia,dead-event,Division,SAT,307917
+engine,syngovia,dead-event,Subtraction,SAT,307917
+engine,syngovia,dead-event,Addition,SAT,309625
+engine,syngovia,dead-event,Multiplication,SAT,318000
+engine,syngovia,dead-event,2D Distortion Correction,SAT,313291
+engine,syngovia,dead-event,Arithmetic Mean,SAT,315583
+engine,syngovia,dead-event,Motion Correction,SAT,311459
+engine,syngovia,dead-event,ADC&b-value,SAT,307708
+engine,syngovia,dead-event,Lung CAD,SAT,318833
+engine,syngovia,dead-event,Image Filter& Smooth,SAT,292042
+engine,syngovia,dead-event,New Compose,SAT,304792
+engine,syngovia,dead-event,CT Lung Change,SAT,302042
+engine,syngovia,dead-event,New Combine,SAT,302666
+engine,syngovia,dead-event,Print Image,SAT,299500
+engine,syngovia,dead-event,Print Layout,SAT,298167
+engine,syngovia,dead-event,Print Stack,SAT,298458
+engine,syngovia,dead-event,Hide Graphics,SAT,297709
+engine,syngovia,dead-event,select an icon from Favorite Tools,SAT,300542
+engine,syngovia,dead-event,select a tool from Tool Gallery,SAT,303125
+engine,syngovia,dead-event,LayoutGallery icon,SAT,318958
+engine,syngovia,dead-event,Findings Panel,SAT,391458
+engine,syngovia,dead-event,create a non-measurement finding,SAT,321250
+engine,syngovia,dead-event,select finding type,SAT,302959
+engine,syngovia,dead-event,draw the measurements,SAT,302917
+engine,syngovia,dead-event,create measurements,SAT,312000
+engine,syngovia,dead-event,create a finding,SAT,297292
+engine,syngovia,dead-event,assign finding type,SAT,299459
+engine,syngovia,dead-event,specify the findings attributes,SAT,309000
+engine,syngovia,dead-event,"export
+findings",SAT,309000
+engine,syngovia,dead-event,Findings Navigator,SAT,337625
+engine,syngovia,dead-event,review findings,SAT,303917
+engine,syngovia,dead-event,modify findings,SAT,323042
+engine,syngovia,dead-event,include findings in the report,SAT,349292
+engine,syngovia,dead-event,Save and Pause,SAT,331250
+engine,syngovia,dead-event,close,SAT,321167
+engine,syngovia,dead-event,Discard Changes,SAT,316000
+engine,syngovia,dead-event,Save and Send,SAT,327250
+engine,syngovia,dead-event,MI Reading,SAT,331417
+engine,syngovia,dead-edge,[->Single Sign On,SAT,355042
+engine,syngovia,dead-edge,Client->enter user name,SAT,314291
+engine,syngovia,dead-edge,enter user name->enter password,SAT,317334
+engine,syngovia,dead-edge,select domain->OK,SAT,315250
+engine,syngovia,dead-edge,enter password->select domain,SAT,303333
+engine,syngovia,dead-edge,Server Selection->enter a server name OR IP address OR host name,SAT,318667
+engine,syngovia,dead-edge,Server Selection->select the server from the list,SAT,304167
+engine,syngovia,dead-edge,[->Server Selection,SAT,312167
+engine,syngovia,dead-edge,enter a server name OR IP address OR host name->Set as home Server,SAT,298333
+engine,syngovia,dead-edge,select the server from the list->Set as home Server,SAT,295750
+engine,syngovia,dead-edge,select the server from the list->login with OS credentials,SAT,297750
+engine,syngovia,dead-edge,select the server from the list->login with other credentials,SAT,295417
+engine,syngovia,dead-edge,enter a server name OR IP address OR host name->login with OS credentials,SAT,296917
+engine,syngovia,dead-edge,enter a server name OR IP address OR host name->login with other credentials,SAT,295000
+engine,syngovia,dead-edge,Set as home Server->login with OS credentials,SAT,305584
+engine,syngovia,dead-edge,Set as home Server->login with other credentials,SAT,308792
+engine,syngovia,dead-edge,login with OS credentials->connect,SAT,299916
+engine,syngovia,dead-edge,login with other credentials->connect,SAT,306834
+engine,syngovia,dead-edge,connect->Client,SAT,306833
+engine,syngovia,dead-edge,[->Client,SAT,293500
+engine,syngovia,dead-edge,connect->Single Sign On,SAT,312000
+engine,syngovia,dead-edge,Save Work List->Create a Work List using the current filters,SAT,331875
+engine,syngovia,dead-edge,Create new Work List->Create a Work List using the current filters,SAT,313708
+engine,syngovia,dead-edge,Create a Work List using the current filters->Available for all users,SAT,326625
+engine,syngovia,dead-edge,Available for all users->enter name of work list,SAT,301709
+engine,syngovia,dead-edge,enter name of work list->confirm,SAT,303625
+engine,syngovia,dead-edge,Create a Work List using the current filters->enter name of work list,SAT,321916
+engine,syngovia,dead-edge,Search->select study from Results list,SAT,320542
+engine,syngovia,dead-edge,Open with->select workflow,SAT,309458
+engine,syngovia,dead-edge,select study from Results list->Open,SAT,315334
+engine,syngovia,dead-edge,select series from Series list->Open,SAT,302083
+engine,syngovia,dead-edge,select instance from Instances list->Open,SAT,304125
+engine,syngovia,dead-edge,select study from Results list->Open with,SAT,299750
+engine,syngovia,dead-edge,select series from Series list->select instance from Instances list,SAT,321416
+engine,syngovia,dead-edge,select study from Results list->select series from Series list,SAT,313583
+engine,syngovia,dead-edge,"Enter search criteria in the Quick Search field->More
+Filters",SAT,310125
+engine,syngovia,dead-edge,"More
+Filters->Enter search criteria in the search condition fields",SAT,425459
+engine,syngovia,dead-edge,Enter search criteria in the search condition fields->Enter search criteria in the search condition fields,SAT,362542
+engine,syngovia,dead-edge,Enter search criteria in the search condition fields->Add search condition field,SAT,351625
+engine,syngovia,dead-edge,"More
+Filters->Add search condition field",SAT,314417
+engine,syngovia,dead-edge,Add search condition field->Remove search condition field,SAT,347125
+engine,syngovia,dead-edge,"More
+Filters->Remove search condition field",SAT,311291
+engine,syngovia,dead-edge,Add search condition field->Enter search criteria in the search condition fields,SAT,310584
+engine,syngovia,dead-edge,Remove search condition field->Enter search criteria in the search condition fields,SAT,298458
+engine,syngovia,dead-edge,Remove search condition field->Add search condition field,SAT,309167
+engine,syngovia,dead-edge,Enter search criteria in the search condition fields->Remove search condition field,SAT,297000
+engine,syngovia,dead-edge,Enter search criteria in the search condition fields->Search,SAT,310083
+engine,syngovia,dead-edge,Enter search criteria in the Quick Search field->Search,SAT,297250
+engine,syngovia,dead-edge,Search->Abort search,SAT,332625
+engine,syngovia,dead-edge,select a work list from work list bar->drag&drop to More work list menu,SAT,307000
+engine,syngovia,dead-edge,More Work Lists->select a work list from More work list menu,SAT,319709
+engine,syngovia,dead-edge,select a work list from More work list menu->drag&drop from More work list menu,SAT,345167
+engine,syngovia,dead-edge,"Delete the search criteria in the Quick Search field->More
+Filters",SAT,329083
+engine,syngovia,dead-edge,"More
+Filters->Save Work List",SAT,325250
+engine,syngovia,dead-edge,"More
+Filters->Create new Work List",SAT,311958
+engine,syngovia,dead-edge,Delete the search criteria in the Quick Search field->Enter search criteria in the Quick Search field,SAT,341583
+engine,syngovia,dead-edge,select study from Results list->select study from Results list,SAT,316167
+engine,syngovia,dead-edge,select workflow->Asterisk to add to favorite workflows,SAT,322125
+engine,syngovia,dead-edge,select study from Results list->right click on the study,SAT,330250
+engine,syngovia,dead-edge,right click on the study->Assign Workflow,SAT,312000
+engine,syngovia,dead-edge,Assign Workflow->select workflow,SAT,309208
+engine,syngovia,dead-edge,select workflow->MM Reading,SAT,306792
+engine,syngovia,dead-edge,select workflow->CT Reading,SAT,314166
+engine,syngovia,dead-edge,select workflow->MR Reading,SAT,301916
+engine,syngovia,dead-edge,select workflow->SPECT Reading,SAT,308375
+engine,syngovia,dead-edge,select workflow->PET Reading,SAT,307292
+engine,syngovia,dead-edge,select workflow->CR Reading,SAT,307416
+engine,syngovia,dead-edge,select workflow->RF&XA Reading,SAT,295542
+engine,syngovia,dead-edge,select workflow->Ultrasound Reading,SAT,299666
+engine,syngovia,dead-edge,select workflow->MG Reading,SAT,300125
+engine,syngovia,dead-edge,right click on the study->Batch Assign Workflow,SAT,310959
+engine,syngovia,dead-edge,Batch Assign Workflow->select workflow,SAT,301917
+engine,syngovia,dead-edge,Open->Switch Workflow,SAT,324667
+engine,syngovia,dead-edge,Switch Workflow->select workflow,SAT,308542
+engine,syngovia,dead-edge,select series from Series list->Open with,SAT,300459
+engine,syngovia,dead-edge,select instance from Instances list->Open with,SAT,304958
+engine,syngovia,dead-edge,select series from Series list->select series from Series list,SAT,317500
+engine,syngovia,dead-edge,select instance from Instances list->select instance from Instances list,SAT,307958
+engine,syngovia,dead-edge,OK->select a work list from work list bar,SAT,306333
+engine,syngovia,dead-edge,OK->More Work Lists,SAT,295667
+engine,syngovia,dead-edge,OK->Enter search criteria in the Quick Search field,SAT,317292
+engine,syngovia,dead-edge,OK->Delete the search criteria in the Quick Search field,SAT,313917
+engine,syngovia,dead-edge,Single Sign On->Delete the search criteria in the Quick Search field,SAT,301958
+engine,syngovia,dead-edge,Single Sign On->Enter search criteria in the Quick Search field,SAT,294417
+engine,syngovia,dead-edge,Single Sign On->select a work list from work list bar,SAT,297083
+engine,syngovia,dead-edge,Single Sign On->More Work Lists,SAT,292792
+engine,syngovia,dead-edge,select a work list from work list bar->Open,SAT,295042
+engine,syngovia,dead-edge,select a work list from work list bar->Open with,SAT,296833
+engine,syngovia,dead-edge,select a work list from More work list menu->Open,SAT,297708
+engine,syngovia,dead-edge,select a work list from More work list menu->Open with,SAT,292917
+engine,syngovia,dead-edge,"Single Sign On->More
+Filters",SAT,300292
+engine,syngovia,dead-edge,"OK->More
+Filters",SAT,294791
+engine,syngovia,dead-edge,select study from Results list->double-click to assign default workflow,SAT,294166
+engine,syngovia,dead-edge,select series from Series list->double-click to assign default workflow,SAT,291916
+engine,syngovia,dead-edge,select instance from Instances list->double-click to assign default workflow,SAT,293292
+engine,syngovia,dead-edge,double-click to assign default workflow->Open,SAT,319667
+engine,syngovia,dead-edge,select study from Results list->Drag data into Patient tab,SAT,337916
+engine,syngovia,dead-edge,select series from Series list->Drag data into Patient tab,SAT,322459
+engine,syngovia,dead-edge,select instance from Instances list->Drag data into Patient tab,SAT,310917
+engine,syngovia,dead-edge,select study from Results list->Add into Demo List,SAT,303667
+engine,syngovia,dead-edge,Information->confirm info,SAT,330542
+engine,syngovia,dead-edge,Layout Gallery->select a layout,SAT,324375
+engine,syngovia,dead-edge,LayoutGallery icon->New Layout,SAT,324792
+engine,syngovia,dead-edge,select a layout->Edit Layout,SAT,320542
+engine,syngovia,dead-edge,Edit Layout->Save,SAT,325000
+engine,syngovia,dead-edge,New Layout->Save,SAT,312125
+engine,syngovia,dead-edge,Edit Layout->Save As,SAT,304917
+engine,syngovia,dead-edge,New Layout->Save As,SAT,304000
+engine,syngovia,dead-edge,select a layout->right click on layout,SAT,316292
+engine,syngovia,dead-edge,right click on layout->Rename Layout,SAT,314875
+engine,syngovia,dead-edge,"Series Panel->Expand&Collapse
+Hierarchy",SAT,312333
+engine,syngovia,dead-edge,Series Panel->Change View,SAT,303667
+engine,syngovia,dead-edge,Series Panel->Expand&Collapse Series Panel,SAT,324959
+engine,syngovia,dead-edge,Series Panel->Add Study,SAT,344666
+engine,syngovia,dead-edge,Add Study->Search Study,SAT,299167
+engine,syngovia,dead-edge,Search Study->Select Study,SAT,296333
+engine,syngovia,dead-edge,Select Study->Load Data,SAT,295667
+engine,syngovia,dead-edge,Series Panel->Select Series,SAT,313083
+engine,syngovia,dead-edge,Select Series->Drag the series into a segment,SAT,295250
+engine,syngovia,dead-edge,Drag the series into a segment->Right-click on Series Panel,SAT,295792
+engine,syngovia,dead-edge,Right-click on Series Panel->Insert before,SAT,311792
+engine,syngovia,dead-edge,Right-click on Series Panel->Replace,SAT,293958
+engine,syngovia,dead-edge,Favorite Tools Panel->More,SAT,323292
+engine,syngovia,dead-edge,right-click on icon->Add to Favorites,SAT,313750
+engine,syngovia,dead-edge,right-click on favorite icon->Remove from Favorites,SAT,322750
+engine,syngovia,dead-edge,Patient->Favorite Tools Panel,SAT,328291
+engine,syngovia,dead-edge,MM Reading->Patient,SAT,304000
+engine,syngovia,dead-edge,CT Reading->Patient,SAT,310250
+engine,syngovia,dead-edge,MR Reading->Patient,SAT,294583
+engine,syngovia,dead-edge,SPECT Reading->Patient,SAT,293791
+engine,syngovia,dead-edge,PET Reading->Patient,SAT,293000
+engine,syngovia,dead-edge,CR Reading->Patient,SAT,293541
+engine,syngovia,dead-edge,RF&XA Reading->Patient,SAT,292375
+engine,syngovia,dead-edge,Ultrasound Reading->Patient,SAT,291500
+engine,syngovia,dead-edge,MG Reading->Patient,SAT,289292
+engine,syngovia,dead-edge,Patient->select image segment(s),SAT,314500
+engine,syngovia,dead-edge,Patient->Information,SAT,331833
+engine,syngovia,dead-edge,Single Sign On->Patient Browser,SAT,339667
+engine,syngovia,dead-edge,OK->Patient Browser,SAT,307833
+engine,syngovia,dead-edge,Patient Browser->Delete the search criteria in the Quick Search field,SAT,310041
+engine,syngovia,dead-edge,"Patient Browser->More
+Filters",SAT,303000
+engine,syngovia,dead-edge,Patient Browser->Enter search criteria in the Quick Search field,SAT,302959
+engine,syngovia,dead-edge,Patient Browser->More Work Lists,SAT,302750
+engine,syngovia,dead-edge,Patient Browser->select a work list from work list bar,SAT,310041
+engine,syngovia,dead-edge,select study from Results list->Delete,SAT,320416
+engine,syngovia,dead-edge,select series from Series list->Delete,SAT,320791
+engine,syngovia,dead-edge,select instance from Instances list->Delete,SAT,306125
+engine,syngovia,dead-edge,Patient->Patient Browser,SAT,322167
+engine,syngovia,dead-edge,Patient->Minimize,SAT,326875
+engine,syngovia,dead-edge,Patient->Close,SAT,299833
+engine,syngovia,dead-edge,Patient Browser->Minimize,SAT,297167
+engine,syngovia,dead-edge,Patient Browser->Close,SAT,297250
+engine,syngovia,dead-edge,Patient->Layout Gallery,SAT,301041
+engine,syngovia,dead-edge,Patient->Online Help,SAT,902417
+engine,syngovia,dead-edge,Patient->Configuration Panel,SAT,344666
+engine,syngovia,dead-edge,Patient Browser->Online Help,SAT,307625
+engine,syngovia,dead-edge,Patient Browser->Configuration Panel,SAT,295500
+engine,syngovia,dead-edge,Open->Patient,SAT,318333
+engine,syngovia,dead-edge,Patient->Series Panel,SAT,306708
+engine,syngovia,dead-edge,More->Tool Gallery,SAT,305500
+engine,syngovia,dead-edge,"Tool Gallery->NextStudy&
+PreviousStudy",SAT,305833
+engine,syngovia,dead-edge,Favorite Tools Panel->Synch,SAT,306166
+engine,syngovia,dead-edge,Favorite Tools Panel->Align,SAT,303000
+engine,syngovia,dead-edge,Favorite Tools Panel->Align Timepoints,SAT,308750
+engine,syngovia,dead-edge,top right corner menu->ROI Polygonal,SAT,315000
+engine,syngovia,dead-edge,top right corner menu->ROI Freehand,SAT,306208
+engine,syngovia,dead-edge,top right corner menu->VOI Sphere,SAT,296333
+engine,syngovia,dead-edge,top right corner menu->VOI Freehand,SAT,304083
+engine,syngovia,dead-edge,top right corner menu->ROI Circle,SAT,294416
+engine,syngovia,dead-edge,top right corner menu->Pixel Lens,SAT,293833
+engine,syngovia,dead-edge,top right corner menu->Angle,SAT,289125
+engine,syngovia,dead-edge,top right corner menu->Distance Polyline,SAT,287250
+engine,syngovia,dead-edge,top right corner menu->Marker,SAT,287791
+engine,syngovia,dead-edge,top right corner menu->Arrow,SAT,287208
+engine,syngovia,dead-edge,top right corner menu->Text,SAT,304292
+engine,syngovia,dead-edge,top right corner menu->Distance Line,SAT,287416
+engine,syngovia,dead-edge,top left corner menu->Correlated Cursors,SAT,291750
+engine,syngovia,dead-edge,top left corner menu->Movie,SAT,289709
+engine,syngovia,dead-edge,top left corner menu->Windowing,SAT,286750
+engine,syngovia,dead-edge,top left corner menu->Flip Vertical,SAT,288417
+engine,syngovia,dead-edge,top left corner menu->Rotate,SAT,284667
+engine,syngovia,dead-edge,top left corner menu->Fit to Acquisition Size,SAT,288667
+engine,syngovia,dead-edge,top left corner menu->Fit to Segment,SAT,289584
+engine,syngovia,dead-edge,top left corner menu->Zoom&Pan,SAT,291084
+engine,syngovia,dead-edge,top left corner menu->3D Reference Point,SAT,292959
+engine,syngovia,dead-edge,top left corner menu->Scroll,SAT,289542
+engine,syngovia,dead-edge,top left corner menu->Lock Reference Lines,SAT,287459
+engine,syngovia,dead-edge,top left corner menu->Bone Removal Auto,SAT,290084
+engine,syngovia,dead-edge,top left corner menu->Bone Removal Head,SAT,288250
+engine,syngovia,dead-edge,top left corner menu->Bone Removal Body,SAT,288292
+engine,syngovia,dead-edge,top left corner menu->Edit Bone Removal,SAT,290083
+engine,syngovia,dead-edge,top left corner menu->Bone Opacity,SAT,286542
+engine,syngovia,dead-edge,top left corner menu->Structure Isolation,SAT,288625
+engine,syngovia,dead-edge,top left corner menu->Bone Removal Leg,SAT,310042
+engine,syngovia,dead-edge,top left corner menu->Flip Horizontal,SAT,304375
+engine,syngovia,dead-edge,bottom left corner menu->VRT Thin,SAT,303042
+engine,syngovia,dead-edge,bottom left corner menu->VRT,SAT,292833
+engine,syngovia,dead-edge,bottom left corner menu->VRT&MIP,SAT,292917
+engine,syngovia,dead-edge,bottom left corner menu->Cinematic VRT,SAT,292625
+engine,syngovia,dead-edge,bottom left corner menu->MinIP Thin,SAT,290833
+engine,syngovia,dead-edge,bottom left corner menu->MIP Thin,SAT,299250
+engine,syngovia,dead-edge,bottom left corner menu->MIP,SAT,304792
+engine,syngovia,dead-edge,bottom left corner menu->DRR,SAT,310458
+engine,syngovia,dead-edge,bottom left corner menu->MPR,SAT,287375
+engine,syngovia,dead-edge,bottom left corner menu->2D,SAT,302833
+engine,syngovia,dead-edge,bottom left corner menu->MPR Thick,SAT,310500
+engine,syngovia,dead-edge,bottom left corner menu->MPR&MPR,SAT,296042
+engine,syngovia,dead-edge,bottom left corner menu->VRT Gallery,SAT,299167
+engine,syngovia,dead-edge,bottom right corner menu->Color LUT,SAT,303417
+engine,syngovia,dead-edge,bottom right corner menu->Reset Windowing,SAT,298709
+engine,syngovia,dead-edge,bottom right corner menu->Presets,SAT,298583
+engine,syngovia,dead-edge,bottom right corner menu->Autoviews,SAT,300750
+engine,syngovia,dead-edge,top left corner menu->Save as Series,SAT,293375
+engine,syngovia,dead-edge,top left corner menu->Edit Result,SAT,289625
+engine,syngovia,dead-edge,top left corner menu->Vascular Ranges,SAT,290458
+engine,syngovia,dead-edge,top left corner menu->Spine Ranges,SAT,299042
+engine,syngovia,dead-edge,top left corner menu->Curved Ranges,SAT,294334
+engine,syngovia,dead-edge,top left corner menu->Radial Ranges,SAT,288834
+engine,syngovia,dead-edge,top left corner menu->Radial Sliced Ranges,SAT,292209
+engine,syngovia,dead-edge,top left corner menu->Parallel Ranges,SAT,297708
+engine,syngovia,dead-edge,top left corner menu->Ranges,SAT,284958
+engine,syngovia,dead-edge,top left corner menu->Clip Box,SAT,287667
+engine,syngovia,dead-edge,top left corner menu->Clip Plane Slab,SAT,299375
+engine,syngovia,dead-edge,top left corner menu->Clip Plane,SAT,298375
+engine,syngovia,dead-edge,top left corner menu->Punch,SAT,299291
+engine,syngovia,dead-edge,top left corner menu->Anatomy Visualizer,SAT,299750
+engine,syngovia,dead-edge,top left corner menu->Region Growing,SAT,305625
+engine,syngovia,dead-edge,top left corner menu->Table Removal,SAT,310584
+engine,syngovia,dead-edge,top left corner menu->Visual Alignment,SAT,301042
+engine,syngovia,dead-edge,top left corner menu->Shutters On&Off,SAT,290125
+engine,syngovia,dead-edge,top left corner menu->Home Position,SAT,299291
+engine,syngovia,dead-edge,top left corner menu->Automatic Registration,SAT,306375
+engine,syngovia,dead-edge,select image segment(s)->Favorite Tools Panel,SAT,302625
+engine,syngovia,dead-edge,Tool Gallery->Time curve,SAT,300250
+engine,syngovia,dead-edge,Favorite Tools Panel->Full text,SAT,306750
+engine,syngovia,dead-edge,Favorite Tools Panel->Custom text,SAT,301958
+engine,syngovia,dead-edge,Favorite Tools Panel->Hide Lines,SAT,291000
+engine,syngovia,dead-edge,Tool Gallery->Time ROI,SAT,291250
+engine,syngovia,dead-edge,Tool Gallery->Define Vessel,SAT,300459
+engine,syngovia,dead-edge,Tool Gallery->New Combine,SAT,303375
+engine,syngovia,dead-edge,Tool Gallery->Show Vessel,SAT,296542
+engine,syngovia,dead-edge,Tool Gallery->Coronary Tree,SAT,285791
+engine,syngovia,dead-edge,Tool Gallery->Heart Isolation,SAT,290500
+engine,syngovia,dead-edge,Tool Gallery->Subtraction,SAT,301333
+engine,syngovia,dead-edge,Tool Gallery->Addition,SAT,289459
+engine,syngovia,dead-edge,Tool Gallery->Multiplication,SAT,298000
+engine,syngovia,dead-edge,Tool Gallery->Division,SAT,297458
+engine,syngovia,dead-edge,Tool Gallery->Arithmetic Mean,SAT,289083
+engine,syngovia,dead-edge,Tool Gallery->Motion Correction,SAT,298709
+engine,syngovia,dead-edge,Tool Gallery->ADC&b-value,SAT,298583
+engine,syngovia,dead-edge,Tool Gallery->2D Distortion Correction,SAT,292042
+engine,syngovia,dead-edge,Tool Gallery->Image Filter& Smooth,SAT,299375
+engine,syngovia,dead-edge,Tool Gallery->New Compose,SAT,297916
+engine,syngovia,dead-edge,Tool Gallery->CT Lung Change,SAT,291750
+engine,syngovia,dead-edge,Tool Gallery->Lung CAD,SAT,299125
+engine,syngovia,dead-edge,select study from Results list->Print,SAT,313583
+engine,syngovia,dead-edge,select series from Series list->Print,SAT,313542
+engine,syngovia,dead-edge,select instance from Instances list->Print,SAT,293792
+engine,syngovia,dead-edge,select series from Series list->Correct,SAT,298000
+engine,syngovia,dead-edge,select instance from Instances list->Correct,SAT,293834
+engine,syngovia,dead-edge,select instance from Instances list->Export,SAT,308625
+engine,syngovia,dead-edge,select instance from Instances list->Import,SAT,298625
+engine,syngovia,dead-edge,select series from Series list->Export,SAT,286500
+engine,syngovia,dead-edge,select series from Series list->Import,SAT,285292
+engine,syngovia,dead-edge,select study from Results list->Correct,SAT,286792
+engine,syngovia,dead-edge,select study from Results list->Export,SAT,283458
+engine,syngovia,dead-edge,select study from Results list->Import,SAT,292042
+engine,syngovia,dead-edge,Favorite Tools Panel->Print Image,SAT,310833
+engine,syngovia,dead-edge,Favorite Tools Panel->Hide Graphics,SAT,291042
+engine,syngovia,dead-edge,Favorite Tools Panel->Print Layout,SAT,293541
+engine,syngovia,dead-edge,Favorite Tools Panel->Print Stack,SAT,290916
+engine,syngovia,dead-edge,select image segment(s)->top left corner menu,SAT,310083
+engine,syngovia,dead-edge,select image segment(s)->top right corner menu,SAT,300958
+engine,syngovia,dead-edge,select image segment(s)->bottom left corner menu,SAT,294291
+engine,syngovia,dead-edge,select image segment(s)->bottom right corner menu,SAT,298542
+engine,syngovia,dead-edge,Tool Gallery->Assisted Perpendicular,SAT,304625
+engine,syngovia,dead-edge,Favorite Tools Panel->select an icon from Favorite Tools,SAT,296792
+engine,syngovia,dead-edge,select an icon from Favorite Tools->right-click on favorite icon,SAT,324208
+engine,syngovia,dead-edge,Tool Gallery->select a tool from Tool Gallery,SAT,308958
+engine,syngovia,dead-edge,select a tool from Tool Gallery->right-click on icon,SAT,316042
+engine,syngovia,dead-edge,select a tool from Tool Gallery->drag icon to the Favorite Tools Panel,SAT,311833
+engine,syngovia,dead-edge,Patient->LayoutGallery icon,SAT,322000
+engine,syngovia,dead-edge,LayoutGallery icon->select a layout,SAT,303500
+engine,syngovia,dead-edge,Patient->Findings Panel,SAT,304625
+engine,syngovia,dead-edge,Findings Panel->create a non-measurement finding,SAT,298167
+engine,syngovia,dead-edge,create a non-measurement finding->select finding type,SAT,308333
+engine,syngovia,dead-edge,select finding type->draw the measurements,SAT,307000
+engine,syngovia,dead-edge,create measurements->create a finding,SAT,308333
+engine,syngovia,dead-edge,create a finding->assign finding type,SAT,302167
+engine,syngovia,dead-edge,Findings Panel->create measurements,SAT,304292
+engine,syngovia,dead-edge,draw the measurements->specify the findings attributes,SAT,303250
+engine,syngovia,dead-edge,assign finding type->specify the findings attributes,SAT,316375
+engine,syngovia,dead-edge,"specify the findings attributes->export
+findings",SAT,316250
+engine,syngovia,dead-edge,Findings Navigator->review findings,SAT,329000
+engine,syngovia,dead-edge,Findings Navigator->modify findings,SAT,299000
+engine,syngovia,dead-edge,review findings->include findings in the report,SAT,313375
+engine,syngovia,dead-edge,modify findings->include findings in the report,SAT,294166
+engine,syngovia,dead-edge,Patient->Findings Navigator,SAT,312000
+engine,syngovia,dead-edge,close->Discard Changes,SAT,328042
+engine,syngovia,dead-edge,Add to Favorites->],SAT,315083
+engine,syngovia,dead-edge,drag icon to the Favorite Tools Panel->],SAT,315250
+engine,syngovia,dead-edge,Save as Series->close,SAT,322833
+engine,syngovia,dead-edge,Edit Result->close,SAT,296667
+engine,syngovia,dead-edge,Vascular Ranges->close,SAT,291500
+engine,syngovia,dead-edge,Spine Ranges->close,SAT,304833
+engine,syngovia,dead-edge,Curved Ranges->close,SAT,296291
+engine,syngovia,dead-edge,Radial Ranges->close,SAT,299792
+engine,syngovia,dead-edge,Radial Sliced Ranges->close,SAT,308583
+engine,syngovia,dead-edge,Parallel Ranges->close,SAT,297167
+engine,syngovia,dead-edge,Ranges->close,SAT,293875
+engine,syngovia,dead-edge,Clip Box->close,SAT,294542
+engine,syngovia,dead-edge,Clip Plane Slab->close,SAT,309375
+engine,syngovia,dead-edge,Clip Plane->close,SAT,302625
+engine,syngovia,dead-edge,Punch->close,SAT,288958
+engine,syngovia,dead-edge,Anatomy Visualizer->close,SAT,307750
+engine,syngovia,dead-edge,Region Growing->close,SAT,292208
+engine,syngovia,dead-edge,Table Removal->close,SAT,302750
+engine,syngovia,dead-edge,Bone Opacity->close,SAT,293209
+engine,syngovia,dead-edge,Edit Bone Removal->close,SAT,332584
+engine,syngovia,dead-edge,Structure Isolation->close,SAT,302625
+engine,syngovia,dead-edge,Bone Removal Leg->close,SAT,308291
+engine,syngovia,dead-edge,Bone Removal Body->close,SAT,293083
+engine,syngovia,dead-edge,Bone Removal Head->close,SAT,293292
+engine,syngovia,dead-edge,Bone Removal Auto->close,SAT,308708
+engine,syngovia,dead-edge,Lock Reference Lines->close,SAT,292333
+engine,syngovia,dead-edge,3D Reference Point->close,SAT,317750
+engine,syngovia,dead-edge,Automatic Registration->close,SAT,308417
+engine,syngovia,dead-edge,Visual Alignment->close,SAT,302250
+engine,syngovia,dead-edge,Shutters On&Off->close,SAT,299458
+engine,syngovia,dead-edge,Home Position->close,SAT,301625
+engine,syngovia,dead-edge,Fit to Acquisition Size->close,SAT,309791
+engine,syngovia,dead-edge,Fit to Segment->close,SAT,297083
+engine,syngovia,dead-edge,Zoom&Pan->close,SAT,291417
+engine,syngovia,dead-edge,Flip Vertical->close,SAT,294292
+engine,syngovia,dead-edge,Flip Horizontal->close,SAT,302083
+engine,syngovia,dead-edge,Rotate->close,SAT,297667
+engine,syngovia,dead-edge,Correlated Cursors->close,SAT,309708
+engine,syngovia,dead-edge,Windowing->close,SAT,318583
+engine,syngovia,dead-edge,Movie->close,SAT,294666
+engine,syngovia,dead-edge,Scroll->close,SAT,299625
+engine,syngovia,dead-edge,Save as Series->Save and Send,SAT,300959
+engine,syngovia,dead-edge,Save as Series->Save and Pause,SAT,323083
+engine,syngovia,dead-edge,Edit Result->Save and Send,SAT,303791
+engine,syngovia,dead-edge,Edit Result->Save and Pause,SAT,329750
+engine,syngovia,dead-edge,Vascular Ranges->Save and Send,SAT,312417
+engine,syngovia,dead-edge,Vascular Ranges->Save and Pause,SAT,302208
+engine,syngovia,dead-edge,Spine Ranges->Save and Send,SAT,305125
+engine,syngovia,dead-edge,Spine Ranges->Save and Pause,SAT,309792
+engine,syngovia,dead-edge,Curved Ranges->Save and Send,SAT,305500
+engine,syngovia,dead-edge,Curved Ranges->Save and Pause,SAT,317834
+engine,syngovia,dead-edge,Radial Ranges->Save and Send,SAT,305833
+engine,syngovia,dead-edge,Radial Ranges->Save and Pause,SAT,319791
+engine,syngovia,dead-edge,Radial Sliced Ranges->Save and Send,SAT,302208
+engine,syngovia,dead-edge,Radial Sliced Ranges->Save and Pause,SAT,317875
+engine,syngovia,dead-edge,Parallel Ranges->Save and Send,SAT,295833
+engine,syngovia,dead-edge,Parallel Ranges->Save and Pause,SAT,310584
+engine,syngovia,dead-edge,Ranges->Save and Send,SAT,314042
+engine,syngovia,dead-edge,Ranges->Save and Pause,SAT,301208
+engine,syngovia,dead-edge,Clip Box->Save and Send,SAT,341334
+engine,syngovia,dead-edge,Clip Box->Save and Pause,SAT,311167
+engine,syngovia,dead-edge,Clip Plane Slab->Save and Send,SAT,301458
+engine,syngovia,dead-edge,Clip Plane Slab->Save and Pause,SAT,295583
+engine,syngovia,dead-edge,Clip Plane->Save and Send,SAT,319792
+engine,syngovia,dead-edge,Clip Plane->Save and Pause,SAT,316875
+engine,syngovia,dead-edge,Punch->Save and Send,SAT,303125
+engine,syngovia,dead-edge,Punch->Save and Pause,SAT,296125
+engine,syngovia,dead-edge,Anatomy Visualizer->Save and Send,SAT,297875
+engine,syngovia,dead-edge,Anatomy Visualizer->Save and Pause,SAT,295250
+engine,syngovia,dead-edge,Bone Opacity->Save and Send,SAT,302042
+engine,syngovia,dead-edge,Bone Opacity->Save and Pause,SAT,319583
+engine,syngovia,dead-edge,Edit Bone Removal->Save and Send,SAT,337958
+engine,syngovia,dead-edge,Edit Bone Removal->Save and Pause,SAT,302750
+engine,syngovia,dead-edge,Structure Isolation->Save and Send,SAT,321250
+engine,syngovia,dead-edge,Structure Isolation->Save and Pause,SAT,295042
+engine,syngovia,dead-edge,Bone Removal Leg->Save and Send,SAT,301166
+engine,syngovia,dead-edge,3D Reference Point->Save and Send,SAT,292667
+engine,syngovia,dead-edge,3D Reference Point->Save and Pause,SAT,321041
+engine,syngovia,dead-edge,Scroll->Save and Send,SAT,318834
+engine,syngovia,dead-edge,Scroll->Save and Pause,SAT,301083
+engine,syngovia,dead-edge,Movie->Save and Send,SAT,312667
+engine,syngovia,dead-edge,Movie->Save and Pause,SAT,319416
+engine,syngovia,dead-edge,Windowing->Save and Send,SAT,301625
+engine,syngovia,dead-edge,Windowing->Save and Pause,SAT,319042
+engine,syngovia,dead-edge,Correlated Cursors->Save and Send,SAT,304083
+engine,syngovia,dead-edge,Correlated Cursors->Save and Pause,SAT,318250
+engine,syngovia,dead-edge,Rotate->Save and Send,SAT,310209
+engine,syngovia,dead-edge,Rotate->Save and Pause,SAT,302167
+engine,syngovia,dead-edge,Flip Horizontal->Save and Send,SAT,309208
+engine,syngovia,dead-edge,Flip Horizontal->Save and Pause,SAT,308750
+engine,syngovia,dead-edge,Flip Vertical->Save and Send,SAT,302625
+engine,syngovia,dead-edge,Flip Vertical->Save and Pause,SAT,319417
+engine,syngovia,dead-edge,Zoom&Pan->Save and Send,SAT,301292
+engine,syngovia,dead-edge,Zoom&Pan->Save and Pause,SAT,310666
+engine,syngovia,dead-edge,Fit to Segment->Save and Send,SAT,316792
+engine,syngovia,dead-edge,Home Position->Save and Send,SAT,302083
+engine,syngovia,dead-edge,Home Position->Save and Pause,SAT,319625
+engine,syngovia,dead-edge,Shutters On&Off->Save and Pause,SAT,308541
+engine,syngovia,dead-edge,Visual Alignment->Save and Pause,SAT,299125
+engine,syngovia,dead-edge,Automatic Registration->Save and Pause,SAT,291917
+engine,syngovia,dead-edge,3D Reference Point->Automatic Registration,SAT,333291
+engine,syngovia,dead-edge,Bone Removal Body->Save and Pause,SAT,297458
+engine,syngovia,dead-edge,Bone Removal Head->Save and Pause,SAT,300334
+engine,syngovia,dead-edge,Bone Removal Auto->Save and Pause,SAT,312292
+engine,syngovia,dead-edge,Lock Reference Lines->Save and Pause,SAT,307583
+engine,syngovia,dead-edge,Bone Removal Leg->Save and Pause,SAT,286250
+engine,syngovia,dead-edge,Flip Horizontal->Fit to Acquisition Size,SAT,291125
+engine,syngovia,dead-edge,Movie->Visual Alignment,SAT,285750
+engine,syngovia,dead-edge,Flip Vertical->Rotate,SAT,285209
+engine,syngovia,dead-edge,Shutters On&Off->Save and Send,SAT,299125
+engine,syngovia,dead-edge,Fit to Acquisition Size->Save and Send,SAT,291042
+engine,syngovia,dead-edge,Visual Alignment->Save and Send,SAT,286250
+engine,syngovia,dead-edge,Automatic Registration->Save and Send,SAT,283542
+engine,syngovia,dead-edge,Lock Reference Lines->Save and Send,SAT,293875
+engine,syngovia,dead-edge,Bone Removal Auto->Save and Send,SAT,285125
+engine,syngovia,dead-edge,Bone Removal Body->Save and Send,SAT,285709
+engine,syngovia,dead-edge,Bone Removal Head->Save and Send,SAT,282208
+engine,syngovia,dead-edge,2D->Save and Pause,SAT,296750
+engine,syngovia,dead-edge,2D->Save and Send,SAT,295375
+engine,syngovia,dead-edge,2D->close,SAT,292375
+engine,syngovia,dead-edge,VRT&MIP->close,SAT,285917
+engine,syngovia,dead-edge,VRT&MIP->Save and Pause,SAT,295000
+engine,syngovia,dead-edge,VRT&MIP->Save and Send,SAT,299000
+engine,syngovia,dead-edge,MPR->close,SAT,310583
+engine,syngovia,dead-edge,MPR->Save and Pause,SAT,308750
+engine,syngovia,dead-edge,MPR->Save and Send,SAT,309292
+engine,syngovia,dead-edge,MPR Thick->close,SAT,318333
+engine,syngovia,dead-edge,MPR Thick->Save and Pause,SAT,299375
+engine,syngovia,dead-edge,MPR Thick->Save and Send,SAT,302500
+engine,syngovia,dead-edge,MPR&MPR->close,SAT,305583
+engine,syngovia,dead-edge,MPR&MPR->Save and Pause,SAT,293625
+engine,syngovia,dead-edge,MPR&MPR->Save and Send,SAT,303500
+engine,syngovia,dead-edge,DRR->close,SAT,315042
+engine,syngovia,dead-edge,DRR->Save and Pause,SAT,296917
+engine,syngovia,dead-edge,DRR->Save and Send,SAT,301042
+engine,syngovia,dead-edge,MIP->close,SAT,297666
+engine,syngovia,dead-edge,MIP->Save and Pause,SAT,298042
+engine,syngovia,dead-edge,MIP->Save and Send,SAT,298291
+engine,syngovia,dead-edge,MIP Thin->close,SAT,307458
+engine,syngovia,dead-edge,MIP Thin->Save and Pause,SAT,318625
+engine,syngovia,dead-edge,MIP Thin->Save and Send,SAT,309583
+engine,syngovia,dead-edge,MinIP Thin->close,SAT,309167
+engine,syngovia,dead-edge,MinIP Thin->Save and Pause,SAT,318292
+engine,syngovia,dead-edge,MinIP Thin->Save and Send,SAT,300792
+engine,syngovia,dead-edge,VRT->close,SAT,315625
+engine,syngovia,dead-edge,VRT->Save and Pause,SAT,292166
+engine,syngovia,dead-edge,VRT->Save and Send,SAT,312500
+engine,syngovia,dead-edge,VRT Thin->close,SAT,318750
+engine,syngovia,dead-edge,VRT Thin->Save and Pause,SAT,310125
+engine,syngovia,dead-edge,VRT Thin->Save and Send,SAT,310000
+engine,syngovia,dead-edge,Cinematic VRT->close,SAT,296958
+engine,syngovia,dead-edge,Cinematic VRT->Save and Send,SAT,308000
+engine,syngovia,dead-edge,Cinematic VRT->Save and Pause,SAT,298916
+engine,syngovia,dead-edge,VRT Gallery->close,SAT,305625
+engine,syngovia,dead-edge,VRT Gallery->Save and Pause,SAT,306333
+engine,syngovia,dead-edge,VRT Gallery->Save and Send,SAT,295750
+engine,syngovia,dead-edge,ROI Polygonal->close,SAT,291917
+engine,syngovia,dead-edge,ROI Polygonal->Save and Pause,SAT,295792
+engine,syngovia,dead-edge,ROI Polygonal->Save and Send,SAT,309666
+engine,syngovia,dead-edge,ROI Freehand->close,SAT,307958
+engine,syngovia,dead-edge,ROI Freehand->Save and Pause,SAT,301583
+engine,syngovia,dead-edge,ROI Freehand->Save and Send,SAT,315875
+engine,syngovia,dead-edge,VOI Sphere->close,SAT,309083
+engine,syngovia,dead-edge,VOI Sphere->Save and Pause,SAT,304875
+engine,syngovia,dead-edge,VOI Sphere->Save and Send,SAT,310084
+engine,syngovia,dead-edge,VOI Freehand->close,SAT,297833
+engine,syngovia,dead-edge,VOI Freehand->Save and Pause,SAT,296250
+engine,syngovia,dead-edge,VOI Freehand->Save and Send,SAT,309958
+engine,syngovia,dead-edge,ROI Circle->close,SAT,291709
+engine,syngovia,dead-edge,ROI Circle->Save and Pause,SAT,295041
+engine,syngovia,dead-edge,ROI Circle->Save and Send,SAT,326333
+engine,syngovia,dead-edge,Pixel Lens->close,SAT,307708
+engine,syngovia,dead-edge,Pixel Lens->Save and Pause,SAT,297958
+engine,syngovia,dead-edge,Pixel Lens->Save and Send,SAT,316000
+engine,syngovia,dead-edge,Angle->close,SAT,306167
+engine,syngovia,dead-edge,Angle->Save and Pause,SAT,313666
+engine,syngovia,dead-edge,Angle->Save and Send,SAT,332250
+engine,syngovia,dead-edge,Distance Polyline->close,SAT,302125
+engine,syngovia,dead-edge,Distance Polyline->Save and Pause,SAT,290417
+engine,syngovia,dead-edge,Distance Polyline->Save and Send,SAT,302250
+engine,syngovia,dead-edge,Marker->close,SAT,305500
+engine,syngovia,dead-edge,Marker->Save and Pause,SAT,311292
+engine,syngovia,dead-edge,Marker->Save and Send,SAT,312334
+engine,syngovia,dead-edge,Arrow->close,SAT,297750
+engine,syngovia,dead-edge,Arrow->Save and Pause,SAT,312667
+engine,syngovia,dead-edge,Arrow->Save and Send,SAT,304375
+engine,syngovia,dead-edge,Text->close,SAT,305625
+engine,syngovia,dead-edge,Text->Save and Pause,SAT,312416
+engine,syngovia,dead-edge,Text->Save and Send,SAT,305292
+engine,syngovia,dead-edge,Distance Line->close,SAT,289542
+engine,syngovia,dead-edge,Distance Line->Save and Pause,SAT,295708
+engine,syngovia,dead-edge,Distance Line->Save and Send,SAT,304292
+engine,syngovia,dead-edge,Color LUT->close,SAT,296750
+engine,syngovia,dead-edge,Color LUT->Save and Pause,SAT,307208
+engine,syngovia,dead-edge,Color LUT->Save and Send,SAT,309667
+engine,syngovia,dead-edge,Reset Windowing->close,SAT,315875
+engine,syngovia,dead-edge,Reset Windowing->Save and Pause,SAT,304834
+engine,syngovia,dead-edge,Reset Windowing->Save and Send,SAT,315083
+engine,syngovia,dead-edge,Presets->close,SAT,314750
+engine,syngovia,dead-edge,Presets->Save and Pause,SAT,296250
+engine,syngovia,dead-edge,Presets->Save and Send,SAT,310167
+engine,syngovia,dead-edge,Autoviews->close,SAT,298750
+engine,syngovia,dead-edge,Autoviews->Save and Pause,SAT,317583
+engine,syngovia,dead-edge,Autoviews->Save and Send,SAT,309166
+engine,syngovia,dead-edge,More->close,SAT,324417
+engine,syngovia,dead-edge,More->Save and Pause,SAT,318916
+engine,syngovia,dead-edge,More->Save and Send,SAT,305042
+engine,syngovia,dead-edge,Synch->close,SAT,311166
+engine,syngovia,dead-edge,Synch->Save and Pause,SAT,292083
+engine,syngovia,dead-edge,Synch->Save and Send,SAT,302167
+engine,syngovia,dead-edge,Align->close,SAT,305667
+engine,syngovia,dead-edge,Align->Save and Pause,SAT,297542
+engine,syngovia,dead-edge,Align->Save and Send,SAT,313250
+engine,syngovia,dead-edge,Align Timepoints->close,SAT,304625
+engine,syngovia,dead-edge,Align Timepoints->Save and Pause,SAT,312000
+engine,syngovia,dead-edge,Align Timepoints->Save and Send,SAT,310584
+engine,syngovia,dead-edge,Full text->close,SAT,297167
+engine,syngovia,dead-edge,Full text->Save and Pause,SAT,333250
+engine,syngovia,dead-edge,Full text->Save and Send,SAT,310042
+engine,syngovia,dead-edge,Custom text->close,SAT,322958
+engine,syngovia,dead-edge,Custom text->Save and Pause,SAT,306208
+engine,syngovia,dead-edge,Custom text->Save and Send,SAT,316958
+engine,syngovia,dead-edge,Hide Lines->close,SAT,314000
+engine,syngovia,dead-edge,Hide Lines->Save and Pause,SAT,297041
+engine,syngovia,dead-edge,Hide Lines->Save and Send,SAT,311417
+engine,syngovia,dead-edge,Print Image->close,SAT,305458
+engine,syngovia,dead-edge,Print Image->Save and Pause,SAT,290167
+engine,syngovia,dead-edge,Print Image->Save and Send,SAT,308542
+engine,syngovia,dead-edge,Hide Graphics->close,SAT,305584
+engine,syngovia,dead-edge,Hide Graphics->Save and Pause,SAT,306083
+engine,syngovia,dead-edge,Hide Graphics->Save and Send,SAT,301166
+engine,syngovia,dead-edge,Print Layout->close,SAT,309375
+engine,syngovia,dead-edge,Print Layout->Save and Pause,SAT,310500
+engine,syngovia,dead-edge,Print Layout->Save and Send,SAT,309291
+engine,syngovia,dead-edge,Print Stack->close,SAT,310292
+engine,syngovia,dead-edge,Print Stack->Save and Pause,SAT,305167
+engine,syngovia,dead-edge,Print Stack->Save and Send,SAT,315958
+engine,syngovia,dead-edge,select an icon from Favorite Tools->close,SAT,313042
+engine,syngovia,dead-edge,select an icon from Favorite Tools->Save and Pause,SAT,304208
+engine,syngovia,dead-edge,select an icon from Favorite Tools->Save and Send,SAT,310459
+engine,syngovia,dead-edge,"NextStudy&
+PreviousStudy->close",SAT,307875
+engine,syngovia,dead-edge,"NextStudy&
+PreviousStudy->Save and Pause",SAT,298375
+engine,syngovia,dead-edge,"NextStudy&
+PreviousStudy->Save and Send",SAT,299500
+engine,syngovia,dead-edge,Time curve->close,SAT,306583
+engine,syngovia,dead-edge,Time curve->Save and Pause,SAT,295041
+engine,syngovia,dead-edge,Time curve->Save and Send,SAT,308958
+engine,syngovia,dead-edge,Time ROI->close,SAT,299708
+engine,syngovia,dead-edge,Time ROI->Save and Pause,SAT,314625
+engine,syngovia,dead-edge,Time ROI->Save and Send,SAT,310833
+engine,syngovia,dead-edge,Define Vessel->close,SAT,312792
+engine,syngovia,dead-edge,Define Vessel->Save and Pause,SAT,308084
+engine,syngovia,dead-edge,Define Vessel->Save and Send,SAT,305750
+engine,syngovia,dead-edge,New Combine->close,SAT,297666
+engine,syngovia,dead-edge,New Combine->Save and Pause,SAT,298375
+engine,syngovia,dead-edge,New Combine->Save and Send,SAT,309208
+engine,syngovia,dead-edge,Show Vessel->close,SAT,291125
+engine,syngovia,dead-edge,Show Vessel->Save and Pause,SAT,305500
+engine,syngovia,dead-edge,Show Vessel->Save and Send,SAT,312583
+engine,syngovia,dead-edge,Coronary Tree->close,SAT,302375
+engine,syngovia,dead-edge,Coronary Tree->Save and Pause,SAT,303333
+engine,syngovia,dead-edge,Coronary Tree->Save and Send,SAT,303792
+engine,syngovia,dead-edge,Heart Isolation->close,SAT,307500
+engine,syngovia,dead-edge,Heart Isolation->Save and Pause,SAT,305667
+engine,syngovia,dead-edge,Heart Isolation->Save and Send,SAT,310250
+engine,syngovia,dead-edge,Subtraction->close,SAT,299708
+engine,syngovia,dead-edge,Subtraction->Save and Pause,SAT,295375
+engine,syngovia,dead-edge,Subtraction->Save and Send,SAT,302167
+engine,syngovia,dead-edge,Addition->close,SAT,295875
+engine,syngovia,dead-edge,Addition->Save and Pause,SAT,294917
+engine,syngovia,dead-edge,Addition->Save and Send,SAT,311625
+engine,syngovia,dead-edge,Multiplication->close,SAT,295917
+engine,syngovia,dead-edge,Multiplication->Save and Pause,SAT,300500
+engine,syngovia,dead-edge,Multiplication->Save and Send,SAT,296875
+engine,syngovia,dead-edge,Division->close,SAT,291792
+engine,syngovia,dead-edge,Division->Save and Pause,SAT,296250
+engine,syngovia,dead-edge,Division->Save and Send,SAT,300875
+engine,syngovia,dead-edge,Arithmetic Mean->close,SAT,298000
+engine,syngovia,dead-edge,Arithmetic Mean->Save and Pause,SAT,312750
+engine,syngovia,dead-edge,Arithmetic Mean->Save and Send,SAT,309958
+engine,syngovia,dead-edge,Motion Correction->close,SAT,291250
+engine,syngovia,dead-edge,Motion Correction->Save and Pause,SAT,313375
+engine,syngovia,dead-edge,Motion Correction->Save and Send,SAT,296250
+engine,syngovia,dead-edge,ADC&b-value->close,SAT,313000
+engine,syngovia,dead-edge,ADC&b-value->Save and Pause,SAT,290167
+engine,syngovia,dead-edge,ADC&b-value->Save and Send,SAT,327958
+engine,syngovia,dead-edge,2D Distortion Correction->close,SAT,298084
+engine,syngovia,dead-edge,2D Distortion Correction->Save and Pause,SAT,318458
+engine,syngovia,dead-edge,2D Distortion Correction->Save and Send,SAT,307208
+engine,syngovia,dead-edge,Image Filter& Smooth->close,SAT,296542
+engine,syngovia,dead-edge,Image Filter& Smooth->Save and Pause,SAT,299125
+engine,syngovia,dead-edge,Image Filter& Smooth->Save and Send,SAT,301208
+engine,syngovia,dead-edge,New Compose->close,SAT,314042
+engine,syngovia,dead-edge,New Compose->Save and Pause,SAT,306292
+engine,syngovia,dead-edge,New Compose->Save and Send,SAT,308125
+engine,syngovia,dead-edge,CT Lung Change->close,SAT,305041
+engine,syngovia,dead-edge,CT Lung Change->Save and Pause,SAT,296250
+engine,syngovia,dead-edge,CT Lung Change->Save and Send,SAT,310958
+engine,syngovia,dead-edge,Lung CAD->close,SAT,295584
+engine,syngovia,dead-edge,Lung CAD->Save and Pause,SAT,326750
+engine,syngovia,dead-edge,Lung CAD->Save and Send,SAT,310958
+engine,syngovia,dead-edge,Assisted Perpendicular->close,SAT,297291
+engine,syngovia,dead-edge,Assisted Perpendicular->Save and Pause,SAT,289209
+engine,syngovia,dead-edge,Assisted Perpendicular->Save and Send,SAT,320375
+engine,syngovia,dead-edge,select a tool from Tool Gallery->close,SAT,315083
+engine,syngovia,dead-edge,select a tool from Tool Gallery->Save and Pause,SAT,296500
+engine,syngovia,dead-edge,select a tool from Tool Gallery->Save and Send,SAT,310959
+engine,syngovia,dead-edge,Configuration Panel->],SAT,309958
+engine,syngovia,dead-edge,Close->],SAT,293916
+engine,syngovia,dead-edge,Online Help->],SAT,287792
+engine,syngovia,dead-edge,Minimize->],SAT,313958
+engine,syngovia,dead-edge,confirm->],SAT,314375
+engine,syngovia,dead-edge,Print->],SAT,296167
+engine,syngovia,dead-edge,Import->],SAT,294250
+engine,syngovia,dead-edge,Export->],SAT,295708
+engine,syngovia,dead-edge,Correct->],SAT,293875
+engine,syngovia,dead-edge,Delete->],SAT,296334
+engine,syngovia,dead-edge,Abort search->],SAT,300625
+engine,syngovia,dead-edge,drag&drop from More work list menu->],SAT,293250
+engine,syngovia,dead-edge,drag&drop to More work list menu->],SAT,311167
+engine,syngovia,dead-edge,Asterisk to add to favorite workflows->],SAT,309667
+engine,syngovia,dead-edge,Drag data into Patient tab->],SAT,285917
+engine,syngovia,dead-edge,Add into Demo List->],SAT,307792
+engine,syngovia,dead-edge,confirm info->],SAT,308167
+engine,syngovia,dead-edge,Save->],SAT,316542
+engine,syngovia,dead-edge,Save As->],SAT,292167
+engine,syngovia,dead-edge,Rename Layout->],SAT,307917
+engine,syngovia,dead-edge,"Expand&Collapse
+Hierarchy->]",SAT,302542
+engine,syngovia,dead-edge,Change View->],SAT,294875
+engine,syngovia,dead-edge,Expand&Collapse Series Panel->],SAT,309000
+engine,syngovia,dead-edge,Load Data->],SAT,296708
+engine,syngovia,dead-edge,Insert before->],SAT,285833
+engine,syngovia,dead-edge,Replace->],SAT,291708
+engine,syngovia,dead-edge,Remove from Favorites->],SAT,318083
+engine,syngovia,dead-edge,specify the findings attributes->],SAT,295250
+engine,syngovia,dead-edge,"export
+findings->]",SAT,299792
+engine,syngovia,dead-edge,review findings->],SAT,323791
+engine,syngovia,dead-edge,modify findings->],SAT,293958
+engine,syngovia,dead-edge,include findings in the report->],SAT,310416
+engine,syngovia,dead-edge,Save and Pause->],SAT,324833
+engine,syngovia,dead-edge,Discard Changes->],SAT,341375
+engine,syngovia,dead-edge,Save and Send->],SAT,309000
+engine,syngovia,dead-edge,select workflow->MI Reading,SAT,316541
+engine,syngovia,dead-edge,MI Reading->Patient,SAT,310833
+engine,syngovia,core,Single Sign On,SAT,372416
+engine,syngovia,reachable,[,SAT,323500
+engine,syngovia,false-optional,Single Sign On|[,SAT,322542
+engine,syngovia,core,Client,SAT,349166
+engine,syngovia,reachable,connect,SAT,323459
+engine,syngovia,false-optional,Client|connect,SAT,309375
+engine,syngovia,core,Server Selection,UNSAT,33458
+engine,syngovia,false-optional,Server Selection|[,UNSAT,98916
+engine,syngovia,core,enter user name,SAT,327917
+engine,syngovia,reachable,Client,SAT,320875
+engine,syngovia,false-optional,enter user name|Client,UNSAT,113667
+engine,syngovia,core,enter password,SAT,327917
+engine,syngovia,reachable,enter user name,SAT,330250
+engine,syngovia,false-optional,enter password|enter user name,UNSAT,118042
+engine,syngovia,core,select domain,SAT,334417
+engine,syngovia,reachable,enter password,SAT,319250
+engine,syngovia,false-optional,select domain|enter password,UNSAT,117417
+engine,syngovia,core,OK,SAT,330375
+engine,syngovia,reachable,select domain,SAT,321292
+engine,syngovia,false-optional,OK|select domain,UNSAT,115167
+engine,syngovia,core,select the server from the list,UNSAT,28167
+engine,syngovia,reachable,Server Selection,SAT,297083
+engine,syngovia,false-optional,select the server from the list|Server Selection,UNSAT,97167
+engine,syngovia,core,Set as home Server,UNSAT,27333
+engine,syngovia,reachable,enter a server name OR IP address OR host name,SAT,309375
+engine,syngovia,false-optional,Set as home Server|enter a server name OR IP address OR host name,UNSAT,102750
+engine,syngovia,false-optional,Set as home Server|select the server from the list,UNSAT,92458
+engine,syngovia,core,Patient,UNSAT,28584
+engine,syngovia,reachable,MM Reading,SAT,308625
+engine,syngovia,false-optional,Patient|MM Reading,UNSAT,114458
+engine,syngovia,false-optional,Patient|CT Reading,UNSAT,115875
+engine,syngovia,false-optional,Patient|MR Reading,UNSAT,117042
+engine,syngovia,false-optional,Patient|SPECT Reading,UNSAT,112959
+engine,syngovia,false-optional,Patient|PET Reading,UNSAT,111042
+engine,syngovia,false-optional,Patient|CR Reading,UNSAT,108834
+engine,syngovia,false-optional,Patient|RF&XA Reading,UNSAT,118125
+engine,syngovia,false-optional,Patient|Ultrasound Reading,UNSAT,108666
+engine,syngovia,false-optional,Patient|MG Reading,UNSAT,109709
+engine,syngovia,false-optional,Patient|Open,UNSAT,104042
+engine,syngovia,false-optional,Patient|MI Reading,UNSAT,113417
+engine,syngovia,core,connect,UNSAT,37792
+engine,syngovia,reachable,login with OS credentials,SAT,318375
+engine,syngovia,false-optional,connect|login with OS credentials,UNSAT,112375
+engine,syngovia,false-optional,connect|login with other credentials,UNSAT,106791
+engine,syngovia,core,Configuration Panel,UNSAT,27750
+engine,syngovia,reachable,Patient,SAT,299250
+engine,syngovia,false-optional,Configuration Panel|Patient,UNSAT,99917
+engine,syngovia,false-optional,Configuration Panel|Patient Browser,UNSAT,90791
+engine,syngovia,core,enter a server name OR IP address OR host name,UNSAT,27875
+engine,syngovia,false-optional,enter a server name OR IP address OR host name|Server Selection,UNSAT,90917
+engine,syngovia,core,Close,UNSAT,27791
+engine,syngovia,false-optional,Close|Patient,UNSAT,90500
+engine,syngovia,false-optional,Close|Patient Browser,UNSAT,93708
+engine,syngovia,core,Enter search criteria in the Quick Search field,UNSAT,27500
+engine,syngovia,reachable,Delete the search criteria in the Quick Search field,SAT,306833
+engine,syngovia,false-optional,Enter search criteria in the Quick Search field|Delete the search criteria in the Quick Search field,UNSAT,99458
+engine,syngovia,false-optional,Enter search criteria in the Quick Search field|OK,UNSAT,107875
+engine,syngovia,false-optional,Enter search criteria in the Quick Search field|Single Sign On,UNSAT,103875
+engine,syngovia,false-optional,Enter search criteria in the Quick Search field|Patient Browser,UNSAT,90750
+engine,syngovia,core,select study from Results list,UNSAT,38250
+engine,syngovia,reachable,Search,SAT,295166
+engine,syngovia,false-optional,select study from Results list|Search,UNSAT,99791
+engine,syngovia,false-optional,select study from Results list|select study from Results list,UNSAT,90583
+engine,syngovia,core,login with other credentials,SAT,327625
+engine,syngovia,reachable,select the server from the list,SAT,325000
+engine,syngovia,false-optional,login with other credentials|select the server from the list,SAT,308375
+engine,syngovia,core,login with OS credentials,SAT,342042
+engine,syngovia,false-optional,login with OS credentials|select the server from the list,SAT,322708
+engine,syngovia,core,Online Help,UNSAT,33667
+engine,syngovia,false-optional,Online Help|Patient,UNSAT,91458
+engine,syngovia,false-optional,Online Help|Patient Browser,UNSAT,90667
+engine,syngovia,core,Minimize,UNSAT,27667
+engine,syngovia,false-optional,Minimize|Patient,UNSAT,93500
+engine,syngovia,false-optional,Minimize|Patient Browser,UNSAT,90250
+engine,syngovia,core,Save Work List,UNSAT,37834
+engine,syngovia,reachable,"More
+Filters",SAT,294875
+engine,syngovia,false-optional,"Save Work List|More
+Filters",UNSAT,99542
+engine,syngovia,core,Create new Work List,UNSAT,27625
+engine,syngovia,false-optional,"Create new Work List|More
+Filters",UNSAT,90084
+engine,syngovia,core,"More
+Filters",UNSAT,39125
+engine,syngovia,reachable,Enter search criteria in the Quick Search field,SAT,1012209
+engine,syngovia,false-optional,"More
+Filters|Enter search criteria in the Quick Search field",UNSAT,99333
+engine,syngovia,false-optional,"More
+Filters|Delete the search criteria in the Quick Search field",UNSAT,93417
+engine,syngovia,false-optional,"More
+Filters|Single Sign On",UNSAT,107334
+engine,syngovia,false-optional,"More
+Filters|OK",UNSAT,120583
+engine,syngovia,false-optional,"More
+Filters|Patient Browser",UNSAT,92917
+engine,syngovia,core,Create a Work List using the current filters,UNSAT,28209
+engine,syngovia,reachable,Save Work List,SAT,295542
+engine,syngovia,false-optional,Create a Work List using the current filters|Save Work List,UNSAT,103000
+engine,syngovia,false-optional,Create a Work List using the current filters|Create new Work List,UNSAT,95959
+engine,syngovia,core,Available for all users,UNSAT,27708
+engine,syngovia,reachable,Create a Work List using the current filters,SAT,300708
+engine,syngovia,false-optional,Available for all users|Create a Work List using the current filters,UNSAT,102375
+engine,syngovia,core,enter name of work list,UNSAT,29041
+engine,syngovia,reachable,Available for all users,SAT,308709
+engine,syngovia,false-optional,enter name of work list|Available for all users,UNSAT,103292
+engine,syngovia,false-optional,enter name of work list|Create a Work List using the current filters,UNSAT,92584
+engine,syngovia,core,confirm,UNSAT,28125
+engine,syngovia,reachable,enter name of work list,SAT,310667
+engine,syngovia,false-optional,confirm|enter name of work list,UNSAT,100875
+engine,syngovia,core,Search,UNSAT,28292
+engine,syngovia,reachable,Enter search criteria in the search condition fields,SAT,307958
+engine,syngovia,false-optional,Search|Enter search criteria in the search condition fields,UNSAT,101583
+engine,syngovia,false-optional,Search|Enter search criteria in the Quick Search field,UNSAT,93083
+engine,syngovia,core,select series from Series list,UNSAT,28292
+engine,syngovia,reachable,select study from Results list,SAT,306667
+engine,syngovia,false-optional,select series from Series list|select study from Results list,UNSAT,102833
+engine,syngovia,false-optional,select series from Series list|select series from Series list,UNSAT,93666
+engine,syngovia,core,select instance from Instances list,UNSAT,39333
+engine,syngovia,reachable,select series from Series list,SAT,304167
+engine,syngovia,false-optional,select instance from Instances list|select series from Series list,UNSAT,99750
+engine,syngovia,false-optional,select instance from Instances list|select instance from Instances list,UNSAT,114750
+engine,syngovia,core,Open,UNSAT,27959
+engine,syngovia,false-optional,Open|select study from Results list,UNSAT,95666
+engine,syngovia,false-optional,Open|select series from Series list,UNSAT,92750
+engine,syngovia,false-optional,Open|select instance from Instances list,UNSAT,103166
+engine,syngovia,false-optional,Open|select a work list from work list bar,UNSAT,100583
+engine,syngovia,false-optional,Open|select a work list from More work list menu,UNSAT,105625
+engine,syngovia,false-optional,Open|double-click to assign default workflow,UNSAT,92625
+engine,syngovia,core,Open with,UNSAT,27625
+engine,syngovia,false-optional,Open with|select study from Results list,UNSAT,92667
+engine,syngovia,false-optional,Open with|select series from Series list,UNSAT,92459
+engine,syngovia,false-optional,Open with|select instance from Instances list,UNSAT,114292
+engine,syngovia,false-optional,Open with|select a work list from work list bar,UNSAT,100916
+engine,syngovia,false-optional,Open with|select a work list from More work list menu,UNSAT,110833
+engine,syngovia,core,select workflow,UNSAT,27833
+engine,syngovia,reachable,Open with,SAT,307958
+engine,syngovia,false-optional,select workflow|Open with,UNSAT,102625
+engine,syngovia,false-optional,select workflow|Assign Workflow,UNSAT,97125
+engine,syngovia,false-optional,select workflow|Batch Assign Workflow,UNSAT,94166
+engine,syngovia,false-optional,select workflow|Switch Workflow,UNSAT,93542
+engine,syngovia,core,Print,UNSAT,27917
+engine,syngovia,false-optional,Print|select study from Results list,UNSAT,93709
+engine,syngovia,false-optional,Print|select series from Series list,UNSAT,94084
+engine,syngovia,false-optional,Print|select instance from Instances list,UNSAT,95125
+engine,syngovia,core,Import,UNSAT,28084
+engine,syngovia,reachable,select instance from Instances list,SAT,298584
+engine,syngovia,false-optional,Import|select instance from Instances list,UNSAT,101750
+engine,syngovia,false-optional,Import|select series from Series list,UNSAT,92292
+engine,syngovia,false-optional,Import|select study from Results list,UNSAT,101584
+engine,syngovia,core,Export,UNSAT,28041
+engine,syngovia,false-optional,Export|select instance from Instances list,UNSAT,92042
+engine,syngovia,false-optional,Export|select series from Series list,UNSAT,101416
+engine,syngovia,false-optional,Export|select study from Results list,UNSAT,103000
+engine,syngovia,core,Correct,UNSAT,28458
+engine,syngovia,false-optional,Correct|select series from Series list,UNSAT,92500
+engine,syngovia,false-optional,Correct|select instance from Instances list,UNSAT,92375
+engine,syngovia,false-optional,Correct|select study from Results list,UNSAT,95917
+engine,syngovia,core,Delete,UNSAT,27958
+engine,syngovia,false-optional,Delete|select study from Results list,UNSAT,92625
+engine,syngovia,false-optional,Delete|select series from Series list,UNSAT,94625
+engine,syngovia,false-optional,Delete|select instance from Instances list,UNSAT,102792
+engine,syngovia,core,Enter search criteria in the search condition fields,UNSAT,39500
+engine,syngovia,false-optional,"Enter search criteria in the search condition fields|More
+Filters",UNSAT,92292
+engine,syngovia,false-optional,Enter search criteria in the search condition fields|Enter search criteria in the search condition fields,UNSAT,93916
+engine,syngovia,false-optional,Enter search criteria in the search condition fields|Add search condition field,UNSAT,92417
+engine,syngovia,false-optional,Enter search criteria in the search condition fields|Remove search condition field,UNSAT,92208
+engine,syngovia,core,Add search condition field,UNSAT,37375
+engine,syngovia,false-optional,Add search condition field|Enter search criteria in the search condition fields,UNSAT,92542
+engine,syngovia,false-optional,"Add search condition field|More
+Filters",UNSAT,101584
+engine,syngovia,false-optional,Add search condition field|Remove search condition field,UNSAT,95375
+engine,syngovia,core,Remove search condition field,UNSAT,36250
+engine,syngovia,reachable,Add search condition field,SAT,314917
+engine,syngovia,false-optional,Remove search condition field|Add search condition field,UNSAT,111125
+engine,syngovia,false-optional,"Remove search condition field|More
+Filters",UNSAT,97500
+engine,syngovia,false-optional,Remove search condition field|Enter search criteria in the search condition fields,UNSAT,96167
+engine,syngovia,core,Abort search,UNSAT,28959
+engine,syngovia,false-optional,Abort search|Search,UNSAT,95750
+engine,syngovia,core,More Work Lists,UNSAT,29208
+engine,syngovia,reachable,OK,SAT,320500
+engine,syngovia,false-optional,More Work Lists|OK,UNSAT,135833
+engine,syngovia,false-optional,More Work Lists|Single Sign On,UNSAT,111208
+engine,syngovia,false-optional,More Work Lists|Patient Browser,UNSAT,95125
+engine,syngovia,core,select a work list from work list bar,UNSAT,28875
+engine,syngovia,false-optional,select a work list from work list bar|OK,UNSAT,113250
+engine,syngovia,false-optional,select a work list from work list bar|Single Sign On,UNSAT,111166
+engine,syngovia,false-optional,select a work list from work list bar|Patient Browser,UNSAT,99833
+engine,syngovia,core,drag&drop from More work list menu,UNSAT,35792
+engine,syngovia,reachable,select a work list from More work list menu,SAT,296084
+engine,syngovia,false-optional,drag&drop from More work list menu|select a work list from More work list menu,UNSAT,99000
+engine,syngovia,core,drag&drop to More work list menu,UNSAT,28291
+engine,syngovia,reachable,select a work list from work list bar,SAT,297875
+engine,syngovia,false-optional,drag&drop to More work list menu|select a work list from work list bar,UNSAT,101834
+engine,syngovia,core,select a work list from More work list menu,UNSAT,28208
+engine,syngovia,reachable,More Work Lists,SAT,303958
+engine,syngovia,false-optional,select a work list from More work list menu|More Work Lists,UNSAT,102667
+engine,syngovia,core,Delete the search criteria in the Quick Search field,UNSAT,27959
+engine,syngovia,false-optional,Delete the search criteria in the Quick Search field|OK,UNSAT,109334
+engine,syngovia,false-optional,Delete the search criteria in the Quick Search field|Single Sign On,UNSAT,124542
+engine,syngovia,false-optional,Delete the search criteria in the Quick Search field|Patient Browser,UNSAT,102542
+engine,syngovia,core,double-click to assign default workflow,UNSAT,29958
+engine,syngovia,false-optional,double-click to assign default workflow|select study from Results list,UNSAT,91959
+engine,syngovia,false-optional,double-click to assign default workflow|select series from Series list,UNSAT,92292
+engine,syngovia,false-optional,double-click to assign default workflow|select instance from Instances list,UNSAT,102042
+engine,syngovia,core,Asterisk to add to favorite workflows,UNSAT,28583
+engine,syngovia,reachable,select workflow,SAT,305292
+engine,syngovia,false-optional,Asterisk to add to favorite workflows|select workflow,UNSAT,103917
+engine,syngovia,core,right click on the study,UNSAT,27875
+engine,syngovia,false-optional,right click on the study|select study from Results list,UNSAT,92292
+engine,syngovia,core,Assign Workflow,UNSAT,29625
+engine,syngovia,reachable,right click on the study,SAT,294875
+engine,syngovia,false-optional,Assign Workflow|right click on the study,UNSAT,104041
+engine,syngovia,core,CT Reading,SAT,331625
+engine,syngovia,false-optional,CT Reading|select workflow,SAT,324500
+engine,syngovia,core,MR Reading,SAT,359917
+engine,syngovia,false-optional,MR Reading|select workflow,SAT,326292
+engine,syngovia,core,SPECT Reading,SAT,332709
+engine,syngovia,false-optional,SPECT Reading|select workflow,SAT,318416
+engine,syngovia,core,PET Reading,SAT,331833
+engine,syngovia,false-optional,PET Reading|select workflow,SAT,326875
+engine,syngovia,core,CR Reading,SAT,331792
+engine,syngovia,false-optional,CR Reading|select workflow,SAT,321667
+engine,syngovia,core,RF&XA Reading,SAT,331666
+engine,syngovia,false-optional,RF&XA Reading|select workflow,SAT,331500
+engine,syngovia,core,Ultrasound Reading,SAT,338125
+engine,syngovia,false-optional,Ultrasound Reading|select workflow,SAT,328875
+engine,syngovia,core,MG Reading,SAT,335792
+engine,syngovia,false-optional,MG Reading|select workflow,SAT,317834
+engine,syngovia,core,MM Reading,SAT,360417
+engine,syngovia,false-optional,MM Reading|select workflow,SAT,318125
+engine,syngovia,core,Batch Assign Workflow,UNSAT,34542
+engine,syngovia,false-optional,Batch Assign Workflow|right click on the study,UNSAT,99459
+engine,syngovia,core,Switch Workflow,UNSAT,32250
+engine,syngovia,reachable,Open,SAT,314125
+engine,syngovia,false-optional,Switch Workflow|Open,UNSAT,104625
+engine,syngovia,core,Patient Browser,UNSAT,28083
+engine,syngovia,reachable,Single Sign On,SAT,301125
+engine,syngovia,false-optional,Patient Browser|Single Sign On,UNSAT,113917
+engine,syngovia,false-optional,Patient Browser|OK,UNSAT,109917
+engine,syngovia,false-optional,Patient Browser|Patient,UNSAT,93834
+engine,syngovia,core,Drag data into Patient tab,UNSAT,29292
+engine,syngovia,false-optional,Drag data into Patient tab|select study from Results list,UNSAT,91833
+engine,syngovia,false-optional,Drag data into Patient tab|select series from Series list,UNSAT,92458
+engine,syngovia,false-optional,Drag data into Patient tab|select instance from Instances list,UNSAT,93667
+engine,syngovia,core,Add into Demo List,UNSAT,28042
+engine,syngovia,false-optional,Add into Demo List|select study from Results list,UNSAT,91958
+engine,syngovia,core,Information,SAT,322292
+engine,syngovia,false-optional,Information|Patient,SAT,322083
+engine,syngovia,core,confirm info,SAT,326041
+engine,syngovia,reachable,Information,SAT,324084
+engine,syngovia,false-optional,confirm info|Information,UNSAT,114500
+engine,syngovia,core,Layout Gallery,SAT,306292
+engine,syngovia,false-optional,Layout Gallery|Patient,SAT,311167
+engine,syngovia,core,select a layout,UNSAT,36292
+engine,syngovia,reachable,Layout Gallery,SAT,317958
+engine,syngovia,false-optional,select a layout|Layout Gallery,UNSAT,111500
+engine,syngovia,false-optional,select a layout|LayoutGallery icon,UNSAT,91500
+engine,syngovia,core,New Layout,SAT,324042
+engine,syngovia,reachable,LayoutGallery icon,SAT,308125
+engine,syngovia,false-optional,New Layout|LayoutGallery icon,SAT,300458
+engine,syngovia,core,Save,SAT,316250
+engine,syngovia,reachable,Edit Layout,SAT,308459
+engine,syngovia,false-optional,Save|Edit Layout,UNSAT,113125
+engine,syngovia,false-optional,Save|New Layout,UNSAT,106417
+engine,syngovia,core,Edit Layout,SAT,311709
+engine,syngovia,reachable,select a layout,SAT,310167
+engine,syngovia,false-optional,Edit Layout|select a layout,SAT,302709
+engine,syngovia,core,Save As,SAT,334667
+engine,syngovia,false-optional,Save As|Edit Layout,UNSAT,122041
+engine,syngovia,false-optional,Save As|New Layout,UNSAT,106250
+engine,syngovia,core,right click on layout,UNSAT,44334
+engine,syngovia,false-optional,right click on layout|select a layout,UNSAT,102000
+engine,syngovia,core,Rename Layout,UNSAT,44917
+engine,syngovia,reachable,right click on layout,SAT,308042
+engine,syngovia,false-optional,Rename Layout|right click on layout,UNSAT,103667
+engine,syngovia,core,Series Panel,UNSAT,28208
+engine,syngovia,false-optional,Series Panel|Patient,UNSAT,93250
+engine,syngovia,core,"Expand&Collapse
+Hierarchy",UNSAT,28167
+engine,syngovia,reachable,Series Panel,SAT,314375
+engine,syngovia,false-optional,"Expand&Collapse
+Hierarchy|Series Panel",UNSAT,99542
+engine,syngovia,core,Change View,UNSAT,28166
+engine,syngovia,false-optional,Change View|Series Panel,UNSAT,89042
+engine,syngovia,core,Expand&Collapse Series Panel,UNSAT,29000
+engine,syngovia,false-optional,Expand&Collapse Series Panel|Series Panel,UNSAT,89958
+engine,syngovia,core,Add Study,UNSAT,29542
+engine,syngovia,false-optional,Add Study|Series Panel,UNSAT,106083
+engine,syngovia,core,Search Study,UNSAT,28917
+engine,syngovia,reachable,Add Study,SAT,306625
+engine,syngovia,false-optional,Search Study|Add Study,UNSAT,96625
+engine,syngovia,core,Select Study,UNSAT,27750
+engine,syngovia,reachable,Search Study,SAT,291250
+engine,syngovia,false-optional,Select Study|Search Study,UNSAT,95875
+engine,syngovia,core,Load Data,UNSAT,29542
+engine,syngovia,reachable,Select Study,SAT,294459
+engine,syngovia,false-optional,Load Data|Select Study,UNSAT,98041
+engine,syngovia,core,Select Series,UNSAT,29625
+engine,syngovia,false-optional,Select Series|Series Panel,UNSAT,91417
+engine,syngovia,core,Drag the series into a segment,UNSAT,27958
+engine,syngovia,reachable,Select Series,SAT,317833
+engine,syngovia,false-optional,Drag the series into a segment|Select Series,UNSAT,95792
+engine,syngovia,core,Right-click on Series Panel,UNSAT,28041
+engine,syngovia,reachable,Drag the series into a segment,SAT,296000
+engine,syngovia,false-optional,Right-click on Series Panel|Drag the series into a segment,UNSAT,100042
+engine,syngovia,core,Insert before,UNSAT,29417
+engine,syngovia,reachable,Right-click on Series Panel,SAT,301416
+engine,syngovia,false-optional,Insert before|Right-click on Series Panel,UNSAT,98042
+engine,syngovia,core,Replace,UNSAT,28333
+engine,syngovia,false-optional,Replace|Right-click on Series Panel,UNSAT,107583
+engine,syngovia,core,Favorite Tools Panel,SAT,353417
+engine,syngovia,false-optional,Favorite Tools Panel|Patient,SAT,327125
+engine,syngovia,core,More,SAT,348959
+engine,syngovia,reachable,Favorite Tools Panel,SAT,334542
+engine,syngovia,false-optional,More|Favorite Tools Panel,UNSAT,114625
+engine,syngovia,core,drag icon to the Favorite Tools Panel,SAT,346125
+engine,syngovia,reachable,select a tool from Tool Gallery,SAT,334583
+engine,syngovia,false-optional,drag icon to the Favorite Tools Panel|select a tool from Tool Gallery,UNSAT,123500
+engine,syngovia,core,right-click on icon,SAT,341208
+engine,syngovia,false-optional,right-click on icon|select a tool from Tool Gallery,UNSAT,128833
+engine,syngovia,core,Add to Favorites,SAT,341333
+engine,syngovia,reachable,right-click on icon,SAT,331875
+engine,syngovia,false-optional,Add to Favorites|right-click on icon,UNSAT,111959
+engine,syngovia,core,right-click on favorite icon,SAT,330292
+engine,syngovia,reachable,select an icon from Favorite Tools,SAT,317625
+engine,syngovia,false-optional,right-click on favorite icon|select an icon from Favorite Tools,UNSAT,133875
+engine,syngovia,core,Remove from Favorites,SAT,317333
+engine,syngovia,reachable,right-click on favorite icon,SAT,316625
+engine,syngovia,false-optional,Remove from Favorites|right-click on favorite icon,UNSAT,112334
+engine,syngovia,core,select image segment(s),UNSAT,28250
+engine,syngovia,false-optional,select image segment(s)|Patient,UNSAT,97667
+engine,syngovia,core,top right corner menu,UNSAT,37500
+engine,syngovia,reachable,select image segment(s),SAT,309666
+engine,syngovia,false-optional,top right corner menu|select image segment(s),UNSAT,100875
+engine,syngovia,core,Tool Gallery,SAT,329666
+engine,syngovia,reachable,More,SAT,321375
+engine,syngovia,false-optional,Tool Gallery|More,UNSAT,111375
+engine,syngovia,core,"NextStudy&
+PreviousStudy",SAT,322958
+engine,syngovia,reachable,Tool Gallery,SAT,331792
+engine,syngovia,false-optional,"NextStudy&
+PreviousStudy|Tool Gallery",UNSAT,110792
+engine,syngovia,core,Synch,SAT,321291
+engine,syngovia,false-optional,Synch|Favorite Tools Panel,UNSAT,122458
+engine,syngovia,core,Align,SAT,334542
+engine,syngovia,false-optional,Align|Favorite Tools Panel,UNSAT,123667
+engine,syngovia,core,Align Timepoints,SAT,319083
+engine,syngovia,false-optional,Align Timepoints|Favorite Tools Panel,UNSAT,122250
+engine,syngovia,core,VOI Freehand,UNSAT,28291
+engine,syngovia,reachable,top right corner menu,SAT,306375
+engine,syngovia,false-optional,VOI Freehand|top right corner menu,UNSAT,101500
+engine,syngovia,core,VOI Sphere,UNSAT,29834
+engine,syngovia,false-optional,VOI Sphere|top right corner menu,UNSAT,91416
+engine,syngovia,core,Distance Line,UNSAT,35917
+engine,syngovia,false-optional,Distance Line|top right corner menu,UNSAT,88750
+engine,syngovia,core,ROI Circle,UNSAT,38916
+engine,syngovia,false-optional,ROI Circle|top right corner menu,UNSAT,88792
+engine,syngovia,core,Pixel Lens,UNSAT,27750
+engine,syngovia,false-optional,Pixel Lens|top right corner menu,UNSAT,102541
+engine,syngovia,core,Text,UNSAT,27875
+engine,syngovia,false-optional,Text|top right corner menu,UNSAT,103750
+engine,syngovia,core,Marker,UNSAT,27833
+engine,syngovia,false-optional,Marker|top right corner menu,UNSAT,88084
+engine,syngovia,core,Angle,UNSAT,27917
+engine,syngovia,false-optional,Angle|top right corner menu,UNSAT,88667
+engine,syngovia,core,Arrow,UNSAT,28083
+engine,syngovia,false-optional,Arrow|top right corner menu,UNSAT,88500
+engine,syngovia,core,Distance Polyline,UNSAT,29417
+engine,syngovia,false-optional,Distance Polyline|top right corner menu,UNSAT,100166
+engine,syngovia,core,ROI Freehand,UNSAT,27625
+engine,syngovia,false-optional,ROI Freehand|top right corner menu,UNSAT,91750
+engine,syngovia,core,ROI Polygonal,UNSAT,28000
+engine,syngovia,false-optional,ROI Polygonal|top right corner menu,UNSAT,102542
+engine,syngovia,core,top left corner menu,UNSAT,32416
+engine,syngovia,false-optional,top left corner menu|select image segment(s),UNSAT,96958
+engine,syngovia,core,Movie,UNSAT,27833
+engine,syngovia,reachable,top left corner menu,SAT,308458
+engine,syngovia,false-optional,Movie|top left corner menu,UNSAT,100375
+engine,syngovia,core,Zoom&Pan,UNSAT,28250
+engine,syngovia,false-optional,Zoom&Pan|top left corner menu,UNSAT,89458
+engine,syngovia,core,Windowing,UNSAT,27834
+engine,syngovia,false-optional,Windowing|top left corner menu,UNSAT,88709
+engine,syngovia,core,Fit to Segment,UNSAT,35291
+engine,syngovia,false-optional,Fit to Segment|top left corner menu,UNSAT,88500
+engine,syngovia,core,3D Reference Point,UNSAT,29708
+engine,syngovia,false-optional,3D Reference Point|top left corner menu,UNSAT,89875
+engine,syngovia,core,Bone Removal Leg,UNSAT,36250
+engine,syngovia,false-optional,Bone Removal Leg|top left corner menu,UNSAT,88333
+engine,syngovia,core,Lock Reference Lines,UNSAT,28750
+engine,syngovia,false-optional,Lock Reference Lines|top left corner menu,UNSAT,87958
+engine,syngovia,core,Bone Removal Auto,UNSAT,28917
+engine,syngovia,false-optional,Bone Removal Auto|top left corner menu,UNSAT,89292
+engine,syngovia,core,Structure Isolation,UNSAT,28666
+engine,syngovia,false-optional,Structure Isolation|top left corner menu,UNSAT,87708
+engine,syngovia,core,Scroll,UNSAT,43000
+engine,syngovia,false-optional,Scroll|top left corner menu,UNSAT,88000
+engine,syngovia,core,Edit Bone Removal,UNSAT,27833
+engine,syngovia,false-optional,Edit Bone Removal|top left corner menu,UNSAT,88042
+engine,syngovia,core,Bone Removal Head,UNSAT,28125
+engine,syngovia,false-optional,Bone Removal Head|top left corner menu,UNSAT,94209
+engine,syngovia,core,Bone Opacity,UNSAT,28250
+engine,syngovia,false-optional,Bone Opacity|top left corner menu,UNSAT,92500
+engine,syngovia,core,Bone Removal Body,UNSAT,28167
+engine,syngovia,false-optional,Bone Removal Body|top left corner menu,UNSAT,87542
+engine,syngovia,core,Fit to Acquisition Size,UNSAT,31417
+engine,syngovia,false-optional,Fit to Acquisition Size|top left corner menu,UNSAT,88125
+engine,syngovia,false-optional,Fit to Acquisition Size|Flip Horizontal,UNSAT,95291
+engine,syngovia,core,Rotate,UNSAT,27916
+engine,syngovia,false-optional,Rotate|top left corner menu,UNSAT,89792
+engine,syngovia,false-optional,Rotate|Flip Vertical,UNSAT,91750
+engine,syngovia,core,Correlated Cursors,UNSAT,28250
+engine,syngovia,false-optional,Correlated Cursors|top left corner menu,UNSAT,90000
+engine,syngovia,core,Flip Vertical,UNSAT,27792
+engine,syngovia,false-optional,Flip Vertical|top left corner menu,UNSAT,87792
+engine,syngovia,core,Flip Horizontal,UNSAT,29667
+engine,syngovia,false-optional,Flip Horizontal|top left corner menu,UNSAT,87875
+engine,syngovia,core,bottom left corner menu,UNSAT,28125
+engine,syngovia,false-optional,bottom left corner menu|select image segment(s),UNSAT,98042
+engine,syngovia,core,Cinematic VRT,UNSAT,27583
+engine,syngovia,reachable,bottom left corner menu,SAT,323708
+engine,syngovia,false-optional,Cinematic VRT|bottom left corner menu,UNSAT,95584
+engine,syngovia,core,VRT&MIP,UNSAT,28209
+engine,syngovia,false-optional,VRT&MIP|bottom left corner menu,UNSAT,88791
+engine,syngovia,core,MPR&MPR,UNSAT,27959
+engine,syngovia,false-optional,MPR&MPR|bottom left corner menu,UNSAT,88667
+engine,syngovia,core,MinIP Thin,UNSAT,27709
+engine,syngovia,false-optional,MinIP Thin|bottom left corner menu,UNSAT,88125
+engine,syngovia,core,MIP Thin,UNSAT,27792
+engine,syngovia,false-optional,MIP Thin|bottom left corner menu,UNSAT,90125
+engine,syngovia,core,MPR Thick,UNSAT,28000
+engine,syngovia,false-optional,MPR Thick|bottom left corner menu,UNSAT,87792
+engine,syngovia,core,MPR,UNSAT,27666
+engine,syngovia,false-optional,MPR|bottom left corner menu,UNSAT,88250
+engine,syngovia,core,MIP,UNSAT,27542
+engine,syngovia,false-optional,MIP|bottom left corner menu,UNSAT,88458
+engine,syngovia,core,2D,UNSAT,28084
+engine,syngovia,false-optional,2D|bottom left corner menu,UNSAT,89833
+engine,syngovia,core,DRR,UNSAT,27834
+engine,syngovia,false-optional,DRR|bottom left corner menu,UNSAT,88250
+engine,syngovia,core,VRT,UNSAT,28333
+engine,syngovia,false-optional,VRT|bottom left corner menu,UNSAT,87834
+engine,syngovia,core,VRT Thin,UNSAT,28208
+engine,syngovia,false-optional,VRT Thin|bottom left corner menu,UNSAT,87792
+engine,syngovia,core,VRT Gallery,UNSAT,27708
+engine,syngovia,false-optional,VRT Gallery|bottom left corner menu,UNSAT,88166
+engine,syngovia,core,bottom right corner menu,UNSAT,27750
+engine,syngovia,false-optional,bottom right corner menu|select image segment(s),UNSAT,96458
+engine,syngovia,core,Autoviews,UNSAT,27833
+engine,syngovia,reachable,bottom right corner menu,SAT,301875
+engine,syngovia,false-optional,Autoviews|bottom right corner menu,UNSAT,95458
+engine,syngovia,core,Presets,UNSAT,28167
+engine,syngovia,false-optional,Presets|bottom right corner menu,UNSAT,89417
+engine,syngovia,core,Color LUT,UNSAT,28583
+engine,syngovia,false-optional,Color LUT|bottom right corner menu,UNSAT,98416
+engine,syngovia,core,Reset Windowing,UNSAT,27708
+engine,syngovia,false-optional,Reset Windowing|bottom right corner menu,UNSAT,90000
+engine,syngovia,core,Home Position,UNSAT,27917
+engine,syngovia,false-optional,Home Position|top left corner menu,UNSAT,90875
+engine,syngovia,core,Shutters On&Off,UNSAT,27792
+engine,syngovia,false-optional,Shutters On&Off|top left corner menu,UNSAT,87792
+engine,syngovia,core,Visual Alignment,UNSAT,28000
+engine,syngovia,false-optional,Visual Alignment|top left corner menu,UNSAT,89625
+engine,syngovia,false-optional,Visual Alignment|Movie,UNSAT,91333
+engine,syngovia,core,Automatic Registration,UNSAT,27542
+engine,syngovia,false-optional,Automatic Registration|top left corner menu,UNSAT,89959
+engine,syngovia,false-optional,Automatic Registration|3D Reference Point,UNSAT,91167
+engine,syngovia,core,Table Removal,UNSAT,27625
+engine,syngovia,false-optional,Table Removal|top left corner menu,UNSAT,89666
+engine,syngovia,core,Region Growing,UNSAT,28000
+engine,syngovia,false-optional,Region Growing|top left corner menu,UNSAT,87834
+engine,syngovia,core,Anatomy Visualizer,UNSAT,28708
+engine,syngovia,false-optional,Anatomy Visualizer|top left corner menu,UNSAT,87833
+engine,syngovia,core,Punch,UNSAT,28167
+engine,syngovia,false-optional,Punch|top left corner menu,UNSAT,87583
+engine,syngovia,core,Clip Plane,UNSAT,28042
+engine,syngovia,false-optional,Clip Plane|top left corner menu,UNSAT,87959
+engine,syngovia,core,Clip Plane Slab,UNSAT,28208
+engine,syngovia,false-optional,Clip Plane Slab|top left corner menu,UNSAT,87917
+engine,syngovia,core,Clip Box,UNSAT,28166
+engine,syngovia,false-optional,Clip Box|top left corner menu,UNSAT,87667
+engine,syngovia,core,Ranges,UNSAT,29708
+engine,syngovia,false-optional,Ranges|top left corner menu,UNSAT,89750
+engine,syngovia,core,Parallel Ranges,UNSAT,28250
+engine,syngovia,false-optional,Parallel Ranges|top left corner menu,UNSAT,87584
+engine,syngovia,core,Radial Sliced Ranges,UNSAT,28250
+engine,syngovia,false-optional,Radial Sliced Ranges|top left corner menu,UNSAT,87667
+engine,syngovia,core,Radial Ranges,UNSAT,28000
+engine,syngovia,false-optional,Radial Ranges|top left corner menu,UNSAT,87833
+engine,syngovia,core,Curved Ranges,UNSAT,28834
+engine,syngovia,false-optional,Curved Ranges|top left corner menu,UNSAT,87708
+engine,syngovia,core,Spine Ranges,UNSAT,29667
+engine,syngovia,false-optional,Spine Ranges|top left corner menu,UNSAT,87625
+engine,syngovia,core,Vascular Ranges,UNSAT,27708
+engine,syngovia,false-optional,Vascular Ranges|top left corner menu,UNSAT,88000
+engine,syngovia,core,Edit Result,UNSAT,28958
+engine,syngovia,false-optional,Edit Result|top left corner menu,UNSAT,93584
+engine,syngovia,core,Save as Series,UNSAT,28042
+engine,syngovia,false-optional,Save as Series|top left corner menu,UNSAT,111208
+engine,syngovia,core,Custom text,SAT,325750
+engine,syngovia,false-optional,Custom text|Favorite Tools Panel,UNSAT,124875
+engine,syngovia,core,Full text,SAT,331708
+engine,syngovia,false-optional,Full text|Favorite Tools Panel,UNSAT,123667
+engine,syngovia,core,Hide Lines,SAT,330875
+engine,syngovia,false-optional,Hide Lines|Favorite Tools Panel,UNSAT,125000
+engine,syngovia,core,Time curve,SAT,322791
+engine,syngovia,false-optional,Time curve|Tool Gallery,UNSAT,123041
+engine,syngovia,core,Time ROI,SAT,320250
+engine,syngovia,false-optional,Time ROI|Tool Gallery,UNSAT,124000
+engine,syngovia,core,Define Vessel,SAT,325583
+engine,syngovia,false-optional,Define Vessel|Tool Gallery,SAT,321791
+engine,syngovia,core,Show Vessel,SAT,327500
+engine,syngovia,false-optional,Show Vessel|Tool Gallery,UNSAT,123000
+engine,syngovia,core,Heart Isolation,SAT,332667
+engine,syngovia,false-optional,Heart Isolation|Tool Gallery,SAT,329250
+engine,syngovia,core,Coronary Tree,SAT,321834
+engine,syngovia,false-optional,Coronary Tree|Tool Gallery,SAT,323833
+engine,syngovia,core,Assisted Perpendicular,SAT,332125
+engine,syngovia,false-optional,Assisted Perpendicular|Tool Gallery,UNSAT,124625
+engine,syngovia,core,Division,SAT,339000
+engine,syngovia,false-optional,Division|Tool Gallery,SAT,319292
+engine,syngovia,core,Subtraction,SAT,324875
+engine,syngovia,false-optional,Subtraction|Tool Gallery,SAT,314125
+engine,syngovia,core,Addition,SAT,322125
+engine,syngovia,false-optional,Addition|Tool Gallery,SAT,316917
+engine,syngovia,core,Multiplication,SAT,321625
+engine,syngovia,false-optional,Multiplication|Tool Gallery,SAT,316083
+engine,syngovia,core,2D Distortion Correction,SAT,323000
+engine,syngovia,false-optional,2D Distortion Correction|Tool Gallery,SAT,320167
+engine,syngovia,core,Arithmetic Mean,SAT,331708
+engine,syngovia,false-optional,Arithmetic Mean|Tool Gallery,SAT,325500
+engine,syngovia,core,Motion Correction,SAT,321208
+engine,syngovia,false-optional,Motion Correction|Tool Gallery,SAT,312375
+engine,syngovia,core,ADC&b-value,SAT,317791
+engine,syngovia,false-optional,ADC&b-value|Tool Gallery,SAT,312500
+engine,syngovia,core,Lung CAD,SAT,322541
+engine,syngovia,false-optional,Lung CAD|Tool Gallery,SAT,318958
+engine,syngovia,core,Image Filter& Smooth,SAT,315334
+engine,syngovia,false-optional,Image Filter& Smooth|Tool Gallery,SAT,316917
+engine,syngovia,core,New Compose,SAT,323792
+engine,syngovia,false-optional,New Compose|Tool Gallery,SAT,311791
+engine,syngovia,core,CT Lung Change,SAT,324375
+engine,syngovia,false-optional,CT Lung Change|Tool Gallery,SAT,310125
+engine,syngovia,core,New Combine,SAT,323209
+engine,syngovia,false-optional,New Combine|Tool Gallery,SAT,320209
+engine,syngovia,core,Print Image,SAT,329708
+engine,syngovia,false-optional,Print Image|Favorite Tools Panel,UNSAT,122750
+engine,syngovia,core,Print Layout,SAT,321417
+engine,syngovia,false-optional,Print Layout|Favorite Tools Panel,UNSAT,123417
+engine,syngovia,core,Print Stack,SAT,322583
+engine,syngovia,false-optional,Print Stack|Favorite Tools Panel,UNSAT,122417
+engine,syngovia,core,Hide Graphics,SAT,321333
+engine,syngovia,false-optional,Hide Graphics|Favorite Tools Panel,UNSAT,123834
+engine,syngovia,core,select an icon from Favorite Tools,SAT,317125
+engine,syngovia,false-optional,select an icon from Favorite Tools|Favorite Tools Panel,UNSAT,122167
+engine,syngovia,core,select a tool from Tool Gallery,SAT,320292
+engine,syngovia,false-optional,select a tool from Tool Gallery|Tool Gallery,UNSAT,122666
+engine,syngovia,core,LayoutGallery icon,UNSAT,28000
+engine,syngovia,false-optional,LayoutGallery icon|Patient,UNSAT,96000
+engine,syngovia,core,Findings Panel,SAT,318084
+engine,syngovia,false-optional,Findings Panel|Patient,SAT,315042
+engine,syngovia,core,create a non-measurement finding,SAT,322375
+engine,syngovia,reachable,Findings Panel,SAT,315417
+engine,syngovia,false-optional,create a non-measurement finding|Findings Panel,UNSAT,113042
+engine,syngovia,core,select finding type,SAT,313667
+engine,syngovia,reachable,create a non-measurement finding,SAT,313000
+engine,syngovia,false-optional,select finding type|create a non-measurement finding,UNSAT,109334
+engine,syngovia,core,draw the measurements,SAT,312209
+engine,syngovia,reachable,select finding type,SAT,323208
+engine,syngovia,false-optional,draw the measurements|select finding type,UNSAT,111333
+engine,syngovia,core,create measurements,SAT,319375
+engine,syngovia,false-optional,create measurements|Findings Panel,UNSAT,113458
+engine,syngovia,core,create a finding,SAT,327584
+engine,syngovia,reachable,create measurements,SAT,326417
+engine,syngovia,false-optional,create a finding|create measurements,UNSAT,108583
+engine,syngovia,core,assign finding type,SAT,313917
+engine,syngovia,reachable,create a finding,SAT,326625
+engine,syngovia,false-optional,assign finding type|create a finding,UNSAT,113375
+engine,syngovia,core,specify the findings attributes,SAT,314792
+engine,syngovia,reachable,draw the measurements,SAT,310083
+engine,syngovia,false-optional,specify the findings attributes|draw the measurements,UNSAT,110708
+engine,syngovia,false-optional,specify the findings attributes|assign finding type,UNSAT,101708
+engine,syngovia,core,"export
+findings",SAT,315541
+engine,syngovia,reachable,specify the findings attributes,SAT,326208
+engine,syngovia,false-optional,"export
+findings|specify the findings attributes",UNSAT,114542
+engine,syngovia,core,Findings Navigator,SAT,331417
+engine,syngovia,false-optional,Findings Navigator|Patient,SAT,317750
+engine,syngovia,core,review findings,SAT,328750
+engine,syngovia,reachable,Findings Navigator,SAT,313708
+engine,syngovia,false-optional,review findings|Findings Navigator,UNSAT,115458
+engine,syngovia,core,modify findings,SAT,317958
+engine,syngovia,false-optional,modify findings|Findings Navigator,UNSAT,129875
+engine,syngovia,core,include findings in the report,SAT,340833
+engine,syngovia,reachable,review findings,SAT,319833
+engine,syngovia,false-optional,include findings in the report|review findings,UNSAT,117125
+engine,syngovia,false-optional,include findings in the report|modify findings,UNSAT,105958
+engine,syngovia,core,Save and Pause,UNSAT,27875
+engine,syngovia,reachable,Save as Series,SAT,306583
+engine,syngovia,false-optional,Save and Pause|Save as Series,UNSAT,99250
+engine,syngovia,false-optional,Save and Pause|Edit Result,UNSAT,91833
+engine,syngovia,false-optional,Save and Pause|Vascular Ranges,UNSAT,89500
+engine,syngovia,false-optional,Save and Pause|Spine Ranges,UNSAT,89375
+engine,syngovia,false-optional,Save and Pause|Curved Ranges,UNSAT,99667
+engine,syngovia,false-optional,Save and Pause|Radial Ranges,UNSAT,89084
+engine,syngovia,false-optional,Save and Pause|Radial Sliced Ranges,UNSAT,96667
+engine,syngovia,false-optional,Save and Pause|Parallel Ranges,UNSAT,89333
+engine,syngovia,false-optional,Save and Pause|Ranges,UNSAT,88333
+engine,syngovia,false-optional,Save and Pause|Clip Box,UNSAT,98917
+engine,syngovia,false-optional,Save and Pause|Clip Plane Slab,UNSAT,89167
+engine,syngovia,false-optional,Save and Pause|Clip Plane,UNSAT,88416
+engine,syngovia,false-optional,Save and Pause|Punch,UNSAT,88709
+engine,syngovia,false-optional,Save and Pause|Anatomy Visualizer,UNSAT,91750
+engine,syngovia,false-optional,Save and Pause|Bone Opacity,UNSAT,90875
+engine,syngovia,false-optional,Save and Pause|Edit Bone Removal,UNSAT,88917
+engine,syngovia,false-optional,Save and Pause|Structure Isolation,UNSAT,100042
+engine,syngovia,false-optional,Save and Pause|3D Reference Point,UNSAT,96709
+engine,syngovia,false-optional,Save and Pause|Scroll,UNSAT,88458
+engine,syngovia,false-optional,Save and Pause|Movie,UNSAT,89541
+engine,syngovia,false-optional,Save and Pause|Windowing,UNSAT,88917
+engine,syngovia,false-optional,Save and Pause|Correlated Cursors,UNSAT,88542
+engine,syngovia,false-optional,Save and Pause|Rotate,UNSAT,99708
+engine,syngovia,false-optional,Save and Pause|Flip Horizontal,UNSAT,97459
+engine,syngovia,false-optional,Save and Pause|Flip Vertical,UNSAT,89333
+engine,syngovia,false-optional,Save and Pause|Zoom&Pan,UNSAT,90333
+engine,syngovia,false-optional,Save and Pause|Home Position,UNSAT,88625
+engine,syngovia,false-optional,Save and Pause|Shutters On&Off,UNSAT,88834
+engine,syngovia,false-optional,Save and Pause|Visual Alignment,UNSAT,97417
+engine,syngovia,false-optional,Save and Pause|Automatic Registration,UNSAT,88875
+engine,syngovia,false-optional,Save and Pause|Bone Removal Body,UNSAT,97958
+engine,syngovia,false-optional,Save and Pause|Bone Removal Head,UNSAT,89042
+engine,syngovia,false-optional,Save and Pause|Bone Removal Auto,UNSAT,98667
+engine,syngovia,false-optional,Save and Pause|Lock Reference Lines,UNSAT,89334
+engine,syngovia,false-optional,Save and Pause|Bone Removal Leg,UNSAT,88625
+engine,syngovia,false-optional,Save and Pause|2D,UNSAT,98333
+engine,syngovia,false-optional,Save and Pause|VRT&MIP,UNSAT,89125
+engine,syngovia,false-optional,Save and Pause|MPR,UNSAT,92125
+engine,syngovia,false-optional,Save and Pause|MPR Thick,UNSAT,88667
+engine,syngovia,false-optional,Save and Pause|MPR&MPR,UNSAT,88708
+engine,syngovia,false-optional,Save and Pause|DRR,UNSAT,92292
+engine,syngovia,false-optional,Save and Pause|MIP,UNSAT,89250
+engine,syngovia,false-optional,Save and Pause|MIP Thin,UNSAT,88709
+engine,syngovia,false-optional,Save and Pause|MinIP Thin,UNSAT,100708
+engine,syngovia,false-optional,Save and Pause|VRT,UNSAT,89167
+engine,syngovia,false-optional,Save and Pause|VRT Thin,UNSAT,88917
+engine,syngovia,false-optional,Save and Pause|Cinematic VRT,UNSAT,89459
+engine,syngovia,false-optional,Save and Pause|VRT Gallery,UNSAT,91916
+engine,syngovia,false-optional,Save and Pause|ROI Polygonal,UNSAT,89000
+engine,syngovia,false-optional,Save and Pause|ROI Freehand,UNSAT,88834
+engine,syngovia,false-optional,Save and Pause|VOI Sphere,UNSAT,93625
+engine,syngovia,false-optional,Save and Pause|VOI Freehand,UNSAT,99333
+engine,syngovia,false-optional,Save and Pause|ROI Circle,UNSAT,89125
+engine,syngovia,false-optional,Save and Pause|Pixel Lens,UNSAT,90750
+engine,syngovia,false-optional,Save and Pause|Angle,UNSAT,100500
+engine,syngovia,false-optional,Save and Pause|Distance Polyline,UNSAT,88666
+engine,syngovia,false-optional,Save and Pause|Marker,UNSAT,98291
+engine,syngovia,false-optional,Save and Pause|Arrow,UNSAT,90667
+engine,syngovia,false-optional,Save and Pause|Text,UNSAT,90416
+engine,syngovia,false-optional,Save and Pause|Distance Line,UNSAT,106167
+engine,syngovia,false-optional,Save and Pause|Color LUT,UNSAT,89125
+engine,syngovia,false-optional,Save and Pause|Reset Windowing,UNSAT,99917
+engine,syngovia,false-optional,Save and Pause|Presets,UNSAT,106417
+engine,syngovia,false-optional,Save and Pause|Autoviews,UNSAT,90792
+engine,syngovia,false-optional,Save and Pause|More,UNSAT,110333
+engine,syngovia,false-optional,Save and Pause|Synch,UNSAT,112583
+engine,syngovia,false-optional,Save and Pause|Align,UNSAT,108833
+engine,syngovia,false-optional,Save and Pause|Align Timepoints,UNSAT,100500
+engine,syngovia,false-optional,Save and Pause|Full text,UNSAT,100166
+engine,syngovia,false-optional,Save and Pause|Custom text,UNSAT,100583
+engine,syngovia,false-optional,Save and Pause|Hide Lines,UNSAT,99958
+engine,syngovia,false-optional,Save and Pause|Print Image,UNSAT,101791
+engine,syngovia,false-optional,Save and Pause|Hide Graphics,UNSAT,99958
+engine,syngovia,false-optional,Save and Pause|Print Layout,UNSAT,100458
+engine,syngovia,false-optional,Save and Pause|Print Stack,UNSAT,100042
+engine,syngovia,false-optional,Save and Pause|select an icon from Favorite Tools,UNSAT,109291
+engine,syngovia,false-optional,"Save and Pause|NextStudy&
+PreviousStudy",UNSAT,109458
+engine,syngovia,false-optional,Save and Pause|Time curve,UNSAT,100792
+engine,syngovia,false-optional,Save and Pause|Time ROI,UNSAT,100333
+engine,syngovia,false-optional,Save and Pause|Define Vessel,UNSAT,101500
+engine,syngovia,false-optional,Save and Pause|New Combine,UNSAT,105958
+engine,syngovia,false-optional,Save and Pause|Show Vessel,UNSAT,100500
+engine,syngovia,false-optional,Save and Pause|Coronary Tree,UNSAT,102000
+engine,syngovia,false-optional,Save and Pause|Heart Isolation,UNSAT,108208
+engine,syngovia,false-optional,Save and Pause|Subtraction,UNSAT,101750
+engine,syngovia,false-optional,Save and Pause|Addition,UNSAT,102958
+engine,syngovia,false-optional,Save and Pause|Multiplication,UNSAT,108208
+engine,syngovia,false-optional,Save and Pause|Division,UNSAT,110250
+engine,syngovia,false-optional,Save and Pause|Arithmetic Mean,UNSAT,102750
+engine,syngovia,false-optional,Save and Pause|Motion Correction,UNSAT,110542
+engine,syngovia,false-optional,Save and Pause|ADC&b-value,UNSAT,110667
+engine,syngovia,false-optional,Save and Pause|2D Distortion Correction,UNSAT,102708
+engine,syngovia,false-optional,Save and Pause|Image Filter& Smooth,UNSAT,102250
+engine,syngovia,false-optional,Save and Pause|New Compose,UNSAT,103000
+engine,syngovia,false-optional,Save and Pause|CT Lung Change,UNSAT,100250
+engine,syngovia,false-optional,Save and Pause|Lung CAD,UNSAT,99917
+engine,syngovia,false-optional,Save and Pause|Assisted Perpendicular,UNSAT,100333
+engine,syngovia,false-optional,Save and Pause|select a tool from Tool Gallery,UNSAT,101375
+engine,syngovia,core,close,UNSAT,29583
+engine,syngovia,false-optional,close|Save as Series,UNSAT,99208
+engine,syngovia,false-optional,close|Edit Result,UNSAT,89042
+engine,syngovia,false-optional,close|Vascular Ranges,UNSAT,109667
+engine,syngovia,false-optional,close|Spine Ranges,UNSAT,88500
+engine,syngovia,false-optional,close|Curved Ranges,UNSAT,89417
+engine,syngovia,false-optional,close|Radial Ranges,UNSAT,88875
+engine,syngovia,false-optional,close|Radial Sliced Ranges,UNSAT,89042
+engine,syngovia,false-optional,close|Parallel Ranges,UNSAT,88375
+engine,syngovia,false-optional,close|Ranges,UNSAT,90666
+engine,syngovia,false-optional,close|Clip Box,UNSAT,88250
+engine,syngovia,false-optional,close|Clip Plane Slab,UNSAT,90375
+engine,syngovia,false-optional,close|Clip Plane,UNSAT,93375
+engine,syngovia,false-optional,close|Punch,UNSAT,90417
+engine,syngovia,false-optional,close|Anatomy Visualizer,UNSAT,88375
+engine,syngovia,false-optional,close|Region Growing,UNSAT,88917
+engine,syngovia,false-optional,close|Table Removal,UNSAT,88625
+engine,syngovia,false-optional,close|Bone Opacity,UNSAT,88583
+engine,syngovia,false-optional,close|Edit Bone Removal,UNSAT,88834
+engine,syngovia,false-optional,close|Structure Isolation,UNSAT,100000
+engine,syngovia,false-optional,close|Bone Removal Leg,UNSAT,88292
+engine,syngovia,false-optional,close|Bone Removal Body,UNSAT,88542
+engine,syngovia,false-optional,close|Bone Removal Head,UNSAT,88166
+engine,syngovia,false-optional,close|Bone Removal Auto,UNSAT,91958
+engine,syngovia,false-optional,close|Lock Reference Lines,UNSAT,88125
+engine,syngovia,false-optional,close|3D Reference Point,UNSAT,89250
+engine,syngovia,false-optional,close|Automatic Registration,UNSAT,97625
+engine,syngovia,false-optional,close|Visual Alignment,UNSAT,95167
+engine,syngovia,false-optional,close|Shutters On&Off,UNSAT,102917
+engine,syngovia,false-optional,close|Home Position,UNSAT,101958
+engine,syngovia,false-optional,close|Fit to Acquisition Size,UNSAT,97750
+engine,syngovia,false-optional,close|Fit to Segment,UNSAT,108792
+engine,syngovia,false-optional,close|Zoom&Pan,UNSAT,89042
+engine,syngovia,false-optional,close|Flip Vertical,UNSAT,89167
+engine,syngovia,false-optional,close|Flip Horizontal,UNSAT,89458
+engine,syngovia,false-optional,close|Rotate,UNSAT,98042
+engine,syngovia,false-optional,close|Correlated Cursors,UNSAT,97292
+engine,syngovia,false-optional,close|Windowing,UNSAT,95458
+engine,syngovia,false-optional,close|Movie,UNSAT,89083
+engine,syngovia,false-optional,close|Scroll,UNSAT,98083
+engine,syngovia,false-optional,close|2D,UNSAT,98791
+engine,syngovia,false-optional,close|VRT&MIP,UNSAT,89208
+engine,syngovia,false-optional,close|MPR,UNSAT,88875
+engine,syngovia,false-optional,close|MPR Thick,UNSAT,89250
+engine,syngovia,false-optional,close|MPR&MPR,UNSAT,89209
+engine,syngovia,false-optional,close|DRR,UNSAT,90958
+engine,syngovia,false-optional,close|MIP,UNSAT,89125
+engine,syngovia,false-optional,close|MIP Thin,UNSAT,89292
+engine,syngovia,false-optional,close|MinIP Thin,UNSAT,92958
+engine,syngovia,false-optional,close|VRT,UNSAT,89291
+engine,syngovia,false-optional,close|VRT Thin,UNSAT,88625
+engine,syngovia,false-optional,close|Cinematic VRT,UNSAT,100333
+engine,syngovia,false-optional,close|VRT Gallery,UNSAT,89041
+engine,syngovia,false-optional,close|ROI Polygonal,UNSAT,88541
+engine,syngovia,false-optional,close|ROI Freehand,UNSAT,90292
+engine,syngovia,false-optional,close|VOI Sphere,UNSAT,91916
+engine,syngovia,false-optional,close|VOI Freehand,UNSAT,88458
+engine,syngovia,false-optional,close|ROI Circle,UNSAT,89500
+engine,syngovia,false-optional,close|Pixel Lens,UNSAT,88458
+engine,syngovia,false-optional,close|Angle,UNSAT,98791
+engine,syngovia,false-optional,close|Distance Polyline,UNSAT,88708
+engine,syngovia,false-optional,close|Marker,UNSAT,91958
+engine,syngovia,false-optional,close|Arrow,UNSAT,90250
+engine,syngovia,false-optional,close|Text,UNSAT,89167
+engine,syngovia,false-optional,close|Distance Line,UNSAT,98917
+engine,syngovia,false-optional,close|Color LUT,UNSAT,93375
+engine,syngovia,false-optional,close|Reset Windowing,UNSAT,89584
+engine,syngovia,false-optional,close|Presets,UNSAT,93709
+engine,syngovia,false-optional,close|Autoviews,UNSAT,89542
+engine,syngovia,false-optional,close|More,UNSAT,109292
+engine,syngovia,false-optional,close|Synch,UNSAT,102709
+engine,syngovia,false-optional,close|Align,UNSAT,110417
+engine,syngovia,false-optional,close|Align Timepoints,UNSAT,100334
+engine,syngovia,false-optional,close|Full text,UNSAT,107292
+engine,syngovia,false-optional,close|Custom text,UNSAT,100750
+engine,syngovia,false-optional,close|Hide Lines,UNSAT,99833
+engine,syngovia,false-optional,close|Print Image,UNSAT,109833
+engine,syngovia,false-optional,close|Hide Graphics,UNSAT,108375
+engine,syngovia,false-optional,close|Print Layout,UNSAT,103416
+engine,syngovia,false-optional,close|Print Stack,UNSAT,99792
+engine,syngovia,false-optional,close|select an icon from Favorite Tools,UNSAT,116791
+engine,syngovia,false-optional,"close|NextStudy&
+PreviousStudy",UNSAT,100458
+engine,syngovia,false-optional,close|Time curve,UNSAT,102375
+engine,syngovia,false-optional,close|Time ROI,UNSAT,105584
+engine,syngovia,false-optional,close|Define Vessel,UNSAT,103958
+engine,syngovia,false-optional,close|New Combine,UNSAT,100958
+engine,syngovia,false-optional,close|Show Vessel,UNSAT,99750
+engine,syngovia,false-optional,close|Coronary Tree,UNSAT,100750
+engine,syngovia,false-optional,close|Heart Isolation,UNSAT,100333
+engine,syngovia,false-optional,close|Subtraction,UNSAT,102750
+engine,syngovia,false-optional,close|Addition,UNSAT,109375
+engine,syngovia,false-optional,close|Multiplication,UNSAT,112000
+engine,syngovia,false-optional,close|Division,UNSAT,101416
+engine,syngovia,false-optional,close|Arithmetic Mean,UNSAT,105000
+engine,syngovia,false-optional,close|Motion Correction,UNSAT,101292
+engine,syngovia,false-optional,close|ADC&b-value,UNSAT,109250
+engine,syngovia,false-optional,close|2D Distortion Correction,UNSAT,103250
+engine,syngovia,false-optional,close|Image Filter& Smooth,UNSAT,101125
+engine,syngovia,false-optional,close|New Compose,UNSAT,100625
+engine,syngovia,false-optional,close|CT Lung Change,UNSAT,100750
+engine,syngovia,false-optional,close|Lung CAD,UNSAT,101417
+engine,syngovia,false-optional,close|Assisted Perpendicular,UNSAT,122750
+engine,syngovia,false-optional,close|select a tool from Tool Gallery,UNSAT,100166
+engine,syngovia,core,Discard Changes,UNSAT,27834
+engine,syngovia,reachable,close,SAT,346083
+engine,syngovia,false-optional,Discard Changes|close,UNSAT,86000
+engine,syngovia,core,Save and Send,UNSAT,31000
+engine,syngovia,false-optional,Save and Send|Save as Series,UNSAT,100625
+engine,syngovia,false-optional,Save and Send|Edit Result,UNSAT,109500
+engine,syngovia,false-optional,Save and Send|Vascular Ranges,UNSAT,111916
+engine,syngovia,false-optional,Save and Send|Spine Ranges,UNSAT,91042
+engine,syngovia,false-optional,Save and Send|Curved Ranges,UNSAT,102291
+engine,syngovia,false-optional,Save and Send|Radial Ranges,UNSAT,88583
+engine,syngovia,false-optional,Save and Send|Radial Sliced Ranges,UNSAT,89000
+engine,syngovia,false-optional,Save and Send|Parallel Ranges,UNSAT,88375
+engine,syngovia,false-optional,Save and Send|Ranges,UNSAT,88625
+engine,syngovia,false-optional,Save and Send|Clip Box,UNSAT,91959
+engine,syngovia,false-optional,Save and Send|Clip Plane Slab,UNSAT,89125
+engine,syngovia,false-optional,Save and Send|Clip Plane,UNSAT,114875
+engine,syngovia,false-optional,Save and Send|Punch,UNSAT,93208
+engine,syngovia,false-optional,Save and Send|Anatomy Visualizer,UNSAT,98666
+engine,syngovia,false-optional,Save and Send|Bone Opacity,UNSAT,88958
+engine,syngovia,false-optional,Save and Send|Edit Bone Removal,UNSAT,88584
+engine,syngovia,false-optional,Save and Send|Structure Isolation,UNSAT,93541
+engine,syngovia,false-optional,Save and Send|Bone Removal Leg,UNSAT,88625
+engine,syngovia,false-optional,Save and Send|3D Reference Point,UNSAT,89541
+engine,syngovia,false-optional,Save and Send|Scroll,UNSAT,101333
+engine,syngovia,false-optional,Save and Send|Movie,UNSAT,99458
+engine,syngovia,false-optional,Save and Send|Windowing,UNSAT,91166
+engine,syngovia,false-optional,Save and Send|Correlated Cursors,UNSAT,99083
+engine,syngovia,false-optional,Save and Send|Rotate,UNSAT,102208
+engine,syngovia,false-optional,Save and Send|Flip Horizontal,UNSAT,96917
+engine,syngovia,false-optional,Save and Send|Flip Vertical,UNSAT,97375
+engine,syngovia,false-optional,Save and Send|Zoom&Pan,UNSAT,88917
+engine,syngovia,false-optional,Save and Send|Fit to Segment,UNSAT,90291
+engine,syngovia,false-optional,Save and Send|Home Position,UNSAT,89208
+engine,syngovia,false-optional,Save and Send|Shutters On&Off,UNSAT,88875
+engine,syngovia,false-optional,Save and Send|Fit to Acquisition Size,UNSAT,97333
+engine,syngovia,false-optional,Save and Send|Visual Alignment,UNSAT,90667
+engine,syngovia,false-optional,Save and Send|Automatic Registration,UNSAT,91875
+engine,syngovia,false-optional,Save and Send|Lock Reference Lines,UNSAT,98084
+engine,syngovia,false-optional,Save and Send|Bone Removal Auto,UNSAT,88334
+engine,syngovia,false-optional,Save and Send|Bone Removal Body,UNSAT,88708
+engine,syngovia,false-optional,Save and Send|Bone Removal Head,UNSAT,88250
+engine,syngovia,false-optional,Save and Send|2D,UNSAT,89500
+engine,syngovia,false-optional,Save and Send|VRT&MIP,UNSAT,89042
+engine,syngovia,false-optional,Save and Send|MPR,UNSAT,98792
+engine,syngovia,false-optional,Save and Send|MPR Thick,UNSAT,91041
+engine,syngovia,false-optional,Save and Send|MPR&MPR,UNSAT,89417
+engine,syngovia,false-optional,Save and Send|DRR,UNSAT,88750
+engine,syngovia,false-optional,Save and Send|MIP,UNSAT,90416
+engine,syngovia,false-optional,Save and Send|MIP Thin,UNSAT,89917
+engine,syngovia,false-optional,Save and Send|MinIP Thin,UNSAT,89125
+engine,syngovia,false-optional,Save and Send|VRT,UNSAT,88917
+engine,syngovia,false-optional,Save and Send|VRT Thin,UNSAT,100417
+engine,syngovia,false-optional,Save and Send|Cinematic VRT,UNSAT,89084
+engine,syngovia,false-optional,Save and Send|VRT Gallery,UNSAT,102584
+engine,syngovia,false-optional,Save and Send|ROI Polygonal,UNSAT,100375
+engine,syngovia,false-optional,Save and Send|ROI Freehand,UNSAT,89125
+engine,syngovia,false-optional,Save and Send|VOI Sphere,UNSAT,101584
+engine,syngovia,false-optional,Save and Send|VOI Freehand,UNSAT,88958
+engine,syngovia,false-optional,Save and Send|ROI Circle,UNSAT,88667
+engine,syngovia,false-optional,Save and Send|Pixel Lens,UNSAT,98625
+engine,syngovia,false-optional,Save and Send|Angle,UNSAT,88917
+engine,syngovia,false-optional,Save and Send|Distance Polyline,UNSAT,93875
+engine,syngovia,false-optional,Save and Send|Marker,UNSAT,89208
+engine,syngovia,false-optional,Save and Send|Arrow,UNSAT,90583
+engine,syngovia,false-optional,Save and Send|Text,UNSAT,88958
+engine,syngovia,false-optional,Save and Send|Distance Line,UNSAT,88750
+engine,syngovia,false-optional,Save and Send|Color LUT,UNSAT,93292
+engine,syngovia,false-optional,Save and Send|Reset Windowing,UNSAT,89083
+engine,syngovia,false-optional,Save and Send|Presets,UNSAT,89083
+engine,syngovia,false-optional,Save and Send|Autoviews,UNSAT,89500
+engine,syngovia,false-optional,Save and Send|More,UNSAT,120083
+engine,syngovia,false-optional,Save and Send|Synch,UNSAT,103083
+engine,syngovia,false-optional,Save and Send|Align,UNSAT,101333
+engine,syngovia,false-optional,Save and Send|Align Timepoints,UNSAT,101167
+engine,syngovia,false-optional,Save and Send|Full text,UNSAT,100833
+engine,syngovia,false-optional,Save and Send|Custom text,UNSAT,100541
+engine,syngovia,false-optional,Save and Send|Hide Lines,UNSAT,108292
+engine,syngovia,false-optional,Save and Send|Print Image,UNSAT,108917
+engine,syngovia,false-optional,Save and Send|Hide Graphics,UNSAT,100041
+engine,syngovia,false-optional,Save and Send|Print Layout,UNSAT,101833
+engine,syngovia,false-optional,Save and Send|Print Stack,UNSAT,107292
+engine,syngovia,false-optional,Save and Send|select an icon from Favorite Tools,UNSAT,103125
+engine,syngovia,false-optional,"Save and Send|NextStudy&
+PreviousStudy",UNSAT,101291
+engine,syngovia,false-optional,Save and Send|Time curve,UNSAT,110958
+engine,syngovia,false-optional,Save and Send|Time ROI,UNSAT,100417
+engine,syngovia,false-optional,Save and Send|Define Vessel,UNSAT,101000
+engine,syngovia,false-optional,Save and Send|New Combine,UNSAT,100750
+engine,syngovia,false-optional,Save and Send|Show Vessel,UNSAT,107750
+engine,syngovia,false-optional,Save and Send|Coronary Tree,UNSAT,100583
+engine,syngovia,false-optional,Save and Send|Heart Isolation,UNSAT,100542
+engine,syngovia,false-optional,Save and Send|Subtraction,UNSAT,101334
+engine,syngovia,false-optional,Save and Send|Addition,UNSAT,110334
+engine,syngovia,false-optional,Save and Send|Multiplication,UNSAT,101167
+engine,syngovia,false-optional,Save and Send|Division,UNSAT,100916
+engine,syngovia,false-optional,Save and Send|Arithmetic Mean,UNSAT,109792
+engine,syngovia,false-optional,Save and Send|Motion Correction,UNSAT,109708
+engine,syngovia,false-optional,Save and Send|ADC&b-value,UNSAT,100750
+engine,syngovia,false-optional,Save and Send|2D Distortion Correction,UNSAT,102541
+engine,syngovia,false-optional,Save and Send|Image Filter& Smooth,UNSAT,101500
+engine,syngovia,false-optional,Save and Send|New Compose,UNSAT,100666
+engine,syngovia,false-optional,Save and Send|CT Lung Change,UNSAT,103625
+engine,syngovia,false-optional,Save and Send|Lung CAD,UNSAT,101458
+engine,syngovia,false-optional,Save and Send|Assisted Perpendicular,UNSAT,105875
+engine,syngovia,false-optional,Save and Send|select a tool from Tool Gallery,UNSAT,100625
+engine,syngovia,core,MI Reading,SAT,343625
+engine,syngovia,false-optional,MI Reading|select workflow,SAT,321750
+engine,syngovia,hidden-unreachable,Single Sign On,UNSAT,50500
+engine,syngovia,hidden-dead-end,Single Sign On,UNSAT,108417
+engine,syngovia,hidden-unreachable,Client,UNSAT,53833
+engine,syngovia,hidden-dead-end,Client,UNSAT,108667
+engine,syngovia,hidden-unreachable,Server Selection,UNSAT,35959
+engine,syngovia,hidden-dead-end,Server Selection,UNSAT,145917
+engine,syngovia,hidden-unreachable,enter user name,UNSAT,52000
+engine,syngovia,hidden-dead-end,enter user name,UNSAT,109834
+engine,syngovia,hidden-unreachable,enter password,UNSAT,42833
+engine,syngovia,hidden-dead-end,enter password,UNSAT,108334
+engine,syngovia,hidden-unreachable,select domain,UNSAT,43333
+engine,syngovia,hidden-dead-end,select domain,UNSAT,111292
+engine,syngovia,hidden-unreachable,OK,UNSAT,42666
+engine,syngovia,hidden-dead-end,OK,UNSAT,107625
+engine,syngovia,hidden-unreachable,select the server from the list,UNSAT,29667
+engine,syngovia,hidden-dead-end,select the server from the list,UNSAT,92250
+engine,syngovia,hidden-unreachable,Set as home Server,UNSAT,33209
+engine,syngovia,hidden-dead-end,Set as home Server,UNSAT,92458
+engine,syngovia,hidden-unreachable,Patient,UNSAT,35625
+engine,syngovia,hidden-dead-end,Patient,UNSAT,95666
+engine,syngovia,hidden-unreachable,connect,UNSAT,30333
+engine,syngovia,hidden-dead-end,connect,UNSAT,93750
+engine,syngovia,hidden-unreachable,Configuration Panel,UNSAT,34125
+engine,syngovia,hidden-dead-end,Configuration Panel,UNSAT,95625
+engine,syngovia,hidden-unreachable,enter a server name OR IP address OR host name,UNSAT,28292
+engine,syngovia,hidden-dead-end,enter a server name OR IP address OR host name,UNSAT,93958
+engine,syngovia,hidden-unreachable,Close,UNSAT,34291
+engine,syngovia,hidden-dead-end,Close,UNSAT,96666
+engine,syngovia,hidden-unreachable,Enter search criteria in the Quick Search field,UNSAT,33375
+engine,syngovia,hidden-dead-end,Enter search criteria in the Quick Search field,UNSAT,97458
+engine,syngovia,hidden-unreachable,select study from Results list,UNSAT,34583
+engine,syngovia,hidden-dead-end,select study from Results list,UNSAT,95667
+engine,syngovia,hidden-unreachable,login with other credentials,UNSAT,44708
+engine,syngovia,hidden-dead-end,login with other credentials,UNSAT,110917
+engine,syngovia,hidden-unreachable,login with OS credentials,UNSAT,43541
+engine,syngovia,hidden-dead-end,login with OS credentials,UNSAT,109208
+engine,syngovia,hidden-unreachable,Online Help,UNSAT,35167
+engine,syngovia,hidden-dead-end,Online Help,UNSAT,96833
+engine,syngovia,hidden-unreachable,Minimize,UNSAT,33500
+engine,syngovia,hidden-dead-end,Minimize,UNSAT,113959
+engine,syngovia,hidden-unreachable,Save Work List,UNSAT,33291
+engine,syngovia,hidden-dead-end,Save Work List,UNSAT,113250
+engine,syngovia,hidden-unreachable,Create new Work List,UNSAT,35000
+engine,syngovia,hidden-dead-end,Create new Work List,UNSAT,105417
+engine,syngovia,hidden-unreachable,"More
+Filters",UNSAT,38833
+engine,syngovia,hidden-dead-end,"More
+Filters",UNSAT,105959
+engine,syngovia,hidden-unreachable,Create a Work List using the current filters,UNSAT,33917
+engine,syngovia,hidden-dead-end,Create a Work List using the current filters,UNSAT,91666
+engine,syngovia,hidden-unreachable,Available for all users,UNSAT,32250
+engine,syngovia,hidden-dead-end,Available for all users,UNSAT,95666
+engine,syngovia,hidden-unreachable,enter name of work list,UNSAT,32875
+engine,syngovia,hidden-dead-end,enter name of work list,UNSAT,91292
+engine,syngovia,hidden-unreachable,confirm,UNSAT,33167
+engine,syngovia,hidden-dead-end,confirm,UNSAT,102500
+engine,syngovia,hidden-unreachable,Search,UNSAT,34875
+engine,syngovia,hidden-dead-end,Search,UNSAT,93041
+engine,syngovia,hidden-unreachable,select series from Series list,UNSAT,32792
+engine,syngovia,hidden-dead-end,select series from Series list,UNSAT,94375
+engine,syngovia,hidden-unreachable,select instance from Instances list,UNSAT,32584
+engine,syngovia,hidden-dead-end,select instance from Instances list,UNSAT,92375
+engine,syngovia,hidden-unreachable,Open,UNSAT,33709
+engine,syngovia,hidden-dead-end,Open,UNSAT,92625
+engine,syngovia,hidden-unreachable,Open with,UNSAT,33333
+engine,syngovia,hidden-dead-end,Open with,UNSAT,94958
+engine,syngovia,hidden-unreachable,select workflow,UNSAT,33667
+engine,syngovia,hidden-dead-end,select workflow,UNSAT,92875
+engine,syngovia,hidden-unreachable,Print,UNSAT,33708
+engine,syngovia,hidden-dead-end,Print,UNSAT,94542
+engine,syngovia,hidden-unreachable,Import,UNSAT,32875
+engine,syngovia,hidden-dead-end,Import,UNSAT,92375
+engine,syngovia,hidden-unreachable,Export,UNSAT,32667
+engine,syngovia,hidden-dead-end,Export,UNSAT,92292
+engine,syngovia,hidden-unreachable,Correct,UNSAT,34125
+engine,syngovia,hidden-dead-end,Correct,UNSAT,92333
+engine,syngovia,hidden-unreachable,Delete,UNSAT,41584
+engine,syngovia,hidden-dead-end,Delete,UNSAT,92708
+engine,syngovia,hidden-unreachable,Enter search criteria in the search condition fields,UNSAT,34500
+engine,syngovia,hidden-dead-end,Enter search criteria in the search condition fields,UNSAT,95542
+engine,syngovia,hidden-unreachable,Add search condition field,UNSAT,39541
+engine,syngovia,hidden-dead-end,Add search condition field,UNSAT,92458
+engine,syngovia,hidden-unreachable,Remove search condition field,UNSAT,50375
+engine,syngovia,hidden-dead-end,Remove search condition field,UNSAT,93000
+engine,syngovia,hidden-unreachable,Abort search,UNSAT,32417
+engine,syngovia,hidden-dead-end,Abort search,UNSAT,94792
+engine,syngovia,hidden-unreachable,More Work Lists,UNSAT,32208
+engine,syngovia,hidden-dead-end,More Work Lists,UNSAT,92458
+engine,syngovia,hidden-unreachable,select a work list from work list bar,UNSAT,31834
+engine,syngovia,hidden-dead-end,select a work list from work list bar,UNSAT,92458
+engine,syngovia,hidden-unreachable,drag&drop from More work list menu,UNSAT,32000
+engine,syngovia,hidden-dead-end,drag&drop from More work list menu,UNSAT,92917
+engine,syngovia,hidden-unreachable,drag&drop to More work list menu,UNSAT,31583
+engine,syngovia,hidden-dead-end,drag&drop to More work list menu,UNSAT,93083
+engine,syngovia,hidden-unreachable,select a work list from More work list menu,UNSAT,32125
+engine,syngovia,hidden-dead-end,select a work list from More work list menu,UNSAT,97000
+engine,syngovia,hidden-unreachable,Delete the search criteria in the Quick Search field,UNSAT,32042
+engine,syngovia,hidden-dead-end,Delete the search criteria in the Quick Search field,UNSAT,92500
+engine,syngovia,hidden-unreachable,double-click to assign default workflow,UNSAT,34458
+engine,syngovia,hidden-dead-end,double-click to assign default workflow,UNSAT,92917
+engine,syngovia,hidden-unreachable,Asterisk to add to favorite workflows,UNSAT,33375
+engine,syngovia,hidden-dead-end,Asterisk to add to favorite workflows,UNSAT,96708
+engine,syngovia,hidden-unreachable,right click on the study,UNSAT,33875
+engine,syngovia,hidden-dead-end,right click on the study,UNSAT,99000
+engine,syngovia,hidden-unreachable,Assign Workflow,UNSAT,32333
+engine,syngovia,hidden-dead-end,Assign Workflow,UNSAT,94291
+engine,syngovia,hidden-unreachable,CT Reading,UNSAT,74500
+engine,syngovia,hidden-dead-end,CT Reading,UNSAT,114250
+engine,syngovia,hidden-unreachable,MR Reading,UNSAT,65458
+engine,syngovia,hidden-dead-end,MR Reading,UNSAT,114375
+engine,syngovia,hidden-unreachable,SPECT Reading,UNSAT,69375
+engine,syngovia,hidden-dead-end,SPECT Reading,UNSAT,112084
+engine,syngovia,hidden-unreachable,PET Reading,UNSAT,64625
+engine,syngovia,hidden-dead-end,PET Reading,UNSAT,111625
+engine,syngovia,hidden-unreachable,CR Reading,UNSAT,64334
+engine,syngovia,hidden-dead-end,CR Reading,UNSAT,111375
+engine,syngovia,hidden-unreachable,RF&XA Reading,UNSAT,64292
+engine,syngovia,hidden-dead-end,RF&XA Reading,UNSAT,111167
+engine,syngovia,hidden-unreachable,Ultrasound Reading,UNSAT,64750
+engine,syngovia,hidden-dead-end,Ultrasound Reading,UNSAT,111917
+engine,syngovia,hidden-unreachable,MG Reading,UNSAT,65916
+engine,syngovia,hidden-dead-end,MG Reading,UNSAT,111584
+engine,syngovia,hidden-unreachable,MM Reading,UNSAT,49208
+engine,syngovia,hidden-dead-end,MM Reading,UNSAT,109167
+engine,syngovia,hidden-unreachable,Batch Assign Workflow,UNSAT,34584
+engine,syngovia,hidden-dead-end,Batch Assign Workflow,UNSAT,96209
+engine,syngovia,hidden-unreachable,Switch Workflow,UNSAT,32708
+engine,syngovia,hidden-dead-end,Switch Workflow,UNSAT,96750
+engine,syngovia,hidden-unreachable,Patient Browser,UNSAT,32375
+engine,syngovia,hidden-dead-end,Patient Browser,UNSAT,92500
+engine,syngovia,hidden-unreachable,Drag data into Patient tab,UNSAT,32917
+engine,syngovia,hidden-dead-end,Drag data into Patient tab,UNSAT,92542
+engine,syngovia,hidden-unreachable,Add into Demo List,UNSAT,32875
+engine,syngovia,hidden-dead-end,Add into Demo List,UNSAT,95334
+engine,syngovia,hidden-unreachable,Information,UNSAT,63333
+engine,syngovia,hidden-dead-end,Information,UNSAT,114833
+engine,syngovia,hidden-unreachable,confirm info,UNSAT,63084
+engine,syngovia,hidden-dead-end,confirm info,UNSAT,105917
+engine,syngovia,hidden-unreachable,Layout Gallery,UNSAT,48667
+engine,syngovia,hidden-dead-end,Layout Gallery,UNSAT,105584
+engine,syngovia,hidden-unreachable,select a layout,UNSAT,34750
+engine,syngovia,hidden-dead-end,select a layout,UNSAT,100750
+engine,syngovia,hidden-unreachable,New Layout,UNSAT,63708
+engine,syngovia,hidden-dead-end,New Layout,UNSAT,112750
+engine,syngovia,hidden-unreachable,Save,UNSAT,60666
+engine,syngovia,hidden-dead-end,Save,UNSAT,111750
+engine,syngovia,hidden-unreachable,Edit Layout,UNSAT,60083
+engine,syngovia,hidden-dead-end,Edit Layout,UNSAT,110459
+engine,syngovia,hidden-unreachable,Save As,UNSAT,65250
+engine,syngovia,hidden-dead-end,Save As,UNSAT,111708
+engine,syngovia,hidden-unreachable,right click on layout,UNSAT,33417
+engine,syngovia,hidden-dead-end,right click on layout,UNSAT,95750
+engine,syngovia,hidden-unreachable,Rename Layout,UNSAT,34833
+engine,syngovia,hidden-dead-end,Rename Layout,UNSAT,97250
+engine,syngovia,hidden-unreachable,Series Panel,UNSAT,33542
+engine,syngovia,hidden-dead-end,Series Panel,UNSAT,96834
+engine,syngovia,hidden-unreachable,"Expand&Collapse
+Hierarchy",UNSAT,32416
+engine,syngovia,hidden-dead-end,"Expand&Collapse
+Hierarchy",UNSAT,91000
+engine,syngovia,hidden-unreachable,Change View,UNSAT,32792
+engine,syngovia,hidden-dead-end,Change View,UNSAT,89916
+engine,syngovia,hidden-unreachable,Expand&Collapse Series Panel,UNSAT,33959
+engine,syngovia,hidden-dead-end,Expand&Collapse Series Panel,UNSAT,89625
+engine,syngovia,hidden-unreachable,Add Study,UNSAT,32542
+engine,syngovia,hidden-dead-end,Add Study,UNSAT,89666
+engine,syngovia,hidden-unreachable,Search Study,UNSAT,32709
+engine,syngovia,hidden-dead-end,Search Study,UNSAT,89458
+engine,syngovia,hidden-unreachable,Select Study,UNSAT,32833
+engine,syngovia,hidden-dead-end,Select Study,UNSAT,89375
+engine,syngovia,hidden-unreachable,Load Data,UNSAT,33334
+engine,syngovia,hidden-dead-end,Load Data,UNSAT,88666
+engine,syngovia,hidden-unreachable,Select Series,UNSAT,32584
+engine,syngovia,hidden-dead-end,Select Series,UNSAT,90833
+engine,syngovia,hidden-unreachable,Drag the series into a segment,UNSAT,33791
+engine,syngovia,hidden-dead-end,Drag the series into a segment,UNSAT,88541
+engine,syngovia,hidden-unreachable,Right-click on Series Panel,UNSAT,32791
+engine,syngovia,hidden-dead-end,Right-click on Series Panel,UNSAT,88500
+engine,syngovia,hidden-unreachable,Insert before,UNSAT,34542
+engine,syngovia,hidden-dead-end,Insert before,UNSAT,89042
+engine,syngovia,hidden-unreachable,Replace,UNSAT,32958
+engine,syngovia,hidden-dead-end,Replace,UNSAT,90750
+engine,syngovia,hidden-unreachable,Favorite Tools Panel,UNSAT,48417
+engine,syngovia,hidden-dead-end,Favorite Tools Panel,UNSAT,109583
+engine,syngovia,hidden-unreachable,More,UNSAT,47292
+engine,syngovia,hidden-dead-end,More,UNSAT,104750
+engine,syngovia,hidden-unreachable,drag icon to the Favorite Tools Panel,UNSAT,47542
+engine,syngovia,hidden-dead-end,drag icon to the Favorite Tools Panel,UNSAT,103583
+engine,syngovia,hidden-unreachable,right-click on icon,UNSAT,46834
+engine,syngovia,hidden-dead-end,right-click on icon,UNSAT,101250
+engine,syngovia,hidden-unreachable,Add to Favorites,UNSAT,47292
+engine,syngovia,hidden-dead-end,Add to Favorites,UNSAT,101791
+engine,syngovia,hidden-unreachable,right-click on favorite icon,UNSAT,47083
+engine,syngovia,hidden-dead-end,right-click on favorite icon,UNSAT,101709
+engine,syngovia,hidden-unreachable,Remove from Favorites,UNSAT,46791
+engine,syngovia,hidden-dead-end,Remove from Favorites,UNSAT,101084
+engine,syngovia,hidden-unreachable,select image segment(s),UNSAT,32500
+engine,syngovia,hidden-dead-end,select image segment(s),UNSAT,95708
+engine,syngovia,hidden-unreachable,top right corner menu,UNSAT,34375
+engine,syngovia,hidden-dead-end,top right corner menu,UNSAT,95542
+engine,syngovia,hidden-unreachable,Tool Gallery,UNSAT,46958
+engine,syngovia,hidden-dead-end,Tool Gallery,UNSAT,107291
+engine,syngovia,hidden-unreachable,"NextStudy&
+PreviousStudy",UNSAT,46542
+engine,syngovia,hidden-dead-end,"NextStudy&
+PreviousStudy",UNSAT,102209
+engine,syngovia,hidden-unreachable,Synch,UNSAT,46792
+engine,syngovia,hidden-dead-end,Synch,UNSAT,100833
+engine,syngovia,hidden-unreachable,Align,UNSAT,47584
+engine,syngovia,hidden-dead-end,Align,UNSAT,101041
+engine,syngovia,hidden-unreachable,Align Timepoints,UNSAT,46291
+engine,syngovia,hidden-dead-end,Align Timepoints,UNSAT,100875
+engine,syngovia,hidden-unreachable,VOI Freehand,UNSAT,34000
+engine,syngovia,hidden-dead-end,VOI Freehand,UNSAT,95666
+engine,syngovia,hidden-unreachable,VOI Sphere,UNSAT,33209
+engine,syngovia,hidden-dead-end,VOI Sphere,UNSAT,93584
+engine,syngovia,hidden-unreachable,Distance Line,UNSAT,32792
+engine,syngovia,hidden-dead-end,Distance Line,UNSAT,89958
+engine,syngovia,hidden-unreachable,ROI Circle,UNSAT,32917
+engine,syngovia,hidden-dead-end,ROI Circle,UNSAT,89209
+engine,syngovia,hidden-unreachable,Pixel Lens,UNSAT,32709
+engine,syngovia,hidden-dead-end,Pixel Lens,UNSAT,89042
+engine,syngovia,hidden-unreachable,Text,UNSAT,34333
+engine,syngovia,hidden-dead-end,Text,UNSAT,89250
+engine,syngovia,hidden-unreachable,Marker,UNSAT,32875
+engine,syngovia,hidden-dead-end,Marker,UNSAT,89334
+engine,syngovia,hidden-unreachable,Angle,UNSAT,32625
+engine,syngovia,hidden-dead-end,Angle,UNSAT,88792
+engine,syngovia,hidden-unreachable,Arrow,UNSAT,32875
+engine,syngovia,hidden-dead-end,Arrow,UNSAT,93209
+engine,syngovia,hidden-unreachable,Distance Polyline,UNSAT,34292
+engine,syngovia,hidden-dead-end,Distance Polyline,UNSAT,101833
+engine,syngovia,hidden-unreachable,ROI Freehand,UNSAT,32625
+engine,syngovia,hidden-dead-end,ROI Freehand,UNSAT,88875
+engine,syngovia,hidden-unreachable,ROI Polygonal,UNSAT,32500
+engine,syngovia,hidden-dead-end,ROI Polygonal,UNSAT,88792
+engine,syngovia,hidden-unreachable,top left corner menu,UNSAT,32500
+engine,syngovia,hidden-dead-end,top left corner menu,UNSAT,91834
+engine,syngovia,hidden-unreachable,Movie,UNSAT,34041
+engine,syngovia,hidden-dead-end,Movie,UNSAT,91584
+engine,syngovia,hidden-unreachable,Zoom&Pan,UNSAT,32667
+engine,syngovia,hidden-dead-end,Zoom&Pan,UNSAT,88917
+engine,syngovia,hidden-unreachable,Windowing,UNSAT,34792
+engine,syngovia,hidden-dead-end,Windowing,UNSAT,88791
+engine,syngovia,hidden-unreachable,Fit to Segment,UNSAT,32750
+engine,syngovia,hidden-dead-end,Fit to Segment,UNSAT,90917
+engine,syngovia,hidden-unreachable,3D Reference Point,UNSAT,32625
+engine,syngovia,hidden-dead-end,3D Reference Point,UNSAT,91208
+engine,syngovia,hidden-unreachable,Bone Removal Leg,UNSAT,33041
+engine,syngovia,hidden-dead-end,Bone Removal Leg,UNSAT,90750
+engine,syngovia,hidden-unreachable,Lock Reference Lines,UNSAT,34167
+engine,syngovia,hidden-dead-end,Lock Reference Lines,UNSAT,88709
+engine,syngovia,hidden-unreachable,Bone Removal Auto,UNSAT,32708
+engine,syngovia,hidden-dead-end,Bone Removal Auto,UNSAT,88542
+engine,syngovia,hidden-unreachable,Structure Isolation,UNSAT,32708
+engine,syngovia,hidden-dead-end,Structure Isolation,UNSAT,88959
+engine,syngovia,hidden-unreachable,Scroll,UNSAT,32625
+engine,syngovia,hidden-dead-end,Scroll,UNSAT,88750
+engine,syngovia,hidden-unreachable,Edit Bone Removal,UNSAT,32583
+engine,syngovia,hidden-dead-end,Edit Bone Removal,UNSAT,88834
+engine,syngovia,hidden-unreachable,Bone Removal Head,UNSAT,32666
+engine,syngovia,hidden-dead-end,Bone Removal Head,UNSAT,88791
+engine,syngovia,hidden-unreachable,Bone Opacity,UNSAT,32625
+engine,syngovia,hidden-dead-end,Bone Opacity,UNSAT,89083
+engine,syngovia,hidden-unreachable,Bone Removal Body,UNSAT,32917
+engine,syngovia,hidden-dead-end,Bone Removal Body,UNSAT,89084
+engine,syngovia,hidden-unreachable,Fit to Acquisition Size,UNSAT,32666
+engine,syngovia,hidden-dead-end,Fit to Acquisition Size,UNSAT,96750
+engine,syngovia,hidden-unreachable,Rotate,UNSAT,32750
+engine,syngovia,hidden-dead-end,Rotate,UNSAT,89042
+engine,syngovia,hidden-unreachable,Correlated Cursors,UNSAT,32750
+engine,syngovia,hidden-dead-end,Correlated Cursors,UNSAT,96417
+engine,syngovia,hidden-unreachable,Flip Vertical,UNSAT,32750
+engine,syngovia,hidden-dead-end,Flip Vertical,UNSAT,89208
+engine,syngovia,hidden-unreachable,Flip Horizontal,UNSAT,32583
+engine,syngovia,hidden-dead-end,Flip Horizontal,UNSAT,89292
+engine,syngovia,hidden-unreachable,bottom left corner menu,UNSAT,32625
+engine,syngovia,hidden-dead-end,bottom left corner menu,UNSAT,90292
+engine,syngovia,hidden-unreachable,Cinematic VRT,UNSAT,32625
+engine,syngovia,hidden-dead-end,Cinematic VRT,UNSAT,93250
+engine,syngovia,hidden-unreachable,VRT&MIP,UNSAT,32583
+engine,syngovia,hidden-dead-end,VRT&MIP,UNSAT,89125
+engine,syngovia,hidden-unreachable,MPR&MPR,UNSAT,32625
+engine,syngovia,hidden-dead-end,MPR&MPR,UNSAT,671000
+engine,syngovia,hidden-unreachable,MinIP Thin,UNSAT,34833
+engine,syngovia,hidden-dead-end,MinIP Thin,UNSAT,87375
+engine,syngovia,hidden-unreachable,MIP Thin,UNSAT,32292
+engine,syngovia,hidden-dead-end,MIP Thin,UNSAT,88875
+engine,syngovia,hidden-unreachable,MPR Thick,UNSAT,32125
+engine,syngovia,hidden-dead-end,MPR Thick,UNSAT,87333
+engine,syngovia,hidden-unreachable,MPR,UNSAT,32458
+engine,syngovia,hidden-dead-end,MPR,UNSAT,89375
+engine,syngovia,hidden-unreachable,MIP,UNSAT,34125
+engine,syngovia,hidden-dead-end,MIP,UNSAT,87875
+engine,syngovia,hidden-unreachable,2D,UNSAT,32667
+engine,syngovia,hidden-dead-end,2D,UNSAT,86792
+engine,syngovia,hidden-unreachable,DRR,UNSAT,32333
+engine,syngovia,hidden-dead-end,DRR,UNSAT,86959
+engine,syngovia,hidden-unreachable,VRT,UNSAT,32250
+engine,syngovia,hidden-dead-end,VRT,UNSAT,87083
+engine,syngovia,hidden-unreachable,VRT Thin,UNSAT,32292
+engine,syngovia,hidden-dead-end,VRT Thin,UNSAT,88125
+engine,syngovia,hidden-unreachable,VRT Gallery,UNSAT,32000
+engine,syngovia,hidden-dead-end,VRT Gallery,UNSAT,88500
+engine,syngovia,hidden-unreachable,bottom right corner menu,UNSAT,32791
+engine,syngovia,hidden-dead-end,bottom right corner menu,UNSAT,88083
+engine,syngovia,hidden-unreachable,Autoviews,UNSAT,32125
+engine,syngovia,hidden-dead-end,Autoviews,UNSAT,89709
+engine,syngovia,hidden-unreachable,Presets,UNSAT,34167
+engine,syngovia,hidden-dead-end,Presets,UNSAT,87083
+engine,syngovia,hidden-unreachable,Color LUT,UNSAT,32917
+engine,syngovia,hidden-dead-end,Color LUT,UNSAT,86917
+engine,syngovia,hidden-unreachable,Reset Windowing,UNSAT,32750
+engine,syngovia,hidden-dead-end,Reset Windowing,UNSAT,86917
+engine,syngovia,hidden-unreachable,Home Position,UNSAT,32167
+engine,syngovia,hidden-dead-end,Home Position,UNSAT,103125
+engine,syngovia,hidden-unreachable,Shutters On&Off,UNSAT,32167
+engine,syngovia,hidden-dead-end,Shutters On&Off,UNSAT,87500
+engine,syngovia,hidden-unreachable,Visual Alignment,UNSAT,32500
+engine,syngovia,hidden-dead-end,Visual Alignment,UNSAT,95667
+engine,syngovia,hidden-unreachable,Automatic Registration,UNSAT,32792
+engine,syngovia,hidden-dead-end,Automatic Registration,UNSAT,86500
+engine,syngovia,hidden-unreachable,Table Removal,UNSAT,32583
+engine,syngovia,hidden-dead-end,Table Removal,UNSAT,94834
+engine,syngovia,hidden-unreachable,Region Growing,UNSAT,33042
+engine,syngovia,hidden-dead-end,Region Growing,UNSAT,87000
+engine,syngovia,hidden-unreachable,Anatomy Visualizer,UNSAT,32583
+engine,syngovia,hidden-dead-end,Anatomy Visualizer,UNSAT,86917
+engine,syngovia,hidden-unreachable,Punch,UNSAT,32292
+engine,syngovia,hidden-dead-end,Punch,UNSAT,88625
+engine,syngovia,hidden-unreachable,Clip Plane,UNSAT,42708
+engine,syngovia,hidden-dead-end,Clip Plane,UNSAT,87375
+engine,syngovia,hidden-unreachable,Clip Plane Slab,UNSAT,32708
+engine,syngovia,hidden-dead-end,Clip Plane Slab,UNSAT,87166
+engine,syngovia,hidden-unreachable,Clip Box,UNSAT,32791
+engine,syngovia,hidden-dead-end,Clip Box,UNSAT,86833
+engine,syngovia,hidden-unreachable,Ranges,UNSAT,32833
+engine,syngovia,hidden-dead-end,Ranges,UNSAT,87333
+engine,syngovia,hidden-unreachable,Parallel Ranges,UNSAT,32042
+engine,syngovia,hidden-dead-end,Parallel Ranges,UNSAT,86875
+engine,syngovia,hidden-unreachable,Radial Sliced Ranges,UNSAT,32833
+engine,syngovia,hidden-dead-end,Radial Sliced Ranges,UNSAT,86709
+engine,syngovia,hidden-unreachable,Radial Ranges,UNSAT,32791
+engine,syngovia,hidden-dead-end,Radial Ranges,UNSAT,86875
+engine,syngovia,hidden-unreachable,Curved Ranges,UNSAT,32625
+engine,syngovia,hidden-dead-end,Curved Ranges,UNSAT,88625
+engine,syngovia,hidden-unreachable,Spine Ranges,UNSAT,32000
+engine,syngovia,hidden-dead-end,Spine Ranges,UNSAT,86667
+engine,syngovia,hidden-unreachable,Vascular Ranges,UNSAT,32208
+engine,syngovia,hidden-dead-end,Vascular Ranges,UNSAT,88625
+engine,syngovia,hidden-unreachable,Edit Result,UNSAT,42125
+engine,syngovia,hidden-dead-end,Edit Result,UNSAT,86792
+engine,syngovia,hidden-unreachable,Save as Series,UNSAT,32083
+engine,syngovia,hidden-dead-end,Save as Series,UNSAT,86917
+engine,syngovia,hidden-unreachable,Custom text,UNSAT,50958
+engine,syngovia,hidden-dead-end,Custom text,UNSAT,105750
+engine,syngovia,hidden-unreachable,Full text,UNSAT,51042
+engine,syngovia,hidden-dead-end,Full text,UNSAT,99458
+engine,syngovia,hidden-unreachable,Hide Lines,UNSAT,46167
+engine,syngovia,hidden-dead-end,Hide Lines,UNSAT,98708
+engine,syngovia,hidden-unreachable,Time curve,UNSAT,48334
+engine,syngovia,hidden-dead-end,Time curve,UNSAT,99500
+engine,syngovia,hidden-unreachable,Time ROI,UNSAT,49667
+engine,syngovia,hidden-dead-end,Time ROI,UNSAT,99834
+engine,syngovia,hidden-unreachable,Define Vessel,UNSAT,47208
+engine,syngovia,hidden-dead-end,Define Vessel,UNSAT,99334
+engine,syngovia,hidden-unreachable,Show Vessel,UNSAT,54875
+engine,syngovia,hidden-dead-end,Show Vessel,UNSAT,100208
+engine,syngovia,hidden-unreachable,Heart Isolation,UNSAT,46167
+engine,syngovia,hidden-dead-end,Heart Isolation,UNSAT,99416
+engine,syngovia,hidden-unreachable,Coronary Tree,UNSAT,46000
+engine,syngovia,hidden-dead-end,Coronary Tree,UNSAT,100417
+engine,syngovia,hidden-unreachable,Assisted Perpendicular,UNSAT,54708
+engine,syngovia,hidden-dead-end,Assisted Perpendicular,UNSAT,98375
+engine,syngovia,hidden-unreachable,Division,UNSAT,51666
+engine,syngovia,hidden-dead-end,Division,UNSAT,99417
+engine,syngovia,hidden-unreachable,Subtraction,UNSAT,47416
+engine,syngovia,hidden-dead-end,Subtraction,UNSAT,99750
+engine,syngovia,hidden-unreachable,Addition,UNSAT,47375
+engine,syngovia,hidden-dead-end,Addition,UNSAT,99875
+engine,syngovia,hidden-unreachable,Multiplication,UNSAT,50292
+engine,syngovia,hidden-dead-end,Multiplication,UNSAT,99291
+engine,syngovia,hidden-unreachable,2D Distortion Correction,UNSAT,55459
+engine,syngovia,hidden-dead-end,2D Distortion Correction,UNSAT,99833
+engine,syngovia,hidden-unreachable,Arithmetic Mean,UNSAT,47125
+engine,syngovia,hidden-dead-end,Arithmetic Mean,UNSAT,99167
+engine,syngovia,hidden-unreachable,Motion Correction,UNSAT,47459
+engine,syngovia,hidden-dead-end,Motion Correction,UNSAT,99958
+engine,syngovia,hidden-unreachable,ADC&b-value,UNSAT,48834
+engine,syngovia,hidden-dead-end,ADC&b-value,UNSAT,99958
+engine,syngovia,hidden-unreachable,Lung CAD,UNSAT,50375
+engine,syngovia,hidden-dead-end,Lung CAD,UNSAT,99500
+engine,syngovia,hidden-unreachable,Image Filter& Smooth,UNSAT,54917
+engine,syngovia,hidden-dead-end,Image Filter& Smooth,UNSAT,99959
+engine,syngovia,hidden-unreachable,New Compose,UNSAT,46833
+engine,syngovia,hidden-dead-end,New Compose,UNSAT,98667
+engine,syngovia,hidden-unreachable,CT Lung Change,UNSAT,46167
+engine,syngovia,hidden-dead-end,CT Lung Change,UNSAT,100458
+engine,syngovia,hidden-unreachable,New Combine,UNSAT,47000
+engine,syngovia,hidden-dead-end,New Combine,UNSAT,99458
+engine,syngovia,hidden-unreachable,Print Image,UNSAT,45875
+engine,syngovia,hidden-dead-end,Print Image,UNSAT,99334
+engine,syngovia,hidden-unreachable,Print Layout,UNSAT,45750
+engine,syngovia,hidden-dead-end,Print Layout,UNSAT,98792
+engine,syngovia,hidden-unreachable,Print Stack,UNSAT,45875
+engine,syngovia,hidden-dead-end,Print Stack,UNSAT,100125
+engine,syngovia,hidden-unreachable,Hide Graphics,UNSAT,53666
+engine,syngovia,hidden-dead-end,Hide Graphics,UNSAT,98834
+engine,syngovia,hidden-unreachable,select an icon from Favorite Tools,UNSAT,49916
+engine,syngovia,hidden-dead-end,select an icon from Favorite Tools,UNSAT,98333
+engine,syngovia,hidden-unreachable,select a tool from Tool Gallery,UNSAT,65333
+engine,syngovia,hidden-dead-end,select a tool from Tool Gallery,UNSAT,115917
+engine,syngovia,hidden-unreachable,LayoutGallery icon,UNSAT,32458
+engine,syngovia,hidden-dead-end,LayoutGallery icon,UNSAT,95959
+engine,syngovia,hidden-unreachable,Findings Panel,UNSAT,47000
+engine,syngovia,hidden-dead-end,Findings Panel,UNSAT,100167
+engine,syngovia,hidden-unreachable,create a non-measurement finding,UNSAT,45417
+engine,syngovia,hidden-dead-end,create a non-measurement finding,UNSAT,99709
+engine,syngovia,hidden-unreachable,select finding type,UNSAT,46208
+engine,syngovia,hidden-dead-end,select finding type,UNSAT,98916
+engine,syngovia,hidden-unreachable,draw the measurements,UNSAT,54916
+engine,syngovia,hidden-dead-end,draw the measurements,UNSAT,100666
+engine,syngovia,hidden-unreachable,create measurements,UNSAT,61833
+engine,syngovia,hidden-dead-end,create measurements,UNSAT,99917
+engine,syngovia,hidden-unreachable,create a finding,UNSAT,45584
+engine,syngovia,hidden-dead-end,create a finding,UNSAT,99292
+engine,syngovia,hidden-unreachable,assign finding type,UNSAT,46333
+engine,syngovia,hidden-dead-end,assign finding type,UNSAT,130500
+engine,syngovia,hidden-unreachable,specify the findings attributes,UNSAT,46125
+engine,syngovia,hidden-dead-end,specify the findings attributes,UNSAT,109083
+engine,syngovia,hidden-unreachable,"export
+findings",UNSAT,46417
+engine,syngovia,hidden-dead-end,"export
+findings",UNSAT,102209
+engine,syngovia,hidden-unreachable,Findings Navigator,UNSAT,67375
+engine,syngovia,hidden-dead-end,Findings Navigator,UNSAT,109833
+engine,syngovia,hidden-unreachable,review findings,UNSAT,59167
+engine,syngovia,hidden-dead-end,review findings,UNSAT,109208
+engine,syngovia,hidden-unreachable,modify findings,UNSAT,61750
+engine,syngovia,hidden-dead-end,modify findings,UNSAT,105708
+engine,syngovia,hidden-unreachable,include findings in the report,UNSAT,58959
+engine,syngovia,hidden-dead-end,include findings in the report,UNSAT,103667
+engine,syngovia,hidden-unreachable,Save and Pause,UNSAT,43625
+engine,syngovia,hidden-dead-end,Save and Pause,UNSAT,75083
+engine,syngovia,hidden-unreachable,close,UNSAT,39958
+engine,syngovia,hidden-dead-end,close,UNSAT,67125
+engine,syngovia,hidden-unreachable,Discard Changes,UNSAT,39959
+engine,syngovia,hidden-dead-end,Discard Changes,UNSAT,56583
+engine,syngovia,hidden-unreachable,Save and Send,UNSAT,39292
+engine,syngovia,hidden-dead-end,Save and Send,UNSAT,64042
+engine,syngovia,hidden-unreachable,MI Reading,UNSAT,68750
+engine,syngovia,hidden-dead-end,MI Reading,UNSAT,111667
+engine,syngovia,no-complete-sequence,[,UNSAT,29333

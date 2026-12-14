@@ -1,0 +1,9 @@
+phid_source,model,products,product_source,load_ms,enumeration_ms,check_ms,per_product_median_us,per_product_mean_us,not_well_formed,repetitions
+dimacs,SVM,12,enumeration,72.3,0.833,0.500,39.46,41.63,0,11
+dimacs,eMail,24,enumeration,14.0,1.269,0.640,26.42,26.66,0,11
+dimacs,Elevator,42,enumeration,11.1,1.822,1.045,24.85,24.88,0,11
+dimacs,BankAccount,504,enumeration,6.4,20.424,12.504,23.38,24.81,0,11
+dimacs,StudentAttendance,2664,enumeration,6.9,106.895,68.961,24.96,25.89,0,11
+dimacs,syngovia,219,enumeration,17.6,8.659,48.604,221.63,221.94,0,3
+dimacs,Tesla,428544,enumeration,11.3,154297.651,17132.127,31.50,39.98,0,3
+dimacs,HockertyShirts,416,unigen-samples,69.8,,39.909,91.46,95.93,0,11

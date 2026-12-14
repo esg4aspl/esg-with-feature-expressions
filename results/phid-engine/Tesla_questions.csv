@@ -1,0 +1,687 @@
+phid_source,model,kind,element,answer,nanos
+engine,Tesla,dead-event,Vehicles,SAT,290167
+engine,Tesla,dead-event,Order with Card,SAT,155667
+engine,Tesla,dead-event,Order Now,SAT,615500
+engine,Tesla,dead-event,Model 3,SAT,156625
+engine,Tesla,dead-event,Cash,SAT,428667
+engine,Tesla,dead-event,Lease,SAT,307250
+engine,Tesla,dead-event,Finance,SAT,296584
+engine,Tesla,dead-event,Include 5-year Savings,SAT,296333
+engine,Tesla,dead-event,Include Montly Savings,SAT,297209
+engine,Tesla,dead-event,Rear-Wheel Drive,SAT,233708
+engine,Tesla,dead-event,Long Range Rear-Wheel Drive,SAT,243042
+engine,Tesla,dead-event,Long Range All-Wheel Drive,SAT,270625
+engine,Tesla,dead-event,Performance All-Wheel Drive,SAT,252375
+engine,Tesla,dead-event,Stealth Grey,SAT,279917
+engine,Tesla,dead-event,Pearl White,SAT,263958
+engine,Tesla,dead-event,Deep Blue Metallic,SAT,269000
+engine,Tesla,dead-event,Solid Black,SAT,268417
+engine,Tesla,dead-event,Ultra Red,SAT,252958
+engine,Tesla,dead-event,QuickSliver,SAT,244417
+engine,Tesla,dead-event,Photon Wheels,SAT,219500
+engine,Tesla,dead-event,Nova Wheels,SAT,184750
+engine,Tesla,dead-event,Warp Wheels,SAT,171083
+engine,Tesla,dead-event,All-Black Interior,SAT,241292
+engine,Tesla,dead-event,Black and White Interior,SAT,216375
+engine,Tesla,dead-event,Five-Seat,SAT,223416
+engine,Tesla,dead-event,Full Self-Driving,SAT,238542
+engine,Tesla,dead-event,Home Charger,SAT,209542
+engine,Tesla,dead-event,Mobile Charger,SAT,204750
+engine,Tesla,dead-event,Center Console Trays,SAT,176375
+engine,Tesla,dead-event,All-Weather Interior Liners,SAT,221833
+engine,Tesla,dead-event,Roof Rack,SAT,156917
+engine,Tesla,dead-event,Sunshade,SAT,150042
+engine,Tesla,dead-event,Car Cover,SAT,155958
+engine,Tesla,dead-event,Air Compressor+ Tire Repair Kit,SAT,144167
+engine,Tesla,dead-event,Drive Anywhere Package,SAT,325167
+engine,Tesla,dead-event,Steering Wheel,SAT,207750
+engine,Tesla,dead-event,Model S,SAT,155375
+engine,Tesla,dead-event,Model X,SAT,147750
+engine,Tesla,dead-event,Model Y,SAT,155084
+engine,Tesla,dead-event,Gemini Dark Wheels,SAT,154792
+engine,Tesla,dead-event,Induction Wheels,SAT,183958
+engine,Tesla,dead-event,Überturbine Wheels,SAT,158959
+engine,Tesla,dead-event,Cyberstream Wheels,SAT,185791
+engine,Tesla,dead-event,Tempest Wheels,SAT,158625
+engine,Tesla,dead-event,Arachind Wheels,SAT,150958
+engine,Tesla,dead-event,"Cream
+Interior",SAT,215166
+engine,Tesla,dead-event,All-Wheel Drive,SAT,184125
+engine,Tesla,dead-event,Plaid,SAT,164500
+engine,Tesla,dead-event,Six-Seat,SAT,169833
+engine,Tesla,dead-event,Seven-Seat,SAT,159916
+engine,Tesla,dead-event,Turbine Wheels,SAT,172875
+engine,Tesla,dead-event,Yoke Steering,SAT,185916
+engine,Tesla,dead-event,Tow Package,SAT,177208
+engine,Tesla,dead-event,Name on Card,SAT,159375
+engine,Tesla,dead-event,Card Number,SAT,139958
+engine,Tesla,dead-event,"Expiration
+Month",SAT,137375
+engine,Tesla,dead-event,Expiration Year,SAT,134083
+engine,Tesla,dead-event,Security Code,SAT,135125
+engine,Tesla,dead-event,ZIP Code,SAT,130125
+engine,Tesla,dead-event,First Name,SAT,132000
+engine,Tesla,dead-event,Last Name,SAT,129375
+engine,Tesla,dead-event,Email Address,SAT,133583
+engine,Tesla,dead-event,Confirm Email Address,SAT,128458
+engine,Tesla,dead-event,Country Code,SAT,130292
+engine,Tesla,dead-event,Mobile Phone Number,SAT,129792
+engine,Tesla,dead-event,Enter Shipping Address,SAT,129167
+engine,Tesla,dead-event,"Enter apartment,suite,etc",SAT,127709
+engine,Tesla,dead-edge,[->Vehicles,SAT,162292
+engine,Tesla,dead-edge,Vehicles->Model 3,SAT,138750
+engine,Tesla,dead-edge,Model 3->Order Now,SAT,134959
+engine,Tesla,dead-edge,Order Now->Lease,SAT,140333
+engine,Tesla,dead-edge,Order Now->Cash,SAT,140291
+engine,Tesla,dead-edge,Order Now->Finance,SAT,144292
+engine,Tesla,dead-edge,Cash->Rear-Wheel Drive,SAT,142041
+engine,Tesla,dead-edge,Cash->Long Range Rear-Wheel Drive,SAT,142208
+engine,Tesla,dead-edge,Cash->Long Range All-Wheel Drive,SAT,137625
+engine,Tesla,dead-edge,Cash->Performance All-Wheel Drive,SAT,138833
+engine,Tesla,dead-edge,Lease->Rear-Wheel Drive,SAT,145708
+engine,Tesla,dead-edge,Lease->Long Range Rear-Wheel Drive,SAT,138250
+engine,Tesla,dead-edge,Lease->Long Range All-Wheel Drive,SAT,133000
+engine,Tesla,dead-edge,Lease->Performance All-Wheel Drive,SAT,133250
+engine,Tesla,dead-edge,Finance->Rear-Wheel Drive,SAT,149875
+engine,Tesla,dead-edge,Finance->Long Range Rear-Wheel Drive,SAT,131708
+engine,Tesla,dead-edge,Finance->Long Range All-Wheel Drive,SAT,136458
+engine,Tesla,dead-edge,Finance->Performance All-Wheel Drive,SAT,129542
+engine,Tesla,dead-edge,Rear-Wheel Drive->Stealth Grey,SAT,139167
+engine,Tesla,dead-edge,Rear-Wheel Drive->Pearl White,SAT,135375
+engine,Tesla,dead-edge,Rear-Wheel Drive->Deep Blue Metallic,SAT,135541
+engine,Tesla,dead-edge,Rear-Wheel Drive->Solid Black,SAT,145166
+engine,Tesla,dead-edge,Rear-Wheel Drive->Ultra Red,SAT,132084
+engine,Tesla,dead-edge,Rear-Wheel Drive->QuickSliver,SAT,129125
+engine,Tesla,dead-edge,Long Range Rear-Wheel Drive->Stealth Grey,SAT,137792
+engine,Tesla,dead-edge,Long Range Rear-Wheel Drive->Pearl White,SAT,135416
+engine,Tesla,dead-edge,Long Range Rear-Wheel Drive->Deep Blue Metallic,SAT,130834
+engine,Tesla,dead-edge,Long Range Rear-Wheel Drive->Solid Black,SAT,129459
+engine,Tesla,dead-edge,Long Range Rear-Wheel Drive->Ultra Red,SAT,129125
+engine,Tesla,dead-edge,Long Range Rear-Wheel Drive->QuickSliver,SAT,126958
+engine,Tesla,dead-edge,Long Range All-Wheel Drive->Stealth Grey,SAT,134458
+engine,Tesla,dead-edge,Long Range All-Wheel Drive->Pearl White,SAT,128333
+engine,Tesla,dead-edge,Long Range All-Wheel Drive->Deep Blue Metallic,SAT,126667
+engine,Tesla,dead-edge,Long Range All-Wheel Drive->Solid Black,SAT,129291
+engine,Tesla,dead-edge,Long Range All-Wheel Drive->Ultra Red,SAT,126292
+engine,Tesla,dead-edge,Long Range All-Wheel Drive->QuickSliver,SAT,127791
+engine,Tesla,dead-edge,Performance All-Wheel Drive->Stealth Grey,SAT,139375
+engine,Tesla,dead-edge,Performance All-Wheel Drive->Pearl White,SAT,128708
+engine,Tesla,dead-edge,Performance All-Wheel Drive->Deep Blue Metallic,SAT,147792
+engine,Tesla,dead-edge,Performance All-Wheel Drive->Solid Black,SAT,127959
+engine,Tesla,dead-edge,Performance All-Wheel Drive->Ultra Red,SAT,128250
+engine,Tesla,dead-edge,Performance All-Wheel Drive->QuickSliver,SAT,127875
+engine,Tesla,dead-edge,Stealth Grey->Photon Wheels,SAT,142833
+engine,Tesla,dead-edge,Stealth Grey->Nova Wheels,SAT,134625
+engine,Tesla,dead-edge,Stealth Grey->Warp Wheels,SAT,138541
+engine,Tesla,dead-edge,Pearl White->Photon Wheels,SAT,138500
+engine,Tesla,dead-edge,Pearl White->Nova Wheels,SAT,130541
+engine,Tesla,dead-edge,Pearl White->Warp Wheels,SAT,132334
+engine,Tesla,dead-edge,Deep Blue Metallic->Photon Wheels,SAT,136000
+engine,Tesla,dead-edge,Deep Blue Metallic->Nova Wheels,SAT,135417
+engine,Tesla,dead-edge,Deep Blue Metallic->Warp Wheels,SAT,130375
+engine,Tesla,dead-edge,Solid Black->Photon Wheels,SAT,141666
+engine,Tesla,dead-edge,Solid Black->Nova Wheels,SAT,152250
+engine,Tesla,dead-edge,Solid Black->Warp Wheels,SAT,148458
+engine,Tesla,dead-edge,Ultra Red->Photon Wheels,SAT,133875
+engine,Tesla,dead-edge,Ultra Red->Nova Wheels,SAT,127041
+engine,Tesla,dead-edge,Ultra Red->Warp Wheels,SAT,128459
+engine,Tesla,dead-edge,QuickSliver->Photon Wheels,SAT,131417
+engine,Tesla,dead-edge,QuickSliver->Nova Wheels,SAT,136750
+engine,Tesla,dead-edge,QuickSliver->Warp Wheels,SAT,142584
+engine,Tesla,dead-edge,Cash->Include 5-year Savings,SAT,150416
+engine,Tesla,dead-edge,Lease->Include Montly Savings,SAT,139250
+engine,Tesla,dead-edge,Finance->Include Montly Savings,SAT,133417
+engine,Tesla,dead-edge,Include 5-year Savings->Rear-Wheel Drive,SAT,137708
+engine,Tesla,dead-edge,Include 5-year Savings->Long Range Rear-Wheel Drive,SAT,141625
+engine,Tesla,dead-edge,Include 5-year Savings->Long Range All-Wheel Drive,SAT,145500
+engine,Tesla,dead-edge,Include 5-year Savings->Performance All-Wheel Drive,SAT,137875
+engine,Tesla,dead-edge,Include Montly Savings->Rear-Wheel Drive,SAT,145958
+engine,Tesla,dead-edge,Include Montly Savings->Long Range Rear-Wheel Drive,SAT,139084
+engine,Tesla,dead-edge,Include Montly Savings->Long Range All-Wheel Drive,SAT,131416
+engine,Tesla,dead-edge,Include Montly Savings->Performance All-Wheel Drive,SAT,132833
+engine,Tesla,dead-edge,Photon Wheels->All-Black Interior,SAT,145625
+engine,Tesla,dead-edge,Nova Wheels->All-Black Interior,SAT,136416
+engine,Tesla,dead-edge,Warp Wheels->All-Black Interior,SAT,137125
+engine,Tesla,dead-edge,Photon Wheels->Black and White Interior,SAT,139292
+engine,Tesla,dead-edge,Nova Wheels->Black and White Interior,SAT,134083
+engine,Tesla,dead-edge,Warp Wheels->Black and White Interior,SAT,143625
+engine,Tesla,dead-edge,All-Black Interior->Five-Seat,SAT,149042
+engine,Tesla,dead-edge,Black and White Interior->Five-Seat,SAT,138958
+engine,Tesla,dead-edge,Five-Seat->Steering Wheel,SAT,140417
+engine,Tesla,dead-edge,Steering Wheel->Full Self-Driving,SAT,140792
+engine,Tesla,dead-edge,Full Self-Driving->Drive Anywhere Package,SAT,169459
+engine,Tesla,dead-edge,Drive Anywhere Package->Home Charger,SAT,155792
+engine,Tesla,dead-edge,Home Charger->Mobile Charger,SAT,142167
+engine,Tesla,dead-edge,Mobile Charger->Center Console Trays,SAT,154000
+engine,Tesla,dead-edge,Center Console Trays->All-Weather Interior Liners,SAT,138458
+engine,Tesla,dead-edge,All-Weather Interior Liners->Roof Rack,SAT,147292
+engine,Tesla,dead-edge,Roof Rack->Sunshade,SAT,141666
+engine,Tesla,dead-edge,Sunshade->Car Cover,UNSAT,30416
+engine,Tesla,dead-edge-cause,Sunshade->Car Cover,UNSAT,23542
+engine,Tesla,dead-edge,Car Cover->Air Compressor+ Tire Repair Kit,SAT,144833
+engine,Tesla,dead-edge,Air Compressor+ Tire Repair Kit->Order with Card,SAT,141792
+engine,Tesla,dead-edge,Vehicles->Model S,SAT,151667
+engine,Tesla,dead-edge,Vehicles->Model Y,SAT,148750
+engine,Tesla,dead-edge,Vehicles->Model X,SAT,147750
+engine,Tesla,dead-edge,Model Y->Order Now,SAT,145709
+engine,Tesla,dead-edge,Model X->Order Now,SAT,153416
+engine,Tesla,dead-edge,Model S->Order Now,SAT,141958
+engine,Tesla,dead-edge,Stealth Grey->Gemini Dark Wheels,SAT,150041
+engine,Tesla,dead-edge,Stealth Grey->Induction Wheels,SAT,136209
+engine,Tesla,dead-edge,Stealth Grey->Überturbine Wheels,SAT,139958
+engine,Tesla,dead-edge,Stealth Grey->Cyberstream Wheels,SAT,145125
+engine,Tesla,dead-edge,Stealth Grey->Tempest Wheels,SAT,138166
+engine,Tesla,dead-edge,Stealth Grey->Arachind Wheels,SAT,135084
+engine,Tesla,dead-edge,Pearl White->Gemini Dark Wheels,SAT,147250
+engine,Tesla,dead-edge,Pearl White->Induction Wheels,SAT,134041
+engine,Tesla,dead-edge,Pearl White->Überturbine Wheels,SAT,143417
+engine,Tesla,dead-edge,Pearl White->Cyberstream Wheels,SAT,139333
+engine,Tesla,dead-edge,Pearl White->Tempest Wheels,SAT,134667
+engine,Tesla,dead-edge,Pearl White->Arachind Wheels,SAT,131750
+engine,Tesla,dead-edge,Deep Blue Metallic->Gemini Dark Wheels,SAT,138584
+engine,Tesla,dead-edge,Deep Blue Metallic->Induction Wheels,SAT,131917
+engine,Tesla,dead-edge,Deep Blue Metallic->Überturbine Wheels,SAT,136333
+engine,Tesla,dead-edge,Deep Blue Metallic->Cyberstream Wheels,SAT,141375
+engine,Tesla,dead-edge,Deep Blue Metallic->Tempest Wheels,SAT,134250
+engine,Tesla,dead-edge,Deep Blue Metallic->Arachind Wheels,SAT,133959
+engine,Tesla,dead-edge,Solid Black->Gemini Dark Wheels,SAT,145125
+engine,Tesla,dead-edge,Solid Black->Induction Wheels,SAT,132334
+engine,Tesla,dead-edge,Solid Black->Überturbine Wheels,SAT,134167
+engine,Tesla,dead-edge,Solid Black->Cyberstream Wheels,SAT,137666
+engine,Tesla,dead-edge,Solid Black->Tempest Wheels,SAT,137458
+engine,Tesla,dead-edge,Ultra Red->Tempest Wheels,SAT,141000
+engine,Tesla,dead-edge,Ultra Red->Arachind Wheels,SAT,136459
+engine,Tesla,dead-edge,Solid Black->Arachind Wheels,SAT,131291
+engine,Tesla,dead-edge,Ultra Red->Gemini Dark Wheels,SAT,138125
+engine,Tesla,dead-edge,Ultra Red->Induction Wheels,SAT,132666
+engine,Tesla,dead-edge,Ultra Red->Überturbine Wheels,SAT,132167
+engine,Tesla,dead-edge,Ultra Red->Cyberstream Wheels,SAT,154709
+engine,Tesla,dead-edge,QuickSliver->Gemini Dark Wheels,SAT,142334
+engine,Tesla,dead-edge,QuickSliver->Induction Wheels,SAT,142000
+engine,Tesla,dead-edge,QuickSliver->Überturbine Wheels,SAT,138167
+engine,Tesla,dead-edge,QuickSliver->Cyberstream Wheels,SAT,135458
+engine,Tesla,dead-edge,QuickSliver->Tempest Wheels,SAT,132542
+engine,Tesla,dead-edge,QuickSliver->Arachind Wheels,SAT,134708
+engine,Tesla,dead-edge,Cash->All-Wheel Drive,SAT,189958
+engine,Tesla,dead-edge,Cash->Plaid,SAT,141834
+engine,Tesla,dead-edge,Lease->All-Wheel Drive,SAT,182583
+engine,Tesla,dead-edge,Lease->Plaid,SAT,136958
+engine,Tesla,dead-edge,Finance->All-Wheel Drive,SAT,141541
+engine,Tesla,dead-edge,Finance->Plaid,SAT,136917
+engine,Tesla,dead-edge,Include Montly Savings->All-Wheel Drive,SAT,152166
+engine,Tesla,dead-edge,Include Montly Savings->Plaid,SAT,138958
+engine,Tesla,dead-edge,Include 5-year Savings->All-Wheel Drive,SAT,143042
+engine,Tesla,dead-edge,Include 5-year Savings->Plaid,SAT,136750
+engine,Tesla,dead-edge,All-Wheel Drive->Stealth Grey,SAT,138375
+engine,Tesla,dead-edge,All-Wheel Drive->Pearl White,SAT,132959
+engine,Tesla,dead-edge,All-Wheel Drive->Deep Blue Metallic,SAT,132625
+engine,Tesla,dead-edge,All-Wheel Drive->Solid Black,SAT,133541
+engine,Tesla,dead-edge,All-Wheel Drive->Ultra Red,SAT,134542
+engine,Tesla,dead-edge,All-Wheel Drive->QuickSliver,SAT,133375
+engine,Tesla,dead-edge,Plaid->Stealth Grey,SAT,142167
+engine,Tesla,dead-edge,Plaid->Pearl White,SAT,137417
+engine,Tesla,dead-edge,Plaid->Deep Blue Metallic,SAT,133541
+engine,Tesla,dead-edge,Plaid->Solid Black,SAT,135709
+engine,Tesla,dead-edge,Plaid->Ultra Red,SAT,133625
+engine,Tesla,dead-edge,Plaid->QuickSliver,SAT,134625
+engine,Tesla,dead-edge,Gemini Dark Wheels->All-Black Interior,SAT,148417
+engine,Tesla,dead-edge,Gemini Dark Wheels->Black and White Interior,SAT,143375
+engine,Tesla,dead-edge,Induction Wheels->All-Black Interior,SAT,144250
+engine,Tesla,dead-edge,Induction Wheels->Black and White Interior,SAT,133042
+engine,Tesla,dead-edge,Überturbine Wheels->All-Black Interior,SAT,142541
+engine,Tesla,dead-edge,Überturbine Wheels->Black and White Interior,SAT,137500
+engine,Tesla,dead-edge,Cyberstream Wheels->All-Black Interior,SAT,147000
+engine,Tesla,dead-edge,Cyberstream Wheels->Black and White Interior,SAT,146541
+engine,Tesla,dead-edge,"Cyberstream Wheels->Cream
+Interior",SAT,145917
+engine,Tesla,dead-edge,Tempest Wheels->All-Black Interior,SAT,143875
+engine,Tesla,dead-edge,Tempest Wheels->Black and White Interior,SAT,151291
+engine,Tesla,dead-edge,"Tempest Wheels->Cream
+Interior",SAT,133542
+engine,Tesla,dead-edge,Arachind Wheels->All-Black Interior,SAT,133708
+engine,Tesla,dead-edge,Arachind Wheels->Black and White Interior,SAT,132625
+engine,Tesla,dead-edge,"Arachind Wheels->Cream
+Interior",SAT,133667
+engine,Tesla,dead-edge,Stealth Grey->Turbine Wheels,SAT,146209
+engine,Tesla,dead-edge,Pearl White->Turbine Wheels,SAT,135958
+engine,Tesla,dead-edge,Deep Blue Metallic->Turbine Wheels,SAT,137750
+engine,Tesla,dead-edge,Solid Black->Turbine Wheels,SAT,133417
+engine,Tesla,dead-edge,Ultra Red->Turbine Wheels,SAT,134167
+engine,Tesla,dead-edge,QuickSliver->Turbine Wheels,SAT,142791
+engine,Tesla,dead-edge,Turbine Wheels->All-Black Interior,SAT,136500
+engine,Tesla,dead-edge,Turbine Wheels->Black and White Interior,SAT,133541
+engine,Tesla,dead-edge,"Turbine Wheels->Cream
+Interior",SAT,133125
+engine,Tesla,dead-edge,All-Black Interior->Six-Seat,SAT,172583
+engine,Tesla,dead-edge,All-Black Interior->Seven-Seat,SAT,152917
+engine,Tesla,dead-edge,Black and White Interior->Six-Seat,SAT,146292
+engine,Tesla,dead-edge,Black and White Interior->Seven-Seat,SAT,159709
+engine,Tesla,dead-edge,"Cream
+Interior->Five-Seat",SAT,146041
+engine,Tesla,dead-edge,"Cream
+Interior->Seven-Seat",SAT,142875
+engine,Tesla,dead-edge,"Cream
+Interior->Six-Seat",SAT,135833
+engine,Tesla,dead-edge,Five-Seat->Yoke Steering,SAT,175583
+engine,Tesla,dead-edge,Six-Seat->Steering Wheel,SAT,147291
+engine,Tesla,dead-edge,Six-Seat->Yoke Steering,SAT,138167
+engine,Tesla,dead-edge,Seven-Seat->Steering Wheel,SAT,147708
+engine,Tesla,dead-edge,Seven-Seat->Yoke Steering,SAT,141375
+engine,Tesla,dead-edge,Yoke Steering->Full Self-Driving,SAT,169792
+engine,Tesla,dead-edge,Cyberstream Wheels->Tow Package,SAT,139042
+engine,Tesla,dead-edge,Turbine Wheels->Tow Package,SAT,138291
+engine,Tesla,dead-edge,Gemini Dark Wheels->Tow Package,SAT,145042
+engine,Tesla,dead-edge,Induction Wheels->Tow Package,SAT,134666
+engine,Tesla,dead-edge,Überturbine Wheels->Tow Package,SAT,139625
+engine,Tesla,dead-edge,Tow Package->All-Black Interior,SAT,150000
+engine,Tesla,dead-edge,Tow Package->Black and White Interior,SAT,136958
+engine,Tesla,dead-edge,"Tow Package->Cream
+Interior",SAT,140167
+engine,Tesla,dead-edge,Steering Wheel->Order with Card,SAT,147250
+engine,Tesla,dead-edge,Yoke Steering->Order with Card,SAT,145084
+engine,Tesla,dead-edge,Steering Wheel->Air Compressor+ Tire Repair Kit,SAT,141167
+engine,Tesla,dead-edge,Yoke Steering->Air Compressor+ Tire Repair Kit,SAT,137625
+engine,Tesla,dead-edge,Yoke Steering->Car Cover,SAT,138208
+engine,Tesla,dead-edge,Steering Wheel->Car Cover,SAT,136417
+engine,Tesla,dead-edge,Steering Wheel->Sunshade,SAT,145916
+engine,Tesla,dead-edge,Yoke Steering->Sunshade,SAT,146750
+engine,Tesla,dead-edge,Steering Wheel->Roof Rack,SAT,146959
+engine,Tesla,dead-edge,Yoke Steering->Roof Rack,SAT,136625
+engine,Tesla,dead-edge,Steering Wheel->All-Weather Interior Liners,SAT,149083
+engine,Tesla,dead-edge,Yoke Steering->All-Weather Interior Liners,SAT,155875
+engine,Tesla,dead-edge,Steering Wheel->Center Console Trays,SAT,161083
+engine,Tesla,dead-edge,Steering Wheel->Mobile Charger,SAT,142333
+engine,Tesla,dead-edge,Yoke Steering->Mobile Charger,SAT,142000
+engine,Tesla,dead-edge,Steering Wheel->Home Charger,SAT,143625
+engine,Tesla,dead-edge,Yoke Steering->Home Charger,SAT,137167
+engine,Tesla,dead-edge,Steering Wheel->Drive Anywhere Package,SAT,138625
+engine,Tesla,dead-edge,Yoke Steering->Drive Anywhere Package,SAT,133209
+engine,Tesla,dead-edge,Full Self-Driving->Order with Card,SAT,140500
+engine,Tesla,dead-edge,Full Self-Driving->Air Compressor+ Tire Repair Kit,SAT,146917
+engine,Tesla,dead-edge,Full Self-Driving->Car Cover,SAT,137125
+engine,Tesla,dead-edge,Full Self-Driving->Sunshade,SAT,152083
+engine,Tesla,dead-edge,Full Self-Driving->Roof Rack,SAT,149833
+engine,Tesla,dead-edge,Full Self-Driving->All-Weather Interior Liners,SAT,137250
+engine,Tesla,dead-edge,Full Self-Driving->Center Console Trays,SAT,141291
+engine,Tesla,dead-edge,Full Self-Driving->Mobile Charger,SAT,131208
+engine,Tesla,dead-edge,Full Self-Driving->Home Charger,SAT,133542
+engine,Tesla,dead-edge,Drive Anywhere Package->Order with Card,SAT,141458
+engine,Tesla,dead-edge,Drive Anywhere Package->Air Compressor+ Tire Repair Kit,SAT,138042
+engine,Tesla,dead-edge,Drive Anywhere Package->Car Cover,SAT,152666
+engine,Tesla,dead-edge,Drive Anywhere Package->Sunshade,SAT,141416
+engine,Tesla,dead-edge,Drive Anywhere Package->Roof Rack,SAT,132875
+engine,Tesla,dead-edge,Drive Anywhere Package->All-Weather Interior Liners,SAT,866875
+engine,Tesla,dead-edge,Drive Anywhere Package->Mobile Charger,SAT,171167
+engine,Tesla,dead-edge,Home Charger->Order with Card,SAT,163042
+engine,Tesla,dead-edge,Home Charger->Air Compressor+ Tire Repair Kit,SAT,152292
+engine,Tesla,dead-edge,Home Charger->Car Cover,SAT,146959
+engine,Tesla,dead-edge,Home Charger->Sunshade,SAT,141459
+engine,Tesla,dead-edge,Home Charger->Roof Rack,SAT,134375
+engine,Tesla,dead-edge,Home Charger->All-Weather Interior Liners,SAT,134000
+engine,Tesla,dead-edge,Home Charger->Center Console Trays,SAT,137333
+engine,Tesla,dead-edge,Mobile Charger->Order with Card,SAT,137166
+engine,Tesla,dead-edge,Mobile Charger->Air Compressor+ Tire Repair Kit,SAT,135334
+engine,Tesla,dead-edge,Mobile Charger->Car Cover,SAT,131958
+engine,Tesla,dead-edge,Mobile Charger->Sunshade,SAT,137834
+engine,Tesla,dead-edge,Mobile Charger->Roof Rack,SAT,148500
+engine,Tesla,dead-edge,Mobile Charger->All-Weather Interior Liners,SAT,133625
+engine,Tesla,dead-edge,Center Console Trays->Order with Card,SAT,139458
+engine,Tesla,dead-edge,Center Console Trays->Roof Rack,SAT,140958
+engine,Tesla,dead-edge,Center Console Trays->Sunshade,SAT,141833
+engine,Tesla,dead-edge,All-Weather Interior Liners->Order with Card,SAT,143167
+engine,Tesla,dead-edge,Sunshade->All-Weather Interior Liners,SAT,140125
+engine,Tesla,dead-edge,Roof Rack->Order with Card,SAT,153666
+engine,Tesla,dead-edge,Sunshade->Order with Card,SAT,136500
+engine,Tesla,dead-edge,Car Cover->Order with Card,SAT,147875
+engine,Tesla,dead-edge,Sunshade->Roof Rack,SAT,142541
+engine,Tesla,dead-edge,All-Weather Interior Liners->Air Compressor+ Tire Repair Kit,SAT,141542
+engine,Tesla,dead-edge,Car Cover->All-Weather Interior Liners,SAT,134917
+engine,Tesla,dead-edge,Name on Card->Card Number,SAT,146625
+engine,Tesla,dead-edge,"Card Number->Expiration
+Month",SAT,132750
+engine,Tesla,dead-edge,"Expiration
+Month->Expiration Year",SAT,132875
+engine,Tesla,dead-edge,Expiration Year->Security Code,SAT,132458
+engine,Tesla,dead-edge,Security Code->ZIP Code,SAT,127583
+engine,Tesla,dead-edge,First Name->Last Name,SAT,129459
+engine,Tesla,dead-edge,Last Name->Email Address,SAT,125958
+engine,Tesla,dead-edge,Email Address->Confirm Email Address,SAT,126084
+engine,Tesla,dead-edge,Confirm Email Address->Country Code,SAT,124875
+engine,Tesla,dead-edge,Country Code->Mobile Phone Number,SAT,125292
+engine,Tesla,dead-edge,Order with Card->First Name,SAT,127000
+engine,Tesla,dead-edge,Mobile Phone Number->Enter Shipping Address,SAT,127500
+engine,Tesla,dead-edge,"Enter Shipping Address->Enter apartment,suite,etc",SAT,124709
+engine,Tesla,dead-edge,"Enter apartment,suite,etc->Name on Card",SAT,130458
+engine,Tesla,dead-edge,ZIP Code->],SAT,128250
+engine,Tesla,core,Vehicles,UNSAT,10000
+engine,Tesla,reachable,[,SAT,378417
+engine,Tesla,false-optional,Vehicles|[,UNSAT,19750
+engine,Tesla,core,Order with Card,UNSAT,7750
+engine,Tesla,reachable,Air Compressor+ Tire Repair Kit,SAT,166833
+engine,Tesla,false-optional,Order with Card|Air Compressor+ Tire Repair Kit,UNSAT,42917
+engine,Tesla,false-optional,Order with Card|Steering Wheel,UNSAT,18916
+engine,Tesla,false-optional,Order with Card|Yoke Steering,UNSAT,48875
+engine,Tesla,false-optional,Order with Card|Full Self-Driving,UNSAT,20209
+engine,Tesla,false-optional,Order with Card|Drive Anywhere Package,UNSAT,27708
+engine,Tesla,false-optional,Order with Card|Home Charger,UNSAT,14625
+engine,Tesla,false-optional,Order with Card|Mobile Charger,UNSAT,26667
+engine,Tesla,false-optional,Order with Card|Center Console Trays,UNSAT,20291
+engine,Tesla,false-optional,Order with Card|All-Weather Interior Liners,UNSAT,17083
+engine,Tesla,false-optional,Order with Card|Roof Rack,UNSAT,13750
+engine,Tesla,false-optional,Order with Card|Sunshade,UNSAT,28917
+engine,Tesla,false-optional,Order with Card|Car Cover,UNSAT,38083
+engine,Tesla,core,Order Now,UNSAT,7583
+engine,Tesla,reachable,Model 3,SAT,211250
+engine,Tesla,false-optional,Order Now|Model 3,UNSAT,70625
+engine,Tesla,false-optional,Order Now|Model Y,UNSAT,63875
+engine,Tesla,false-optional,Order Now|Model X,UNSAT,53833
+engine,Tesla,false-optional,Order Now|Model S,UNSAT,38000
+engine,Tesla,core,Model 3,SAT,174583
+engine,Tesla,reachable,Vehicles,SAT,209583
+engine,Tesla,false-optional,Model 3|Vehicles,SAT,153542
+engine,Tesla,core,Cash,SAT,212792
+engine,Tesla,reachable,Order Now,SAT,160875
+engine,Tesla,false-optional,Cash|Order Now,SAT,136666
+engine,Tesla,core,Lease,SAT,199541
+engine,Tesla,false-optional,Lease|Order Now,SAT,146208
+engine,Tesla,core,Finance,SAT,230583
+engine,Tesla,false-optional,Finance|Order Now,SAT,156708
+engine,Tesla,core,Include 5-year Savings,SAT,202959
+engine,Tesla,reachable,Cash,SAT,136750
+engine,Tesla,false-optional,Include 5-year Savings|Cash,SAT,134958
+engine,Tesla,core,Include Montly Savings,SAT,189291
+engine,Tesla,reachable,Lease,SAT,133209
+engine,Tesla,false-optional,Include Montly Savings|Lease,SAT,138333
+engine,Tesla,core,Rear-Wheel Drive,SAT,204209
+engine,Tesla,false-optional,Rear-Wheel Drive|Cash,SAT,136125
+engine,Tesla,core,Long Range Rear-Wheel Drive,SAT,201292
+engine,Tesla,false-optional,Long Range Rear-Wheel Drive|Cash,SAT,134667
+engine,Tesla,core,Long Range All-Wheel Drive,SAT,198500
+engine,Tesla,false-optional,Long Range All-Wheel Drive|Cash,SAT,135125
+engine,Tesla,core,Performance All-Wheel Drive,SAT,187000
+engine,Tesla,false-optional,Performance All-Wheel Drive|Cash,SAT,133917
+engine,Tesla,core,Stealth Grey,SAT,214500
+engine,Tesla,reachable,Rear-Wheel Drive,SAT,138375
+engine,Tesla,false-optional,Stealth Grey|Rear-Wheel Drive,SAT,132833
+engine,Tesla,core,Pearl White,SAT,207500
+engine,Tesla,false-optional,Pearl White|Rear-Wheel Drive,SAT,132584
+engine,Tesla,core,Deep Blue Metallic,SAT,220584
+engine,Tesla,false-optional,Deep Blue Metallic|Rear-Wheel Drive,SAT,130791
+engine,Tesla,core,Solid Black,SAT,213166
+engine,Tesla,false-optional,Solid Black|Rear-Wheel Drive,SAT,131750
+engine,Tesla,core,Ultra Red,SAT,200708
+engine,Tesla,false-optional,Ultra Red|Rear-Wheel Drive,SAT,129208
+engine,Tesla,core,QuickSliver,SAT,194583
+engine,Tesla,false-optional,QuickSliver|Rear-Wheel Drive,SAT,130875
+engine,Tesla,core,Photon Wheels,SAT,198333
+engine,Tesla,reachable,Stealth Grey,SAT,141541
+engine,Tesla,false-optional,Photon Wheels|Stealth Grey,SAT,133292
+engine,Tesla,core,Nova Wheels,SAT,202750
+engine,Tesla,false-optional,Nova Wheels|Stealth Grey,SAT,138875
+engine,Tesla,core,Warp Wheels,SAT,199042
+engine,Tesla,false-optional,Warp Wheels|Stealth Grey,SAT,133833
+engine,Tesla,core,All-Black Interior,SAT,259042
+engine,Tesla,reachable,Photon Wheels,SAT,138209
+engine,Tesla,false-optional,All-Black Interior|Photon Wheels,SAT,135666
+engine,Tesla,core,Black and White Interior,SAT,200125
+engine,Tesla,false-optional,Black and White Interior|Photon Wheels,SAT,132584
+engine,Tesla,core,Five-Seat,SAT,172208
+engine,Tesla,reachable,All-Black Interior,SAT,153000
+engine,Tesla,false-optional,Five-Seat|All-Black Interior,SAT,143250
+engine,Tesla,core,Full Self-Driving,SAT,211917
+engine,Tesla,reachable,Steering Wheel,SAT,160208
+engine,Tesla,false-optional,Full Self-Driving|Steering Wheel,SAT,147917
+engine,Tesla,core,Home Charger,SAT,203667
+engine,Tesla,reachable,Drive Anywhere Package,SAT,150125
+engine,Tesla,false-optional,Home Charger|Drive Anywhere Package,SAT,135875
+engine,Tesla,core,Mobile Charger,SAT,208125
+engine,Tesla,reachable,Home Charger,SAT,162334
+engine,Tesla,false-optional,Mobile Charger|Home Charger,SAT,150458
+engine,Tesla,core,Center Console Trays,SAT,205833
+engine,Tesla,reachable,Mobile Charger,SAT,150625
+engine,Tesla,false-optional,Center Console Trays|Mobile Charger,SAT,137042
+engine,Tesla,core,All-Weather Interior Liners,SAT,208125
+engine,Tesla,reachable,Center Console Trays,SAT,150208
+engine,Tesla,false-optional,All-Weather Interior Liners|Center Console Trays,SAT,139042
+engine,Tesla,core,Roof Rack,SAT,212167
+engine,Tesla,reachable,All-Weather Interior Liners,SAT,148250
+engine,Tesla,false-optional,Roof Rack|All-Weather Interior Liners,SAT,146917
+engine,Tesla,core,Sunshade,SAT,206834
+engine,Tesla,reachable,Roof Rack,SAT,140791
+engine,Tesla,false-optional,Sunshade|Roof Rack,SAT,136709
+engine,Tesla,core,Car Cover,SAT,202250
+engine,Tesla,reachable,Sunshade,SAT,155209
+engine,Tesla,false-optional,Car Cover|Sunshade,SAT,145250
+engine,Tesla,core,Air Compressor+ Tire Repair Kit,SAT,230792
+engine,Tesla,reachable,Car Cover,SAT,148417
+engine,Tesla,false-optional,Air Compressor+ Tire Repair Kit|Car Cover,SAT,131541
+engine,Tesla,core,Drive Anywhere Package,SAT,206417
+engine,Tesla,reachable,Full Self-Driving,SAT,158125
+engine,Tesla,false-optional,Drive Anywhere Package|Full Self-Driving,SAT,135791
+engine,Tesla,core,Steering Wheel,SAT,248375
+engine,Tesla,reachable,Five-Seat,SAT,166583
+engine,Tesla,false-optional,Steering Wheel|Five-Seat,SAT,143583
+engine,Tesla,core,Model S,SAT,209875
+engine,Tesla,false-optional,Model S|Vehicles,SAT,146458
+engine,Tesla,core,Model X,SAT,202083
+engine,Tesla,false-optional,Model X|Vehicles,SAT,185792
+engine,Tesla,core,Model Y,SAT,197791
+engine,Tesla,false-optional,Model Y|Vehicles,SAT,189959
+engine,Tesla,core,Gemini Dark Wheels,SAT,200667
+engine,Tesla,false-optional,Gemini Dark Wheels|Stealth Grey,SAT,137500
+engine,Tesla,core,Induction Wheels,SAT,194917
+engine,Tesla,false-optional,Induction Wheels|Stealth Grey,SAT,133708
+engine,Tesla,core,Überturbine Wheels,SAT,196875
+engine,Tesla,false-optional,Überturbine Wheels|Stealth Grey,SAT,138625
+engine,Tesla,core,Cyberstream Wheels,SAT,184125
+engine,Tesla,false-optional,Cyberstream Wheels|Stealth Grey,SAT,135209
+engine,Tesla,core,Tempest Wheels,SAT,197291
+engine,Tesla,false-optional,Tempest Wheels|Stealth Grey,SAT,137208
+engine,Tesla,core,Arachind Wheels,SAT,210375
+engine,Tesla,false-optional,Arachind Wheels|Stealth Grey,SAT,148375
+engine,Tesla,core,"Cream
+Interior",SAT,219375
+engine,Tesla,reachable,Cyberstream Wheels,SAT,196333
+engine,Tesla,false-optional,"Cream
+Interior|Cyberstream Wheels",SAT,147917
+engine,Tesla,core,All-Wheel Drive,SAT,216583
+engine,Tesla,false-optional,All-Wheel Drive|Cash,SAT,142916
+engine,Tesla,core,Plaid,SAT,199458
+engine,Tesla,false-optional,Plaid|Cash,SAT,136000
+engine,Tesla,core,Six-Seat,SAT,201167
+engine,Tesla,false-optional,Six-Seat|All-Black Interior,SAT,147500
+engine,Tesla,core,Seven-Seat,SAT,198542
+engine,Tesla,false-optional,Seven-Seat|All-Black Interior,SAT,135417
+engine,Tesla,core,Turbine Wheels,SAT,196083
+engine,Tesla,false-optional,Turbine Wheels|Stealth Grey,SAT,133458
+engine,Tesla,core,Yoke Steering,SAT,194083
+engine,Tesla,false-optional,Yoke Steering|Five-Seat,SAT,136250
+engine,Tesla,core,Tow Package,SAT,206667
+engine,Tesla,false-optional,Tow Package|Cyberstream Wheels,UNSAT,58167
+engine,Tesla,false-optional,Tow Package|Turbine Wheels,UNSAT,45833
+engine,Tesla,false-optional,Tow Package|Gemini Dark Wheels,SAT,144000
+engine,Tesla,core,Name on Card,UNSAT,10125
+engine,Tesla,reachable,"Enter apartment,suite,etc",SAT,150708
+engine,Tesla,false-optional,"Name on Card|Enter apartment,suite,etc",UNSAT,18042
+engine,Tesla,core,Card Number,UNSAT,7292
+engine,Tesla,reachable,Name on Card,SAT,131041
+engine,Tesla,false-optional,Card Number|Name on Card,UNSAT,18292
+engine,Tesla,core,"Expiration
+Month",UNSAT,7583
+engine,Tesla,reachable,Card Number,SAT,127750
+engine,Tesla,false-optional,"Expiration
+Month|Card Number",UNSAT,17542
+engine,Tesla,core,Expiration Year,UNSAT,8042
+engine,Tesla,reachable,"Expiration
+Month",SAT,128417
+engine,Tesla,false-optional,"Expiration Year|Expiration
+Month",UNSAT,17708
+engine,Tesla,core,Security Code,UNSAT,7500
+engine,Tesla,reachable,Expiration Year,SAT,124542
+engine,Tesla,false-optional,Security Code|Expiration Year,UNSAT,17417
+engine,Tesla,core,ZIP Code,UNSAT,7708
+engine,Tesla,reachable,Security Code,SAT,120000
+engine,Tesla,false-optional,ZIP Code|Security Code,UNSAT,17167
+engine,Tesla,core,First Name,UNSAT,7791
+engine,Tesla,reachable,Order with Card,SAT,135958
+engine,Tesla,false-optional,First Name|Order with Card,UNSAT,17917
+engine,Tesla,core,Last Name,UNSAT,7375
+engine,Tesla,reachable,First Name,SAT,121750
+engine,Tesla,false-optional,Last Name|First Name,UNSAT,17291
+engine,Tesla,core,Email Address,UNSAT,7875
+engine,Tesla,reachable,Last Name,SAT,124708
+engine,Tesla,false-optional,Email Address|Last Name,UNSAT,17834
+engine,Tesla,core,Confirm Email Address,UNSAT,7500
+engine,Tesla,reachable,Email Address,SAT,121625
+engine,Tesla,false-optional,Confirm Email Address|Email Address,UNSAT,17083
+engine,Tesla,core,Country Code,UNSAT,7917
+engine,Tesla,reachable,Confirm Email Address,SAT,124125
+engine,Tesla,false-optional,Country Code|Confirm Email Address,UNSAT,17292
+engine,Tesla,core,Mobile Phone Number,UNSAT,7958
+engine,Tesla,reachable,Country Code,SAT,120708
+engine,Tesla,false-optional,Mobile Phone Number|Country Code,UNSAT,17917
+engine,Tesla,core,Enter Shipping Address,UNSAT,7458
+engine,Tesla,reachable,Mobile Phone Number,SAT,122917
+engine,Tesla,false-optional,Enter Shipping Address|Mobile Phone Number,UNSAT,17875
+engine,Tesla,core,"Enter apartment,suite,etc",UNSAT,8167
+engine,Tesla,reachable,Enter Shipping Address,SAT,121166
+engine,Tesla,false-optional,"Enter apartment,suite,etc|Enter Shipping Address",UNSAT,17500
+engine,Tesla,hidden-unreachable,Vehicles,UNSAT,7500
+engine,Tesla,hidden-dead-end,Vehicles,UNSAT,944166
+engine,Tesla,hidden-unreachable,Order with Card,UNSAT,14709
+engine,Tesla,hidden-dead-end,Order with Card,UNSAT,14750
+engine,Tesla,hidden-unreachable,Order Now,UNSAT,9333
+engine,Tesla,hidden-dead-end,Order Now,UNSAT,205417
+engine,Tesla,hidden-unreachable,Model 3,UNSAT,40125
+engine,Tesla,hidden-dead-end,Model 3,UNSAT,52292
+engine,Tesla,hidden-unreachable,Cash,UNSAT,12833
+engine,Tesla,hidden-dead-end,Cash,UNSAT,197125
+engine,Tesla,hidden-unreachable,Lease,UNSAT,18583
+engine,Tesla,hidden-dead-end,Lease,UNSAT,116541
+engine,Tesla,hidden-unreachable,Finance,UNSAT,19000
+engine,Tesla,hidden-dead-end,Finance,UNSAT,42458
+engine,Tesla,hidden-unreachable,Include 5-year Savings,UNSAT,13291
+engine,Tesla,hidden-dead-end,Include 5-year Savings,UNSAT,40000
+engine,Tesla,hidden-unreachable,Include Montly Savings,UNSAT,124959
+engine,Tesla,hidden-dead-end,Include Montly Savings,UNSAT,55791
+engine,Tesla,hidden-unreachable,Rear-Wheel Drive,UNSAT,42416
+engine,Tesla,hidden-dead-end,Rear-Wheel Drive,UNSAT,51709
+engine,Tesla,hidden-unreachable,Long Range Rear-Wheel Drive,UNSAT,22416
+engine,Tesla,hidden-dead-end,Long Range Rear-Wheel Drive,UNSAT,129917
+engine,Tesla,hidden-unreachable,Long Range All-Wheel Drive,UNSAT,27958
+engine,Tesla,hidden-dead-end,Long Range All-Wheel Drive,UNSAT,117000
+engine,Tesla,hidden-unreachable,Performance All-Wheel Drive,UNSAT,25833
+engine,Tesla,hidden-dead-end,Performance All-Wheel Drive,UNSAT,24834
+engine,Tesla,hidden-unreachable,Stealth Grey,UNSAT,118750
+engine,Tesla,hidden-dead-end,Stealth Grey,UNSAT,135625
+engine,Tesla,hidden-unreachable,Pearl White,UNSAT,135500
+engine,Tesla,hidden-dead-end,Pearl White,UNSAT,137708
+engine,Tesla,hidden-unreachable,Deep Blue Metallic,UNSAT,25000
+engine,Tesla,hidden-dead-end,Deep Blue Metallic,UNSAT,46000
+engine,Tesla,hidden-unreachable,Solid Black,UNSAT,19542
+engine,Tesla,hidden-dead-end,Solid Black,UNSAT,45708
+engine,Tesla,hidden-unreachable,Ultra Red,UNSAT,19000
+engine,Tesla,hidden-dead-end,Ultra Red,UNSAT,42084
+engine,Tesla,hidden-unreachable,QuickSliver,UNSAT,18625
+engine,Tesla,hidden-dead-end,QuickSliver,UNSAT,42459
+engine,Tesla,hidden-unreachable,Photon Wheels,UNSAT,38458
+engine,Tesla,hidden-dead-end,Photon Wheels,UNSAT,45459
+engine,Tesla,hidden-unreachable,Nova Wheels,UNSAT,32541
+engine,Tesla,hidden-dead-end,Nova Wheels,UNSAT,43333
+engine,Tesla,hidden-unreachable,Warp Wheels,UNSAT,36709
+engine,Tesla,hidden-dead-end,Warp Wheels,UNSAT,47125
+engine,Tesla,hidden-unreachable,All-Black Interior,UNSAT,129834
+engine,Tesla,hidden-dead-end,All-Black Interior,UNSAT,116292
+engine,Tesla,hidden-unreachable,Black and White Interior,UNSAT,120375
+engine,Tesla,hidden-dead-end,Black and White Interior,UNSAT,42625
+engine,Tesla,hidden-unreachable,Five-Seat,UNSAT,131667
+engine,Tesla,hidden-dead-end,Five-Seat,UNSAT,24917
+engine,Tesla,hidden-unreachable,Full Self-Driving,UNSAT,180250
+engine,Tesla,hidden-dead-end,Full Self-Driving,UNSAT,23167
+engine,Tesla,hidden-unreachable,Home Charger,UNSAT,10417
+engine,Tesla,hidden-dead-end,Home Charger,UNSAT,14375
+engine,Tesla,hidden-unreachable,Mobile Charger,UNSAT,9542
+engine,Tesla,hidden-dead-end,Mobile Charger,UNSAT,13500
+engine,Tesla,hidden-unreachable,Center Console Trays,UNSAT,134334
+engine,Tesla,hidden-dead-end,Center Console Trays,UNSAT,24166
+engine,Tesla,hidden-unreachable,All-Weather Interior Liners,UNSAT,11958
+engine,Tesla,hidden-dead-end,All-Weather Interior Liners,UNSAT,14333
+engine,Tesla,hidden-unreachable,Roof Rack,UNSAT,10834
+engine,Tesla,hidden-dead-end,Roof Rack,UNSAT,13958
+engine,Tesla,hidden-unreachable,Sunshade,UNSAT,22167
+engine,Tesla,hidden-dead-end,Sunshade,UNSAT,24167
+engine,Tesla,hidden-unreachable,Car Cover,UNSAT,32375
+engine,Tesla,hidden-dead-end,Car Cover,UNSAT,36792
+engine,Tesla,hidden-unreachable,Air Compressor+ Tire Repair Kit,UNSAT,26250
+engine,Tesla,hidden-dead-end,Air Compressor+ Tire Repair Kit,UNSAT,32750
+engine,Tesla,hidden-unreachable,Drive Anywhere Package,UNSAT,22916
+engine,Tesla,hidden-dead-end,Drive Anywhere Package,UNSAT,27625
+engine,Tesla,hidden-unreachable,Steering Wheel,UNSAT,150542
+engine,Tesla,hidden-dead-end,Steering Wheel,UNSAT,24292
+engine,Tesla,hidden-unreachable,Model S,UNSAT,35334
+engine,Tesla,hidden-dead-end,Model S,UNSAT,36041
+engine,Tesla,hidden-unreachable,Model X,UNSAT,27750
+engine,Tesla,hidden-dead-end,Model X,UNSAT,51209
+engine,Tesla,hidden-unreachable,Model Y,UNSAT,31167
+engine,Tesla,hidden-dead-end,Model Y,UNSAT,50292
+engine,Tesla,hidden-unreachable,Gemini Dark Wheels,UNSAT,32625
+engine,Tesla,hidden-dead-end,Gemini Dark Wheels,UNSAT,44625
+engine,Tesla,hidden-unreachable,Induction Wheels,UNSAT,31334
+engine,Tesla,hidden-dead-end,Induction Wheels,UNSAT,42875
+engine,Tesla,hidden-unreachable,Überturbine Wheels,UNSAT,37792
+engine,Tesla,hidden-dead-end,Überturbine Wheels,UNSAT,47250
+engine,Tesla,hidden-unreachable,Cyberstream Wheels,UNSAT,32875
+engine,Tesla,hidden-dead-end,Cyberstream Wheels,UNSAT,47708
+engine,Tesla,hidden-unreachable,Tempest Wheels,UNSAT,32792
+engine,Tesla,hidden-dead-end,Tempest Wheels,UNSAT,38208
+engine,Tesla,hidden-unreachable,Arachind Wheels,UNSAT,30250
+engine,Tesla,hidden-dead-end,Arachind Wheels,UNSAT,36209
+engine,Tesla,hidden-unreachable,"Cream
+Interior",UNSAT,165292
+engine,Tesla,hidden-dead-end,"Cream
+Interior",UNSAT,54250
+engine,Tesla,hidden-unreachable,All-Wheel Drive,UNSAT,24584
+engine,Tesla,hidden-dead-end,All-Wheel Drive,UNSAT,47125
+engine,Tesla,hidden-unreachable,Plaid,UNSAT,18042
+engine,Tesla,hidden-dead-end,Plaid,UNSAT,140917
+engine,Tesla,hidden-unreachable,Six-Seat,UNSAT,40875
+engine,Tesla,hidden-dead-end,Six-Seat,UNSAT,44375
+engine,Tesla,hidden-unreachable,Seven-Seat,UNSAT,25417
+engine,Tesla,hidden-dead-end,Seven-Seat,UNSAT,31500
+engine,Tesla,hidden-unreachable,Turbine Wheels,UNSAT,29750
+engine,Tesla,hidden-dead-end,Turbine Wheels,UNSAT,43458
+engine,Tesla,hidden-unreachable,Yoke Steering,UNSAT,116334
+engine,Tesla,hidden-dead-end,Yoke Steering,UNSAT,38334
+engine,Tesla,hidden-unreachable,Tow Package,UNSAT,163083
+engine,Tesla,hidden-dead-end,Tow Package,UNSAT,24083
+engine,Tesla,hidden-unreachable,Name on Card,UNSAT,8791
+engine,Tesla,hidden-dead-end,Name on Card,UNSAT,14166
+engine,Tesla,hidden-unreachable,Card Number,UNSAT,8625
+engine,Tesla,hidden-dead-end,Card Number,UNSAT,12625
+engine,Tesla,hidden-unreachable,"Expiration
+Month",UNSAT,8625
+engine,Tesla,hidden-dead-end,"Expiration
+Month",UNSAT,12500
+engine,Tesla,hidden-unreachable,Expiration Year,UNSAT,8541
+engine,Tesla,hidden-dead-end,Expiration Year,UNSAT,12500
+engine,Tesla,hidden-unreachable,Security Code,UNSAT,8750
+engine,Tesla,hidden-dead-end,Security Code,UNSAT,12125
+engine,Tesla,hidden-unreachable,ZIP Code,UNSAT,8666
+engine,Tesla,hidden-dead-end,ZIP Code,UNSAT,12416
+engine,Tesla,hidden-unreachable,First Name,UNSAT,7791
+engine,Tesla,hidden-dead-end,First Name,UNSAT,13041
+engine,Tesla,hidden-unreachable,Last Name,UNSAT,7791
+engine,Tesla,hidden-dead-end,Last Name,UNSAT,12041
+engine,Tesla,hidden-unreachable,Email Address,UNSAT,7833
+engine,Tesla,hidden-dead-end,Email Address,UNSAT,12667
+engine,Tesla,hidden-unreachable,Confirm Email Address,UNSAT,7833
+engine,Tesla,hidden-dead-end,Confirm Email Address,UNSAT,12167
+engine,Tesla,hidden-unreachable,Country Code,UNSAT,8417
+engine,Tesla,hidden-dead-end,Country Code,UNSAT,12167
+engine,Tesla,hidden-unreachable,Mobile Phone Number,UNSAT,8042
+engine,Tesla,hidden-dead-end,Mobile Phone Number,UNSAT,11958
+engine,Tesla,hidden-unreachable,Enter Shipping Address,UNSAT,8666
+engine,Tesla,hidden-dead-end,Enter Shipping Address,UNSAT,12208
+engine,Tesla,hidden-unreachable,"Enter apartment,suite,etc",UNSAT,8166
+engine,Tesla,hidden-dead-end,"Enter apartment,suite,etc",UNSAT,12208
+engine,Tesla,no-complete-sequence,[,UNSAT,15709
